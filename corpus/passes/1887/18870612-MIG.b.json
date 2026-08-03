@@ -1,0 +1,9 @@
+{
+  "record_id": "18870612-MIG",
+  "pass": "b",
+  "image_sha256": "d3fd1b361a0d17d5f25ee977cac05d53b5c9919c238fac09f3a6c0fe2133c37e",
+  "ciphertext": "<Reçu let. Merci,> 111. <Bientôt> 5.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "TWO digit groups. Note the separator after 'Merci' is a COMMA, not a period — preserved as printed. 'Bientôt 5' has no punctuation between word and digit. Signature preceded by an em dash: '5. — NO.'. Three 1-px ink specks sit just left of the 5 (x=976,978,980); treated as ink flecks/bleed-through, not glyphs."
+}

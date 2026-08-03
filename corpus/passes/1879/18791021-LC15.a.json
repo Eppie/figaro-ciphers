@@ -1,0 +1,9 @@
+{
+  "record_id": "18791021-LC15",
+  "pass": "a",
+  "image_sha256": "8a076769edda5e69bd1b5bdac8ba688f972de37a1ddb189ac258a0ea093c8f02",
+  "ciphertext": "Ym6hhrm63pt6adstgr6m54y6m5mgy72s.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line, one unbroken run of 32 glyphs plus a terminal full stop. Label 'L. C. 15.' then a spaced em dash, both excluded; no signature. First cipher glyph is a CAPITAL Y at the cap height of the label letters, recorded as printed. The doubled 'hh' at x421-481 is two h's: the arch of the second is lightly inked but the ascender, arch and right stem are all present at 12x, and it is not b (the bowl is open at the foot) nor li. 'r' occurs twice, at x483-503 and x818-836, both 18-20 px with a shoulder and no descender, distinct from the 26-27 px 'g'. '54' at x912-957 confirmed at 8x: the 4 has an open apex and a diagonal to the crossbar. A 2 px ink speck sits at x285-287 just after the em dash; dirt, not a mark. Column-profile segmentation at threshold 140 gives 32 groups and a maximum intra-body gap of 7 px, so no word spaces."
+}

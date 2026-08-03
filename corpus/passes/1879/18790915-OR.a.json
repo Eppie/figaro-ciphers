@@ -1,0 +1,9 @@
+{
+  "record_id": "18790915-OR",
+  "pass": "a",
+  "image_sha256": "38085f00cb888b911feddac0d6361c47c08583c54eb529b25303fa057bd1e1f7",
+  "ciphertext": "Fyec. jfnr myedn. mn. vyz; Fnxni. vj6mz.¶<vers onze heures chez moi.> ben. djzdkyed; <j'at->¶<tendrai jusqu'à midi.> jzbnc. <j'irai chez vous; c'est>¶<que vous n'aurez pas pu lire ceci,> xyec <verrons.>¶vj6mz. zyeb. <la> mnbxrnbn. fyzc.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Excluded the label “OR.” and the terminal signature “JUKmbd.” Clear printed French is marked as plaintext; the intervening enciphered groups, punctuation, and printed line-end hyphen are preserved."
+}

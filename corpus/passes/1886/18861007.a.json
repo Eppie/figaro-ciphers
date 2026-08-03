@@ -1,0 +1,9 @@
+{
+  "record_id": "18861007",
+  "pass": "a",
+  "image_sha256": "c8f139fc7d187f674d502b02d7d4bff8d10e39a44d18fab536e46af9e479a07b",
+  "ciphertext": "<Numéro Trente> — 041.6 — 151.16 — 689.6.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Clear heading phrase marked as literal plaintext; em dashes and dotted numeric groups preserved."
+}

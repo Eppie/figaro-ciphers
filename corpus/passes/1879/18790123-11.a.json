@@ -1,0 +1,9 @@
+{
+  "record_id": "18790123-11",
+  "pass": "a",
+  "image_sha256": "0f080ab3e1a40a4c276435bef5af84c18bf44452d718e52f31c4282211825ff8",
+  "ciphertext": "22. 44. 66. 55. 88. 99. 77.00. 222. 444.¶089103304909. 444. <Caen>.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines between horizontal rules. Label is a large bold '11.' set at the left in a display size that spans the full height of both lines; both text lines are indented past it. Label excluded. The point after 77 is set tight with no following space ('77.00.'), unlike every other group separator on line 1, which is period-plus-space; transcribed as printed rather than normalised. Checked at 12x: the run on line 2 is 089103304909 — twelve digits, the tail reads 4-9-0-9 (the penultimate glyph is a closed narrow oval 0, the final one a 9 with a descending tail). 'Caen' is printed plaintext in the same roman face as the surrounding digits and is marked as a literal. A trailing 'R.' follows 'Caen.' at the end of line 2; it reads as a signature initial and is excluded from the ciphertext. A short faint diagonal stroke sits between 'Caen.' and 'R.'; it does not sit on the baseline and is scan dirt, not a sort. Faint mirrored bleed-through is visible in the blank right half of line 2 and is ignored."
+}

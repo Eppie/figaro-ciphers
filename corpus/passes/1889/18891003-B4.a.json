@@ -1,0 +1,9 @@
+{
+  "record_id": "18891003-B4",
+  "pass": "a",
+  "image_sha256": "fd35a6efd6af346af4d1fe91f98e24f5b153624d9eaebda895ede99063c6027b",
+  "ciphertext": "g2, a{r|u}ai, <adncb.,> a{n|m}{t|i}e, ma{r|i}, va{r|i}, va{r|i}, <att. ta dép.av.>¶<imp.;pl. que jam.,>n8,<en toi foi et en D.,>n8 <Lux>",
+  "grade": "B",
+  "charset": "mixed",
+  "notes": "Two printed lines. Bold drop-cap label B4 and following comma excluded; trailing M1. excluded as signature. The archive clipping is heavily contaminated by mirrored show-through. The full Gallica page (Le Figaro, 3 October 1889, page 4, ark:/12148/bpt6k280902v/f4) was inspected at 5256 x 7398. That higher-resolution print independently supports the five letters adncb and its terminal period, the same form later seen clearly in this family; it is not normalized to a French word. The surrounding show-through still leaves seven positional alternatives in line 1, so the pass remains Grade B. Because uncertainty notation cannot nest inside literal spans, the affected word forms remain outside <> even though they are typographically body text. Exact tight punctuation retained: dép.av., imp.;pl., jam.,n8 and D.,n8."
+}

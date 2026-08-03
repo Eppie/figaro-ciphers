@@ -1,0 +1,9 @@
+{
+  "record_id": "18790227",
+  "pass": "a",
+  "image_sha256": "9b99c15d69a6362c1d706989eb51d199d759b314ee9ad42c1474730edbdc6dee",
+  "ciphertext": "17 32236 1 2 34830-37 12733 2045 15423-12 18514.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no printed label, and the archive identifier for this record is empty. No signature: the line ends with the point after '18514'. Two hyphens are printed inside groups, in '34830-37' (x=464-485) and in '15423-12' (x=966-985). Both are short rules about 20-22 px wide sitting at mid-height (ink y=40-49 against a digit band of y=18-61), clearly distinct in both length and height from the em dashes used as signature rules elsewhere in this batch (about 50 px, e.g. 18790304 and 18790225); they are transcribed as hyphens and not normalized to points or dashes. '1' and '2' stand as separate single-digit groups (gaps of 27 and 25 px against intra-group gaps of 2-6 px). Isolated 1-2 px specks at x=232, x=322 and x=1084 are noise. Faint bleed-through past the final point at the right edge is ignored."
+}

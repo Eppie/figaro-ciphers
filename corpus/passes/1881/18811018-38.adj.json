@@ -1,0 +1,10 @@
+{
+  "record_id": "18811018-38",
+  "pass": "adj",
+  "image_sha256": "9c6d089ba11dc96b011f2aa975aff154110314f1bbc707434ce9de34ead27154",
+  "ciphertext": "36427 <m> 34069. <J'>23267 5240 10135 16674 <av. v.>¶<et> 3686 <Paris> 15357 <d.> 27 <a.> 31; 4452 <m'y> 17240¶<alors> 2527 26539 8216 15581 <et v.> 1569 K L M 20048.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Source glyphs and spacing are clear. The isolated K L M may be plaintext initials or letter ciphertext; retained untagged pending system-level evidence.",
+  "agreement": "contested"
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18930622",
+  "pass": "a",
+  "image_sha256": "9443f9b501e465bfba080c753d98441826ea0f12cd768faebea9d5196ef936ad",
+  "ciphertext": "<Non !> 16 194,3 <les> 222,1 208,44. 307,28 219,11 23,11.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line; clear French words marked literally and numeric sentence punctuation preserved."
+}

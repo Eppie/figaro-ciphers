@@ -1,0 +1,9 @@
+{
+  "record_id": "18880809",
+  "pass": "a",
+  "image_sha256": "8682f3b68a28601e4e438a12e4dee24ed4f8e7e28642c954ac9a0b55fdd7f252",
+  "ciphertext": "2242 8620 261 69 3161 09 1217 68201 61 636267 62761.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line of eleven numerical groups; leading zero in 09, spacing, and terminal point retained."
+}

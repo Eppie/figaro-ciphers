@@ -1,0 +1,9 @@
+{
+  "record_id": "18831226",
+  "pass": "a",
+  "image_sha256": "cd98e15fb3a5e4582e2c13734517cf1a8602da1c9f6b04e9d7e895832d9ee233",
+  "ciphertext": "<Jeu.> 1 1/2-7-2 4 <Lahore C. S.> 22.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Initial address label “Mich.” excluded. Printed fraction, hyphens, spaces, and clear text spans preserved."
+}

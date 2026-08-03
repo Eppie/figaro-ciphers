@@ -1,0 +1,9 @@
+{
+  "record_id": "18870602-MIG",
+  "pass": "a",
+  "image_sha256": "3e3ab1bc14272f1ce96b118719d34c54c4fded0e7942a7fd3b18d51338191e7a",
+  "ciphertext": "<Reçu deux fois.> 11145111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with a single eight-digit group. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body. The 4 and 5 touch and segment as one ink run; individual stems confirm eight figures, 1 1 1 4 5 1 1 1."
+}

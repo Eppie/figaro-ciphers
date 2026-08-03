@@ -1,0 +1,9 @@
+{
+  "record_id": "18921213",
+  "pass": "a",
+  "image_sha256": "2d82c3df81472a9b605381fa2499256961a7a24726bc3b3f6b9550118b250e7e",
+  "ciphertext": "69,7 42,52 342,1 <ma> 290,28 254,52 <et m> 322,7 87,21¶271,16 77,31 199,3 189,4 188,48 <et> 292,29 126,37",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines preserved with ¶. Oversized two-line label 'I' excluded; terminal signature 'm l.' excluded. Printed French cleartext is marked in angle brackets; code groups, commas, and spaces retained."
+}

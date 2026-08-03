@@ -1,0 +1,9 @@
+{
+  "record_id": "18881110-B4",
+  "pass": "a",
+  "image_sha256": "92528a48da701f443d5a52b45b7fe96374239122eddcd82f71f28adfce44994e",
+  "ciphertext": "g2, <rec. 4e l.par toi ai cour. merci,empl. moy.et>¶<env.le> 10 <pag.dans P.I,dis vite si réuss.,a.a.à.>b7¶<et> d8 <pouv. sup. souf,> n8, <France, Lux>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Three printed lines. Bold drop-cap label B4 and following comma excluded; trailing M1. excluded as signature. Digit-bearing cells and standalone 10 remain outside literal spans; the raised e in 4e is retained inside the literal ordinal. Exact solid setting retained in P.I,dis and a.a.à.b7; souf ends with a comma."
+}

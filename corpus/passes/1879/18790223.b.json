@@ -1,0 +1,9 @@
+{
+  "record_id": "18790223",
+  "pass": "b",
+  "image_sha256": "3e6cf6290855db225e93f3b47c831d22aeeb14f35808c8ce1c224a4df45a9c1b",
+  "ciphertext": "17 16235 24.7 23.24 1223 18413 24227 2204 15815 2394.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line; no printed label and no signature. The space between '16235' and '24.7' is narrower than the rest (14 px against 17-31 px) but is still wider than any intra-group gap on the line, so it is recorded as a space. Several 2s print with a broken lower stroke, which makes them look like question marks at native resolution; they are 2s."
+}

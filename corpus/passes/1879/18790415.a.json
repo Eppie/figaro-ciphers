@@ -1,0 +1,9 @@
+{
+  "record_id": "18790415",
+  "pass": "a",
+  "image_sha256": "e47f02f266a21368c537e5a4e6a1003ec370d1ec2bf9ec14444a9de9bb9c89eb",
+  "ciphertext": "B; 9. 4. 26. 30. 109. 28. 77. 9. 14.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. No archive identifier is assigned, so the opening B; is retained as content rather than silently treated as a label. Capital B, semicolon, digit groups, spaces, and periods retained."
+}

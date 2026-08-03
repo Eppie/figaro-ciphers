@@ -1,0 +1,9 @@
+{
+  "record_id": "18930308",
+  "pass": "a",
+  "image_sha256": "0ef4efe34f354697153ef820ac5be099f584788bd33410d204559b3f98aacd51",
+  "ciphertext": "270,16 372,40 239,44 <a> 290,12 5,25 141,33 33,27 <v.z y>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line; closed-up v.z and lack of terminal punctuation preserved."
+}

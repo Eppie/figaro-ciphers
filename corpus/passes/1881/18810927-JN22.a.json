@@ -1,0 +1,9 @@
+{
+  "record_id": "18810927-JN22",
+  "pass": "a",
+  "image_sha256": "1af568ddfd394c13f3ca82ef753813efc4c76c7cbf907e0b2125c0aa58c6a7b3",
+  "ciphertext": "13, 25, 100, 50, 75, 40, 90, 10.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between two rules. Label 'J. N. 22.' at left excluded, together with the em dash that separates it from the message; the dash is a typographic separator, not a cipher glyph. Groups are separated by commas throughout (no full stops except the terminal one), unlike the sibling ads of this family which use full stops. Second glyph of group 1 is a double-bowl 3, clearly distinct from the flat-based 2 of the label '22', so the group is 13 not 12. Faint bleed-through and a clipped line of a neighbouring advertisement above the top rule are ignored. No signature."
+}

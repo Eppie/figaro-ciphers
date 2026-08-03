@@ -1,0 +1,9 @@
+{
+  "record_id": "18970320-13",
+  "pass": "a",
+  "image_sha256": "7ffbe33b3a98b17c198be5624d6e258b6e4f07e2cb951c10902729007f188f14",
+  "ciphertext": "m tt de v.saz b. c. ds br.ê.voud.Paris avril 10 jr.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between two rules. Label '13' at left excluded. Heavy bleed-through from the reverse of the sheet: the band above and between the letters is full of faint mirrored specks, several of them large enough to segment as ink, and they are ignored - only the two 4 px specks between 'm' and 'tt' and between 'tt' and 'de' were checked individually at 10x and are bleed, not type. The accent on 'ê' is a circumflex, not an acute or grave. The two t's of 'tt' touch at the crossbar and print as one blob; they are two separate letters. Word spaces measure 13-21 px against 1-9 px inside groups, so 'voud.Paris' is set solid with no space before the capital P, and 'b.' and 'c.' each stand alone between spaces. The tail 'Paris avril 10 jr.' reads as plain French but is set solid with the preceding cipher group and is not marked off in the printing, so it is transcribed as ciphertext rather than bracketed as printed plaintext. '10' is the two numerals, not letters. No signature."
+}

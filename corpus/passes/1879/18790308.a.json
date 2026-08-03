@@ -1,0 +1,9 @@
+{
+  "record_id": "18790308",
+  "pass": "a",
+  "image_sha256": "9071ae7cc87d9b87fade895838bbf93c7e98edabd01050aaa0a40b2ce98bbbd2",
+  "ciphertext": "19. 24. 1008. 9.45. 6.11. <Sec>. 14. 28: 32. 64.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Charset is 'digits' because every cipher glyph outside the literal span is a figure; the only letters on the line are the printed plaintext 'Sec'. Single line between horizontal rules; no printed label and no signature, and the archive identifier for this record is empty. 'Sec' is printed in roman lower case with a capital S, in the same size as the figures, in the middle of the sequence; it is marked as printed plaintext and is NOT expanded. Its following point is left outside the literal span because every other group on this line is closed by the same baseline point, so the point is ambiguous between an abbreviation point and the group terminator used throughout; that ambiguity is recorded here rather than resolved in the transcription. The separator after '28' is a colon, not a point: a solid baseline dot at y=47-54 with a second, lightly inked dot directly above it at y=31-35, which matches the x-height band of the neighbouring 'e' and 'c' (y=29-57). It is deliberately not normalized to a point. Points are internal to two groups ('9.45.', '6.11.'), so the point is not purely a group terminator. The '4' and '5' of '45' are printed touching, with a filled-in ink bridge between them, but both letterforms are complete. A blot at about x=325-340, y=13-20 hangs from the top rule above the 9 of '9.45.' and is not a glyph. A speck at x=1271-1276 past the end of the line, and faint bleed-through in the right third, are ignored."
+}

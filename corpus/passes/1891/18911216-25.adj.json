@@ -1,0 +1,10 @@
+{
+  "record_id": "18911216-25",
+  "pass": "adj",
+  "image_sha256": "dd2872596311b0f5f67159ce78e20de5eac63941cb4ecf831acb8441ef99e4cc",
+  "ciphertext": "A X B 243 6 A X 590 34Y595 38Y519 9ABX 90¶12i296 13P198 I V X 852 35 F 110 2MB461.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Resolved by direct image inspection: the disputed group is 243; printed line break follows 90.",
+  "agreement": "resolved"
+}

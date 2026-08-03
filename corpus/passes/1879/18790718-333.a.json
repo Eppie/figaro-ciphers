@@ -1,0 +1,9 @@
+{
+  "record_id": "18790718-333",
+  "pass": "a",
+  "image_sha256": "62add789c9fe208e9e5881b8a09d0ab4768bbf410dc40fa601266db3692e68dd",
+  "ciphertext": "18 — 4 — B. — 194.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line between horizontal rules, occupying only the left 45% of the clipping. Label '333' set in bold at the left, excluded. The label is followed by a spaced em dash identical in length and setting to the three dashes that separate the cipher groups; that first dash is treated as the label separator and excluded with the label, but note that if the dashes are structural the group count is really five, not four. Checked at 9-10x: 'B.' is a capital roman B with two closed bowls (not the digit 8, which is narrower and has no vertical stem, and not 13); the final group is 1-9-4, the 4 having a clear diagonal and crossbar with an open apex. Faint mirrored bleed-through of large display type ('...RG & C...') fills the blank right half of the clipping and is ignored. A short vertical hairline rises from the lower rule below 'B.'; it is a scan/fold artefact, not a sort."
+}

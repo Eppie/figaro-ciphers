@@ -1,0 +1,10 @@
+{
+  "record_id": "18750923-5",
+  "pass": "adj",
+  "image_sha256": "87802d877652fb34274fcd7384e896d0879ae802fb631dd9d7ca0ee80e44836e",
+  "ciphertext": "1.0.4.7 — 11.4.0.7 — 13.1.9.24.0.1.24.7 — 1.20.0.7 — 5.3.7 — 7.9.17.3.7.1.8 —¶24.3.9.1 — 57.1 — 28 — 8.4.7.2.1.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Adjudication from the source image: no literal space follows ¶; the visible left margin belongs to the two-line printed identifier 5.",
+  "agreement": "resolved"
+}

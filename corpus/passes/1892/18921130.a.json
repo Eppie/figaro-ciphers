@@ -1,0 +1,9 @@
+{
+  "record_id": "18921130",
+  "pass": "a",
+  "image_sha256": "64cdc98aedf33af7f2eefc87a0acf80a6a4c1edaf178ff0495740b5241051fc3",
+  "ciphertext": "77,43. <v> 155,24 . 265,4 . 221,12 . 217,4 . 112,6.145,4.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Terminal signature 'xv.' is printed solid after the full stop following 145,4 and is excluded; that preceding full stop remains in the body. Clear 'v' is marked as literal; all other points, commas, and spaces retained."
+}

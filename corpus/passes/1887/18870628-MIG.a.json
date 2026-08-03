@@ -1,0 +1,9 @@
+{
+  "record_id": "18870628-MIG",
+  "pass": "a",
+  "image_sha256": "26b188915c8c63cdd38f0404860ee407027d1e9ad5ea1c5a1e6df68547c60ac8",
+  "ciphertext": "<Reçu let.> 111 <for ever.> 5511.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French plus the English phrase 'for ever.', with two digit groups. 'let.' is a printed abbreviation and is left unexpanded. No point is printed after the first group (111). Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body."
+}

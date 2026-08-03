@@ -1,0 +1,9 @@
+{
+  "record_id": "18921203",
+  "pass": "a",
+  "image_sha256": "5785321c9ed0876aaabe32137df738f0c68ff3b617c4734c8e9f7e78380ab01f",
+  "ciphertext": "<Sauf> 88,2 <irai> 52,31 . 286,11 <s. r. 6 h. soir.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Printed French cleartext, including the clear time '6 h.', is marked in angle brackets. The three numerical code groups and all spaces and punctuation are retained; no separate label or signature is visible."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18870601-MIG",
+  "pass": "b",
+  "image_sha256": "be2e36051f050ec161d89eafde6b2f9c4f3a28e9ce247f3b0ff99a52561e036c",
+  "ciphertext": "<Reçu lettre. Courage!> 1115111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Printed French plaintext then one digit group. No em dash after the label here: it reads 'MIG. Reçu'. Signature 'NO.' follows the digits without an em dash. The glyph after 'Courage' is an exclamation mark (narrow tapered bar with separate dot, w=9px), NOT a 1 or l; the seven digit glyphs are w=18-20px with top flag and foot serif, the fourth is a 5. Confirmed by segmentation at two thresholds."
+}

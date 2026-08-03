@@ -1,0 +1,9 @@
+{
+  "record_id": "18780418-MA",
+  "pass": "a",
+  "image_sha256": "ea4c12ce037da6a55639825f45afc202ac67b368287af0ae146a29f0222af149",
+  "ciphertext": "<Je suis ici (>lngc2chc2<) jusq. 25. As-tu reçu let.? Ecr. 19 F.>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line. Label 'MA.' excluded. The parenthesized mixed cipher run is left outside literal spans while the printed French, including both parentheses, dates, question mark, and abbreviations, is marked as cleartext."
+}

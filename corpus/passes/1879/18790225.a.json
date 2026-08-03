@@ -1,0 +1,9 @@
+{
+  "record_id": "18790225",
+  "pass": "a",
+  "image_sha256": "1dee3bded5f40e968a145b9b1e9f2ce314f2d9f0a1bc66680b8cf390af987370",
+  "ciphertext": "19. 24. 108. 6. 4. 2. 22. 48. 64. 99. 10. 8. 7. 1.¶88.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two lines between horizontal rules. A large bold two-line drop initial stands at the head (x=13-59, y=23-117, i.e. spanning both lines) and carries its own oversized point on the second line's baseline (x=67-81, y=97-116). It is excluded from the ciphertext as the printed label, but the archive identifier for this record is empty, so it is recorded here: a narrow bold oval with a slit counter and slightly pointed apex and foot, genuinely ambiguous between the figure 0 and the capital O, followed by a point — i.e. the label reads '{0|O}.'. The identical initial heads 18790306 in this batch. The trailing signature '— P.' on line 2 (em dash about 51 px wide at y=92-101, roman capital P, point) is excluded from the ciphertext. Every cipher group on line 1 is closed by a baseline point; the last group on line 2 is likewise closed. Line 1 is spaced out for justification from '99.' rightwards (inter-group gaps of 44-48 px against 25-29 px earlier on the line); this is transcribed with single spaces throughout. An irregular ink blot sits on the bottom rule at about x=728-758, y=112-129, well below the text and with no letterform; it is not transcribed. Faint bleed-through in the lower right of the clipping is ignored."
+}

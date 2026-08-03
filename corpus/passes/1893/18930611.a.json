@@ -1,0 +1,9 @@
+{
+  "record_id": "18930611",
+  "pass": "a",
+  "image_sha256": "4c83c45b9403fa6b5191bb1d8896a81295286d36cd9d86457608f0aa47cd1eb1",
+  "ciphertext": "220,12 89,49 2,28 247,33 <et> 379,31. 31,13 101,14 <à C.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line; accent and terminal capital abbreviation marked literally."
+}

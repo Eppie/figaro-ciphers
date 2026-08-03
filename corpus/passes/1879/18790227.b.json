@@ -1,0 +1,9 @@
+{
+  "record_id": "18790227",
+  "pass": "b",
+  "image_sha256": "9b99c15d69a6362c1d706989eb51d199d759b314ee9ad42c1474730edbdc6dee",
+  "ciphertext": "17 32236 1 2 34830-37 12733 2045 15423-12 18514.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line; no printed label and no signature. Two groups carry a printed hyphen ('34830-37' and '15423-12'); both are short mid-height rules about 22 px long, much shorter than the em dashes elsewhere in this batch. The '223' of '32236' and the '3-' of '15423-12' are joined in the print."
+}

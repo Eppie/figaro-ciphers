@@ -1,0 +1,9 @@
+{
+  "record_id": "18840611-S",
+  "pass": "a",
+  "image_sha256": "c46a802d7b4cea233e5c3dd2944c89b95c30b49f87093cdef09885077108d7b1",
+  "ciphertext": "a074 o5ff a5eo arrd 17cd n6p4 74e 8g 467e6.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "One printed line. Label 'S —' excluded. Digit zero versus lowercase o was checked directly: a074 contains a full-height 0; o5ff begins with x-height o; a5eo ends in x-height o. Final point retained."
+}

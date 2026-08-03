@@ -1,0 +1,9 @@
+{
+  "record_id": "18880510-B4",
+  "pass": "a",
+  "image_sha256": "1c0c7f223948866f00e77dd7eb431cff9bbb974401dd42fbd5ac10e82052e670",
+  "ciphertext": "g2.,<reçu lett,>g5,<sens ta pens. si chère veille sur>¶<moi,> b9. <aurai courag.,> n4,<lux,>n6,n8.<Meudon.>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Two printed lines. Label is a two-line bold drop-cap B followed by '4.' in body type, i.e. 'B4.'; excluded, matching the identifier. The label is set solid against the first cipher cell - the gap between '4.' and 'g' is 7 px where word spaces on this line are 16-23 px - so the ad opens 'B4.g2.,'. Trailing 'M1.' excluded as the signature: it stands after the closing 'Meudon.' at the end of line 2, and at 12x the second glyph has a diagonal apex flag and a foot serif projecting both sides of the stem, so it is a numeral 1, not l or L. Scoping follows the B4 family convention of 18880502/18880624: digit-bearing tokens stay outside <> as ciphertext, runs of readable French are wrapped in <> with their punctuation and never expanded; the codeword-like 'lux' and the place name 'Meudon' are therefore inside <>. 'g2.,' carries a period and then a comma. Spacing measured from column ink runs: word spaces are 16-23 px, intra-word gaps 3-8 px. Line 1 is set solid from 'g2.,reçu' through 'lett,g5,sens' with no space after either comma; word spaces occur only before 'ta', 'si', 'chère', 'veille' and 'sur', and after 'pens.'. On line 2 the gap between the comma of 'courag.,' and 'n4' is 13 px, roughly twice the 6 px a comma-then-letter pair shows elsewhere in this clipping, so a space is recorded there; from 'n4,' onward the line is solid to the end ('n4,lux,n6,n8.Meudon.M1.'). Faint bleed-through across both lines and a clipped fragment of the line above at the top edge; ignored. Rules above line 1 and below line 2 are the clipping border."
+}

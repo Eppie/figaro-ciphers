@@ -1,0 +1,9 @@
+{
+  "record_id": "18870701-MIG",
+  "pass": "b",
+  "image_sha256": "1112dfb19b9efc6fd6eff8ab3637dd0b2cb86a294fccc5cb72e9b1565acfc502",
+  "ciphertext": "<Reç. let. grand merci.> 1155111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Abbreviations 'Reç.' and 'let.' left unexpanded; 'grand' lowercase as printed. Seven digit glyphs 1,1,5,5,1,1,1 then a full stop; the two 5s are adjacent (866-889, 893-916). A 3-px speck at x=839-841 between the first two 1s is ink noise, not a glyph."
+}

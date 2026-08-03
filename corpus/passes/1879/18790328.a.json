@@ -1,0 +1,9 @@
+{
+  "record_id": "18790328",
+  "pass": "a",
+  "image_sha256": "06c7d235f19f3ad219587096419cbc7fede8a0dc5a905d4cce8cd8121fb1f946",
+  "ciphertext": "910837 02900227 0033709 3 <Tours>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Terminal R. excluded as signature. Tours is printed in clear and marked as a literal span; digit groups and spaces retained. No punctuation is printed between Tours and the excluded signature."
+}

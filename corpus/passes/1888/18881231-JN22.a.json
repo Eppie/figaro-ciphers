@@ -1,0 +1,9 @@
+{
+  "record_id": "18881231-JN22",
+  "pass": "a",
+  "image_sha256": "0b0df3eeb31d70f51d8d4f3a68c7499bff3f34fda68a2b74b11d7fb9f4f8ff38",
+  "ciphertext": "<Env ses v de b.an à sa> 90 <qu'il> 100 13 13 75 40.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. J.N 22 label excluded. Readable French runs are scoped in angle brackets and numerals remain outside. Env has no point; b.an has one internal point; apostrophe in qu’il is recorded as ASCII."
+}

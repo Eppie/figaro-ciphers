@@ -1,0 +1,9 @@
+{
+  "record_id": "18781126",
+  "pass": "a",
+  "image_sha256": "e7e14069716891294a41f7b56a7cc8be5377fc0e14bf8e959b741abe6a057bf6",
+  "ciphertext": "045091300108295821732161640293202610328181045902 .",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. One continuous 48-digit run followed by a visibly spaced full stop; every digit was checked across overlapping enlarged crops."
+}

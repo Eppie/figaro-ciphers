@@ -1,0 +1,9 @@
+{
+  "record_id": "18880627-B4",
+  "pass": "a",
+  "image_sha256": "a111bd8977a15a5169e26d183efe31c28708c28da5860405e9023674342480fa",
+  "ciphertext": "g2, <rec. petit mot,ces> 2 <mots cour. Paris. adou.>¶<tristes., sout. cour.,> b9 <et à ce moment où> m8, <où>¶g7 <pour ton bonh.,> m4, c9, <France, Lux,>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Three printed lines. Label is a two-line bold drop-cap B followed by '4,' in body type, i.e. 'B4,'; excluded, matching the identifier. Trailing bold 'M1.' excluded as signature: it is set in a heavier face than the surrounding roman body and stands after the body's closing comma. At 12x the glyph after the bold M is a numeral 1, not L - it carries a diagonal flag descending left from the apex and a foot serif that projects on both sides of the stem, where an L of this face has no apex flag and a foot serif on the right only. The comma printed after 'Lux' is retained inside the literal span because it is printed before the signature. Scoping follows the B4 family convention already used for 18880502 and 18880624: every digit-bearing token stays outside <> as ciphertext and runs of abbreviated French are wrapped in <> with their punctuation, unexpanded. The isolated '2' in 'ces 2 mots' is therefore left outside the literal spans - it cannot be shown to be a plain-French numeral rather than a cipher cell, and the same treatment was given to 'les 2 depeches' in 18880502. 'mot,ces' is printed solid with no space after the comma; 'tristes.,' carries a period followed by a comma even though the word is not abbreviated; 'sout. cour.,' likewise ends period-comma. Faint bleed-through specks between the lines and to the right of the signature; ignored. Rules above line 1 and below line 3 are the clipping border."
+}

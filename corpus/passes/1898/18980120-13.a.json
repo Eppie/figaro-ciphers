@@ -1,0 +1,9 @@
+{
+  "record_id": "18980120-13",
+  "pass": "a",
+  "image_sha256": "8f1c2d5941d52403887bc03c98ad6a939a128a9fa4e7e089bcf8f9d99f85f1ef",
+  "ciphertext": "ren bhse q voud emb m P di tt m am mafl j r é n lui.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between two rules. Label '13' at left excluded; it is set close, only 8 px from the following r. The f and l of 'mafl' are printed as the fl ligature sort (one piece of type, 32 px, tops joined); it is given as the two letters f l because that ligature is a printing convention rather than a spelling, unlike the oe sort. Acute accent on the lone é. Word division is the weak point of this line: it is heavily letterspaced for justification, so measured column gaps run 1-5 px inside groups, 9-15 px at unmistakable spaces, and five gaps land in the valley at 7-8 px. Read with 8 px and above as a space, which is what makes the line self-consistent (é|n and n|l both measure 11, so 'é' and 'n' cannot be one group while 'n lui' is two). The two 7 px gaps are read as solid: a|fl inside 'mafl', and i|. before the closing period, which matches the 5-8 px pre-period gaps seen elsewhere in this family. The alternative grouping a second reader may reach is 'mafl jr én lui.' - the difference is 1 px of lead, not glyph identity. No signature."
+}

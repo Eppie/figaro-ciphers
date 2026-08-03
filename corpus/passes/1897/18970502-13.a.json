@@ -1,0 +1,9 @@
+{
+  "record_id": "18970502-13",
+  "pass": "a",
+  "image_sha256": "43483e1769210d1e96137f7f96e6e8df7bf1132d1fba6fef413a50b6457196a0",
+  "ciphertext": "cœ.asp.k.vr.sou.je m.je ad.gâ.moi bes.pr résis.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between two rules. Label '13' at left excluded. The second glyph is the oe ligature sort (a single piece of type, 42 px wide against 24-30 px for a plain o or e) and is transcribed as the single character œ, not expanded to 'oe'. Three accents occur and differ: circumflex on 'gâ', acute on 'résis'. Word spaces measure 15-20 px against 1-10 px inside groups, so only four spaces are present, before 'm.je', 'ad.gâ.moi', 'bes.pr' and 'résis.'; the wide-looking gaps inside 'je' are the descender of j and are not spaces. No signature."
+}

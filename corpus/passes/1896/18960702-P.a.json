@@ -1,0 +1,9 @@
+{
+  "record_id": "18960702-P",
+  "pass": "a",
+  "image_sha256": "d50cd9d8856702d76175a9661a2033c4a0d6a67d86695234377bc36a582e1449",
+  "ciphertext": "Abago epir bajo avar lamo ivo adivo dora¶balo elvir suis toujours cobro par mille¶colmo guro.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Three printed lines beside a two-line bold drop-cap P; the P and the em dash that follows it are the label and are excluded. Line 3 ends 'colmo guro. — C.': the point closes the body and is transcribed, while the em dash and the C. after it are the signature and are excluded. This is the advertisement that fixes the reading of the bare 'C.' at the end of the other 1896 P advertisements as a signature rather than as body text. The body mixes plain French (suis, toujours, par, mille) with code words (Abago, epir, bajo, avar, lamo, ivo, adivo, dora, balo, elvir, cobro, colmo, guro); no <literal> spans are used because the two are set identically and separating them would be a decipherment judgement. Line 1 breaks after dora and line 2 after mille, neither with a hyphen. Small specks sit above the line between the em dash and Abago and above elvir and suis; they are grime and are not transcribed."
+}

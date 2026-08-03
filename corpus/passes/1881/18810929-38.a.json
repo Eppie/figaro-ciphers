@@ -1,0 +1,9 @@
+{
+  "record_id": "18810929-38",
+  "pass": "a",
+  "image_sha256": "1edaab723e8ffe6bd4c3cc483a27ea80206e4d7614f5c30280f561c60d6f146c",
+  "ciphertext": "2596 3686 2428, 24146 35003 9060 21695.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Numeric groups are clear throughout."
+}

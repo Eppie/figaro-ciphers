@@ -1,0 +1,9 @@
+{
+  "record_id": "18930725",
+  "pass": "a",
+  "image_sha256": "de0155ecde45afe097b20a0e8294f428262cae380a208056c9465586128a02db",
+  "ciphertext": "324,30 <serai> 68,50 238,8 211,36186,56 <q.v.>391,25.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Terminal signature “Géo.” excluded. The adjacent numeric groups 211,36186,56 are printed without a space."
+}

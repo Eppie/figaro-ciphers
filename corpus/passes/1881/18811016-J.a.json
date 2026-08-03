@@ -1,0 +1,9 @@
+{
+  "record_id": "18811016-J",
+  "pass": "a",
+  "image_sha256": "d865590d6c152cf3420c4997c25518ec282fbec4de04f4e3d677d0851bc6f88d",
+  "ciphertext": "<Où es-tu><?> <très-inq. pas compris.> zfkqfkepkelng-33.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line. J. label excluded. The printed question mark attached to tu is encoded as <?> so it is not parsed as uncertainty; the two surrounding readable French runs are scoped in angle brackets. Abbreviations and terminal hyphen-33 retained exactly."
+}

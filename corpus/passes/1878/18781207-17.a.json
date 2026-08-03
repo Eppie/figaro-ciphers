@@ -1,0 +1,9 @@
+{
+  "record_id": "18781207-17",
+  "pass": "a",
+  "image_sha256": "69acba2ae9e256c08b9cad9c1f68d8dea30b83823c4891215b7cee31d20c79c0",
+  "ciphertext": "148.29 124.20 149.5 24.23 126.25 286 8 288.23.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Space between printed 286 and 8; no separator glyph is visible."
+}

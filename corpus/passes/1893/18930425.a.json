@@ -1,0 +1,9 @@
+{
+  "record_id": "18930425",
+  "pass": "a",
+  "image_sha256": "722cce43e7c0cf27a099199f876aadd8588ca58960882b037382c0fb1b0b86eb",
+  "ciphertext": "390,2 270,16 138,15. 235,27 38,20 237,32. 235,22 <q p.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line with printed sentence stops and terminal plaintext initials preserved."
+}

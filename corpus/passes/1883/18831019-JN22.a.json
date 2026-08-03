@@ -1,0 +1,9 @@
+{
+  "record_id": "18831019-JN22",
+  "pass": "a",
+  "image_sha256": "aeb7d04affba1554e03b70cb30f8d0a5cf087f4f6f66e8a803506c7a78575300",
+  "ciphertext": "19 <de la Monnaie.> 100 50 13 75 90 40.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between two rules. Label 'J. N. 22.' at left excluded; no dash separates label from message. The whole clipping, label and message alike, is set in a noticeably heavier face than the other ads of this family and the paper is coarse-grained, but every glyph is legible at 12x. The message opens with the numeral '19', which carries no full stop and is followed by a full word space before 'de'; it is left outside the literal span because every digit must stay in the verifiable ciphertext. The French run is kept exactly as printed with no expansion and is not abbreviated here ('de la Monnaie.'), with a capital M. Separators differ from the siblings: the six trailing groups are divided by spaces alone, with no full stop between them - verified group by group at 6x - and only the last group carries a terminal full stop. The line ends at '40.' - the rules taper to a finished end and roughly a sixth of the clipping width past it is blank, so nothing is cropped off the right. No signature."
+}

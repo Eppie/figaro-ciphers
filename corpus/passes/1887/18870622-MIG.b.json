@@ -1,0 +1,9 @@
+{
+  "record_id": "18870622-MIG",
+  "pass": "b",
+  "image_sha256": "7df206f6678245b9a742065c6c8d1b5c8d64403b50d04cd2eaf4f40b0ac04231",
+  "ciphertext": "<Merci pour tout.> 111111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Heavily inked, blotchy impression with strong bleed-through: mirrored text from the reverse of the sheet fills the right third of the clipping after 'NO.' and is ignored. A faint half-height smudge sits between 'tout.' and the digits (x~638-643, peak ink 10 vs ~38 for real glyphs); read as bleed-through/speck, not a printed glyph, so it is not transcribed. Six digit glyphs confirmed: segmentation at threshold 90 gives 663-682, 691-709, 718-739, 741-761, 768-785, 794-811, all uniform width 18-22 and full height, then a full stop; two independent high-magnification crops (three glyphs each) agree."
+}

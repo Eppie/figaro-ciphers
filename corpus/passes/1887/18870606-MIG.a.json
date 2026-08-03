@@ -1,0 +1,9 @@
+{
+  "record_id": "18870606-MIG",
+  "pass": "a",
+  "image_sha256": "a60a9eeb7a38aaec4711ef9d2ab84a65d356503eb684a296162b655613609fce",
+  "ciphertext": "<Reç. lettre. Espoir confiance!> 11.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with a two-digit group. 'Reç.' is a printed abbreviation and is left unexpanded. 'confiance' is set with an fi ligature. The mark after 'confiance' is a printed exclamation point, not a 1 or an l. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body."
+}

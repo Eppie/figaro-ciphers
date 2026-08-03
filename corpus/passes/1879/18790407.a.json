@@ -1,0 +1,9 @@
+{
+  "record_id": "18790407",
+  "pass": "a",
+  "image_sha256": "4a85ddcc9b9a08e345205b9724ab79fa22413033a3a4d346df5dd958cf6d391c",
+  "ciphertext": "1082. <C'est> 44—, 189. <Nous> 48,672,99. <Depuis> 458,326.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Terminal X. excluded as signature. The three French words are printed in clear and marked as literal spans. Apostrophe, em dash followed by comma, numeric commas, spaces, and periods retained."
+}

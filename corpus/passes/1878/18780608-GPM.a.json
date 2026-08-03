@@ -1,0 +1,9 @@
+{
+  "record_id": "18780608-GPM",
+  "pass": "a",
+  "image_sha256": "1d5433689eddbc2c5f83919e10e219dd8072d1cf2fe8c7771c15ee3d17f2bbf3",
+  "ciphertext": "<Suis à Paris dep. q. q. j. trist. de pens. q. tu n.>¶<viens pas. Que faire? t'emb.> 105 70643404404. <rép.>¶<vit. à init. p. r. Théât. Franc.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Three printed lines preserved with ¶. Large drop-cap label 'G. P. M.' excluded. Printed French cleartext is marked in angle brackets; the groups 105 and 70643404404 remain outside. Accents, apostrophe, question mark, points, and case retained."
+}

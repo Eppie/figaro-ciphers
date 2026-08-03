@@ -1,0 +1,9 @@
+{
+  "record_id": "18921202",
+  "pass": "a",
+  "image_sha256": "93a7861ac8ba8358fd67e3fa6c550a6c79c74cc7ba64594cdda3e669fad0542f",
+  "ciphertext": "0,13.378,30 <serai> 334,33.187,56.88,44.100,18. 52,31.¶286,11. <Chambre Députés. Si venez pas> 113,30.¶187,56 <et> 365,27 . 220,26 . 262,28",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Three printed lines preserved with ¶. Oversized two-line label '3' excluded; terminal signature 'nt.' excluded. Printed French cleartext is marked in angle brackets; solid and spaced point junctions retained."
+}

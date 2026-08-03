@@ -1,0 +1,9 @@
+{
+  "record_id": "18790510-GDM",
+  "pass": "a",
+  "image_sha256": "c923aab7aabbb95c777dd3d46e86faf755ea751137afff6ec8854c900a968aa7",
+  "ciphertext": "96 50 110 10 40561 57 10 3 71 36. 9 10 6¶3 40 4 19 10 5 106 0 14 3 90235 10 11035 695 10¶64 40 10 4024 105 9 10 30 103 103 90 10 110.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Excluded the printed label “G. D. M.”; numerical groups and original line breaks preserved."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18880523-B4",
+  "pass": "a",
+  "image_sha256": "f24862a4a507060599e6fcee6e3910e2bd5e521042a8ed979c7eb69938a18692",
+  "ciphertext": "g2, <reç. 3o let. av. fleur,> g5, <lect. adouc.chag.si>¶<cruel, uniq. esp. en toi,> d6,c4,c9,d8,m8,n8,<lux>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Two printed lines. Label is a two-line bold drop-cap B followed by '4,' in body type, i.e. 'B4,'; excluded, matching the identifier. The drop cap spans both lines, so line 2 starts at 'cruel'. Trailing 'M1' excluded as the signature: a 20 px word space after 'lux', then M, then the second glyph at 18x is a vertical stem with a diagonal apex flag at upper left and a two-sided foot serif, i.e. a numeral 1, not l or L; no period follows it. Scoping follows the B4 family convention of 18880502/18880519: letter+digit tokens stay outside <> as ciphertext, runs of abbreviated French stay inside <> unexpanded, and codeword-like 'lux' is inside <>. The raised glyph in '3o' is a CLOSED RING at 24x - fully enclosed counter, no crossbar and no aperture - so it is a superscript o (or the ordinal/degree ring), definitely not a superscript e; it is kept inside the literal span because, as in the '2eme' of 18880519, the raised suffix makes it one ordinal word. Spacing measured from column ink runs: word spaces are 14-25 px, intra-word gaps 2-7 px. Line 1 is set with normal word spaces up to 'lect.', then 'adouc.chag.si' is solid across both periods (gaps 4-7 px). Line 2 is solid from 'd6,' through 'n8,lux' (gaps 1-6 px); the only word spaces on line 2 are after 'cruel,', 'uniq.', 'esp.', 'en', 'toi,' and before the signature. 'reç.' carries a cedilla. An ink speck sits above the 4 of 'c4'; faint bleed-through across both lines and along the right edge; heavy rules top and bottom are the clipping border. All ignored."
+}

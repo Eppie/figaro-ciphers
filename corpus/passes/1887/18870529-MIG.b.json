@@ -1,0 +1,9 @@
+{
+  "record_id": "18870529-MIG",
+  "pass": "b",
+  "image_sha256": "a16e598045d40fda77c0942b858f0f76b4742c9f98433ae49041334ac23f6d80",
+  "ciphertext": "<Nouveau merci pour lettre.> 114511.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed French plaintext followed by one digit group; only the digits are cipher, recorded outside <>. Label set as 'MIG. —' (spaced em dash); signature 'NO.' is preceded by an em dash: '114511. — NO.'. Digit run confirmed by column segmentation: six glyphs 1,1,4,5,1,1 plus a full stop; the third glyph is a 4 (enclosed counter, crossbar right of stem), distinct from the 1s."
+}

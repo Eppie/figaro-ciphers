@@ -1,0 +1,9 @@
+{
+  "record_id": "19000821-FL",
+  "pass": "a",
+  "image_sha256": "2852bafadda53855bfe9523c8cb29fd185ecfb77048288e58e105228394552c3",
+  "ciphertext": "<Suis> 4.5.1.3.4.5. <Attd nouv. avec impat. B. à t.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Manual image transcription. FL label and terminal C. C. excluded; plaintext French marked literally."
+}

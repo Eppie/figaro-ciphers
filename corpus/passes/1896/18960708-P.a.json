@@ -1,0 +1,9 @@
+{
+  "record_id": "18960708-P",
+  "pass": "a",
+  "image_sha256": "6ae208c089a60eeb3fafe76a5c40c8624c8138039bcd50c7378a4410908a8bf3",
+  "ciphertext": "Avant abalo abat cafou première impression¶ymdequenif-très fav. déj. guvo revan corno-¶pour cam",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Three printed lines beside a two-line bold drop-cap P; the P and the heavy point beside its foot on the second line are the label and are excluded, and the closing 'C.' on line 3 is the signature and is excluded, matching the '— C.' signature of 18960702-P. No em dash after the P. The body mixes plain French (Avant, première, impression, très, fav., déj., pour) with code words (abalo, abat, cafou, ymdequenif, guvo, revan, corno, cam); no <literal> spans are used because the two are set identically and separating them would be a decipherment judgement. Two hyphens are printed and both are kept as printed: one inside the line joining ymdequenif to très (set with 4 and 7 pixel gaps, against 25 to 31 pixel word spaces elsewhere on that line), and one closing line 2 after corno. The long word of line 2 ends in n then i, not in m: the group at x358-397 is three stems, but only the third carries a dot, and the m of ymdequenif at x163-200 carries none. The body ends at cam with no terminal point. A small mark sits under the drop cap at the level of line 3, and a band of specks crosses line 3 at cap height; both are outside the setting and are ignored."
+}

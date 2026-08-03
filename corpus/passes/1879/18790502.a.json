@@ -1,0 +1,9 @@
+{
+  "record_id": "18790502",
+  "pass": "a",
+  "image_sha256": "678e599be11d37b6857f474bbc002393cd03f7430a886e32fdd3b9c77f9db5a8",
+  "ciphertext": "260505909 05600200390303909 0019 57019 8608001¶9001 096002003905001 3 02900227.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines. The oversized initial 2 is part of the first group; following dash and R. excluded as signature delimiter and signature. Exact digit groups, spaces, line break, and terminal ciphertext period retained."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18790727",
+  "pass": "a",
+  "image_sha256": "124fde63f21f245b32c22f531a332c91d19aa739a803c863fe3c6b1592efc463",
+  "ciphertext": "1000 5370990809 029 890019 04308001h9 370499",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Terminal plaintext signature “R.” excluded. Lowercase h in the fifth group is clearly distinct from the digits."
+}

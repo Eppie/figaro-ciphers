@@ -1,0 +1,9 @@
+{
+  "record_id": "18800828-LC15",
+  "pass": "a",
+  "image_sha256": "0dfd368e4839694ac48f210def96b783feed0131ebb19068dfb1efbb4dd20bad",
+  "ciphertext": "96709 m 5 i o 3 p 9 i u 5 s p m o g i 5 y 9 mgs37.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line (text band y=17-69; the bands at y=4-15 and y=74-87 are the clipping frame rules). Label 'L. C. 15.' at x13-207, with NO em dash after it (compare the 1879 LC15 ads); label excluded. No signature. 29 cipher glyphs plus a terminal full stop. SPACING: this ad is spaced, unlike the 1879 LC15 ads which are one unbroken run, so the spaces are recorded. Column-profile segmentation at threshold 140 gives 29 ink groups whose inter-group gaps are strictly bimodal with an empty valley between 6 px and 9 px: 1,1,2,2,3,5,6,6 px inside '96709' and 'mgs37', versus 9,10,10,10,11,12,13,14,15,16,17,17,17,18,18,18,19,19,20 px everywhere in the middle. Cross-checked by advance width (left edge to left edge minus the glyph body measured from the tight runs): the tight pairs carry 0-3 px of extra advance, every middle pair carries 7-18 px, i.e. about one space body. Each such gap is written as a single space regardless of its measured width; the width variation is consistent with the line being justified to the full column measure (ink runs x13-1281 in a 1293 px image), so the spaces may be the compositor's rather than the advertiser's. 'gs' at x1167-1216 prints as one touching ink group but is g then s at 20x. 'u' at x683-714 joins at the foot and has top serifs on both stems, so it is u, not n. The three 'i' glyphs all carry dots. 'o' (x498, x909) is rounder and shorter than the narrow oval '0' at x307."
+}

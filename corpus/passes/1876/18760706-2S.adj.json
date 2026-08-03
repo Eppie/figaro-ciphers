@@ -1,0 +1,10 @@
+{
+  "record_id": "18760706-2S",
+  "pass": "adj",
+  "image_sha256": "7c2ea91e1ae79b7814ae529ae5cb23a595dc41b5c33aaea105120940b8c5fc98",
+  "ciphertext": "<Merci de ta b. lett., ma b. a. Je n'espère pas all. à P.¶ma pen. est touj. avec t. Le> e4slno2sns2 <pas après 3.¶Ecr. d'av.>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Resolved the two passes against the image: exact three-line setting preserved; plaintext span continues across printed line breaks; label 2 S. and terminal signature PAA. excluded.",
+  "agreement": "resolved"
+}

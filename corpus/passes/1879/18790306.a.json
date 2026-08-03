@@ -1,0 +1,9 @@
+{
+  "record_id": "18790306",
+  "pass": "a",
+  "image_sha256": "a45469bb8b5f8afe6032547aec901216ca123f4e855e3295eaafb12aa4846dec",
+  "ciphertext": "0399520827 09304927 05305001909 089103304909¶039001089 910870837 06600208 09304927 043001705¶0019 5701909",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Three lines between horizontal rules. A large bold drop initial stands at the head, indenting lines 1 and 2 (x=12-62, y=29-113) while line 3 runs full measure from x=14. It is excluded from the ciphertext as the printed label, but the archive identifier for this record is empty, so it is recorded here: a narrow bold oval with a slit counter, genuinely ambiguous between the figure 0 and the capital O — i.e. the label reads '{0|O}'. It is the same sort as the initial on 18790225 in this batch, though here it carries no point. The trailing signature 'R.' at the end of line 3 (x=342-398) is excluded; the same initial signs 18790304 and 18790313. No points, commas or other punctuation occur anywhere inside the cipher: groups are separated by word space only. The 4 in the second group of line 1 (x=484-499) printed with a very light diagonal; it is read as 4, not 1, because it has a crossbar at y=45-50 with the stem and a foot serif continuing below it to y=58, which the 1 of this fount (a flag, an unbroken stem and a foot serif at the baseline only, e.g. x=221-231 on line 2) does not. Line 1 is spaced out for justification, with inter-group gaps of 46-57 px against 23-24 px on line 2; single spaces are used throughout. A 3 px speck at x=363-365 on line 1, small marks at the extreme left edge (x=2-9) on lines 1-2 which belong to the clipping edge rather than to this advertisement, and a 1 px speck at x=647 on line 3 are all ignored."
+}

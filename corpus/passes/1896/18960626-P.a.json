@@ -1,0 +1,9 @@
+{
+  "record_id": "18960626-P",
+  "pass": "a",
+  "image_sha256": "0c89f854423694fc328a74052c372399d3730085ce202d459e4b216931c00f5c",
+  "ciphertext": "Ag{a|à}r meil. que jam. corno part.",
+  "grade": "B",
+  "charset": "latin",
+  "notes": "Single printed line. The opening bold 'P.' is the label and is excluded; the closing 'C.' is the signature and is excluded, matching the '— C.' signature of 18960702-P. The body mixes plain abbreviated French (meil., que, jam., part.) with code words (Agar, corno); no <literal> spans are used because the two are set identically and separating them would be a decipherment judgement. The ambiguity is the second a of Agar: a slanted wedge 10 by 9 pixels sits centred over it, the right size and position for an accent and leaning top-left to bottom-right, that is grave rather than the acute of the é sorts in 18960630-P. Against that, this family of clippings throws accent-shaped grime into the band above the line: a second mark of the same size sits over the following r here, and 18960704-P carries identical ticks over both the a and the g of Abago, where no accent can belong. The bare a is therefore given first, with the accented reading kept as the alternative. Points are printed after meil., jam. and part."
+}

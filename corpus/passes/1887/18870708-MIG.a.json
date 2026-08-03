@@ -1,0 +1,9 @@
+{
+  "record_id": "18870708-MIG",
+  "pass": "a",
+  "image_sha256": "e827f6632898a84a429ada35525ea3caaba345045f1c09a180f957cc2ad16ec4",
+  "ciphertext": "<Rec. let.> 1155511. <Gaie> III",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line. Label 'MIG. --' (with em dash) and the trailing signature 'NO.' are excluded from the ciphertext. Seven-digit group 1155511 read on a uniform ~26 px tabular pitch (glyph starts 462, 489, 513, ~538, 566, 594, 618); the three wide glyphs are 5s, the four narrow ones digit 1s with the hooked left flag. The final group is three capital letters I, not digit ones: 22 px letter pitch (x=817/840/862) and symmetric bilateral slab serifs matching the capital I of the label 'MIG.'. No point is printed after 'III'; the point belongs to the signature 'NO.'. 'Rec.' and 'let.' are printed abbreviations and are left unexpanded."
+}

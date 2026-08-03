@@ -1,0 +1,9 @@
+{
+  "record_id": "18790517",
+  "pass": "a",
+  "image_sha256": "6bcec14a09dab131aba00a6636cfa2ce9e76db3b5527fa11f94f648bd4c386ba",
+  "ciphertext": "17 149.12 309.1.2 200.27 22.11",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line with no label or signature. Exact digit groups, internal periods, and spaces retained; no terminal punctuation is printed."
+}

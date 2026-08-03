@@ -1,0 +1,9 @@
+{
+  "record_id": "18930127",
+  "pass": "a",
+  "image_sha256": "90f6792717dd6fb61686d7f4faa49c996dd3320c1677b310d6424d27f718a7d1",
+  "ciphertext": "<Merci lettre. Tout me vaut mieux q. v.> 343,1 <ik.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Clear plaintext surrounding the lone numeric group marked literally."
+}

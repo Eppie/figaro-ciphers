@@ -1,0 +1,9 @@
+{
+  "record_id": "18791007-LC15",
+  "pass": "a",
+  "image_sha256": "eb419fd461fdcc120d731a3baf1a33904ef263cb9a66d59e6b00800e503106d5",
+  "ciphertext": "6mhd2m996momqad70m0g378dmh676m537¶0s7mg6m5mgd8367093pt6ms37umdgm096709my.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Two printed lines; ¶ marks the turn, which falls mid-run after '537' with no hyphen and no space. Label is 'L. C. 15.', set with a large bold two-line initial 'L.' at the far left spanning both lines, then 'C. 15.' on line 1; no em dash, the body starts straight after '15.'. Label excluded; no signature. Column-profile segmentation at threshold 140 was run on both lines to rule out word spaces: every intra-body gap is 3-7 px, whereas the label-to-body gap is 23 px (line 1) and 22 px (line 2), so the run is genuinely unspaced. Segment counts confirm 33 glyphs on line 1 and 37 plus the full stop on line 2, matching the reading. This ad introduces 'q' and 'a' ('momqad70'), not seen in the other 1879 LC15 ads; the 'u' of 's37umd' has a bottom join and top serifs on both stems, so it is not 'n'. The pairs '70' (line 1, x738-786) and 'm5' (line 1, x1157-1227) print as touching ink but segment into two glyphs each."
+}

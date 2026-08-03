@@ -1,0 +1,9 @@
+{
+  "record_id": "18871230-JN22",
+  "pass": "a",
+  "image_sha256": "08d96cf1525ecf9aa2859b22b3db94a082fe016081e618278c34aea76688beaf",
+  "ciphertext": "<Vœux sinc. santé, bonh.> 100 75 90 <inquiet.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. J. N. 22. label excluded. Readable French runs are scoped in angle brackets and numerals remain outside. œ ligature, acute accent, comma, spaces, and terminal period retained."
+}

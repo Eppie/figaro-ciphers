@@ -1,0 +1,9 @@
+{
+  "record_id": "18790222",
+  "pass": "a",
+  "image_sha256": "8ab9d1a28a04b89c5bb06f1d11ec5d7062ead40e3cd4adea3d4b2ea7b3aeb1c7",
+  "ciphertext": "8. 11. 44. 6. 9. 8. 728. 432. 219. 18. 19. 1. 40.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no printed label and no signature, and the archive identifier for this record is empty. Thirteen groups, each closed by a point that sits on the baseline (point ink about y=51-62 against a digit band of about y=18-62), so every separator is a full point and none is the raised mid-height point seen elsewhere in 1879. Group spacing is unambiguous: inter-group gaps are 26-34 px against intra-group gaps of 2-7 px. An irregular ink blot lies below the baseline between '8.' and '728.', at about x=437-455, y=62-79; it has no letterform, sits clear of the digit band, and is not transcribed. Faint mirrored bleed-through occupies the strip after '40.' from about x=1120 to the right edge and is ignored, as is a 1-2 px speck at x=578."
+}

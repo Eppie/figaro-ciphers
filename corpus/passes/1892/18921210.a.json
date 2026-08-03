@@ -1,0 +1,9 @@
+{
+  "record_id": "18921210",
+  "pass": "a",
+  "image_sha256": "8fdedd5d2887806336da5ff3c566eeda29599f002f458a3ce29e6055b3e2036a",
+  "ciphertext": "51,28 261,30 22,9 216,4 29,19. <à> 223,1 254,52",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Terminal signature 'o. n.' excluded. Printed clear 'à' is marked as literal; decimal commas, the point after 29,19, and all spaces retained."
+}

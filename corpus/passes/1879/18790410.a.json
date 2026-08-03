@@ -1,0 +1,9 @@
+{
+  "record_id": "18790410",
+  "pass": "a",
+  "image_sha256": "c274c68dafd7e748d08c16744ad753ebe9be3810438050dbec48a7f8461089f1",
+  "ciphertext": "72904n m 12b z2m90 k297 7980. 47.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line with no explicit label. Lowercase letters versus figures, exact groups, spaces, and both periods retained; final 47. remains part of the ciphertext because it is not an identifiable signature."
+}

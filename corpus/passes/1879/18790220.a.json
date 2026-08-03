@@ -1,0 +1,9 @@
+{
+  "record_id": "18790220",
+  "pass": "a",
+  "image_sha256": "25aeb6c0ad2777317ef0eb168f7246965a6a3aa267ab08f98b978141a06d5027",
+  "ciphertext": "7. 11. 48. 6. 1. 9. 224. 774. 9999. 28. 12. 3.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no label and no signature, and the archive identifier for this record is empty. Every group is closed by a baseline point (ink from about y=50 to y=59, against a digit band of about y=20 to y=61), so all twelve separators are periods — none is the raised mid-height point seen on 18790115 in this batch. The first 7 of '774' is a wrong-fount sort: distinctly bolder and about 10 px wider and 2 px taller than the second 7 of the same group and than every other digit on the line. Its identity as a 7 is not in doubt, so it is transcribed as a plain 7, but the substitution is recorded here because it is a compositor's fact about the setting rather than about the cipher. A 1 px speck at x=578 between '224.' and '774.' is noise and is ignored."
+}

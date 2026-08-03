@@ -1,0 +1,9 @@
+{
+  "record_id": "18870710-MIG",
+  "pass": "a",
+  "image_sha256": "6448ca146ac482e3741538c284732d834ca86c8b873b7708665d3973608783f0",
+  "ciphertext": "<Rec. let.> 555. <je le veux.> 1111. <Tien.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Label 'MIG. --' (with em dash at x=156-204) and the trailing signature 'NO.' are excluded from the ciphertext. Both cipher groups are digits, not capital letters: '555' sits on a 26-27 px tabular pitch (glyph starts 457/483/510) and '1111' on the same pitch (856/884/908/935), and each glyph of the second group shows the hooked left flag with no matching right-hand top projection, unlike the bilateral slab serifs of the capital I in the label 'MIG.'. 'Rec.' and 'let.' are printed abbreviations and are left unexpanded; the 'e' of 'let.' has its lower-right aperture closed by ink spread but the crossbar is clearly printed. A faint speck sits above the point after '1111' at x=966-973; it is bleed-through, not a printed mark."
+}

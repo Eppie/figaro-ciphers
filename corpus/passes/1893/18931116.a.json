@@ -1,0 +1,9 @@
+{
+  "record_id": "18931116",
+  "pass": "a",
+  "image_sha256": "f3618677ccf813c05764d26b538730c1a8d2a97ae1093135103907b036939113",
+  "ciphertext": "<A quoi bon> 335,56 <si> 14,14 <hors> 117,49 233,20 <de soi!>¶<Ma vie n’est q.>374,54 197,49 <Tous me> 262,22 228,24¶<Puis-je, dois-je m’y> 323,19 <psq. j. v.> 10,51 <p. tjs !>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Oversized initial A belongs to “A.” Three lines, hyphens, curly apostrophes, and closed-up q.374,54 preserved."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18790313",
+  "pass": "b",
+  "image_sha256": "6d38cce7f2e587b0064e216f21eb9029253b6d2a1e322676a67711af787b3687",
+  "ciphertext": "3 030870039 003905208927 096708 097 05600200393002¶9108709 5002889001 013089 0460020370509",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines plus a large display-size 3 set at the left margin as a drop cap spanning both lines (no full stop after it). It is transcribed first and separated by a space, although in print it butts against the first group (6 px, the same as an intra-group gap). The record carries no identifier in the archive, so the large 3 is treated as part of the advertisement rather than as a label. The ad ends 'R.', treated as the signature and excluded. Many digit pairs and one triple ('200') are joined in the print and were separated by inspection at 3-4x."
+}

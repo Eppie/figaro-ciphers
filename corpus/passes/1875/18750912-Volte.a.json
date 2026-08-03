@@ -1,0 +1,9 @@
+{
+  "record_id": "18750912-Volte",
+  "pass": "a",
+  "image_sha256": "01ea5be54d5d73bbb8ffd47747b2750b03abaf6164e45ec18600459ae1d9c0aa",
+  "ciphertext": "TROIS PECHES, une poire, six noix, trente raisins, dix abricots, onze frai-¶ses. Une brouette, une baladeuse, un fiacre, une calèche, un camion, une¶voiture de déménagements et ton cœur. Voila mon opinion. Si cette fois on y¶comprend quelque chose, je renonce à t’écrire par la voie de la presse.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "End-position signature Volte excluded; the French carrier text is retained as ciphertext because its word sequence is the apparent enciphered object."
+}

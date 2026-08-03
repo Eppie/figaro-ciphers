@@ -1,0 +1,9 @@
+{
+  "record_id": "18780928-MDG",
+  "pass": "a",
+  "image_sha256": "6ed139ae3ba6412374d55ba7d5437c4db986da2c9840a8060da393c1cccba1ba",
+  "ciphertext": "57 108810 30 1060109054 29 406 123 10 64 40 10 10.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Label 'M. D. G.' excluded; twelve numerical groups, spaces, and terminal full stop retained."
+}

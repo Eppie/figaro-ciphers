@@ -1,0 +1,9 @@
+{
+  "record_id": "18791015-LC15",
+  "pass": "a",
+  "image_sha256": "8f5ce9ba21bce054c20cfa42fda0513b348efe66a4a0603744a44e00fbd6f3fc",
+  "ciphertext": "Tgh2myt690d70012mh675mn5370s7mgys.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line, one unbroken run of 33 glyphs plus a terminal full stop. Label 'L. C. 15.' then a spaced em dash (16 px of white either side of a 51 px rule), both excluded; no signature. First cipher glyph is a CAPITAL T at the cap height of the label letters, recorded as printed. The '1' in '70012' is a digit: it has the angled top flag and a full two-sided foot serif, and it is 11 px wide against 21-24 px for the neighbouring digits, so it is neither a lowercase l (no foot serif in this face) nor an exclamation mark. 'mn' at x905-974 is m then n: three arched stems then two, verified at 12x. Column-profile segmentation at threshold 140 gives 33 glyph groups and a maximum intra-body gap of 9 px versus the 16 px label gap, so there are no word spaces anywhere in the run."
+}

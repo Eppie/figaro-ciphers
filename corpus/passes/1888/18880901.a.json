@@ -1,0 +1,9 @@
+{
+  "record_id": "18880901",
+  "pass": "a",
+  "image_sha256": "4fda12ae138abd5091ef3361885d6ea51c1d6df48b5b6cb7c8184e1f963a3294",
+  "ciphertext": "3640g 0727 3623 282 26992636 17 361724 68201 68201.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Lowercase g is confidently printed at the end of group 1; leading zero in group 2, spacing, and terminal point retained."
+}

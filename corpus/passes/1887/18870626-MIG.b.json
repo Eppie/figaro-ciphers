@@ -1,0 +1,9 @@
+{
+  "record_id": "18870626-MIG",
+  "pass": "b",
+  "image_sha256": "aeaa1039b2eafda71f443fbe4cc358ac3851faa9037978eb8dbbb436edb40ad9",
+  "ciphertext": "<Reçu let. Merci!> 11511 <for ever.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Digit group is embedded between plaintext and carries NO trailing full stop: 'Merci! 11511 for ever. NO.' The glyph before the digits is an exclamation mark (w=9, plain narrow bar) not a 1 (the 1s here are w=18-19 with flag and foot serif). 'for ever.' is lowercase here."
+}

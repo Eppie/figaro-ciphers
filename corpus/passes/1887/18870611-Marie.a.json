@@ -1,0 +1,9 @@
+{
+  "record_id": "18870611-Marie",
+  "pass": "a",
+  "image_sha256": "f5898fb2b395fccc5437144bdbb68545409367b64030d3a0ed664b8052b2eae0",
+  "ciphertext": "adajvajvfhdmèedmvjsàvejvyetevsl.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line. Marie label excluded; terminal V. excluded as signature. Continuous ciphertext has no internal spaces. Grave accents on è and à, the j in dmvjsà, and terminal period were checked on a 16x crop."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18870713-MIG",
+  "pass": "a",
+  "image_sha256": "f69883f1f8af331f60576f234d6f2855482b8e2a939ec7ffb45c82a66d657d99",
+  "ciphertext": "<Reç. let.> 1111. <Bientôt> 555. 11 <for ever.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line, heavily degraded by bleed-through from the reverse of the sheet. Label 'MIG.' and the trailing signature 'NO.' are excluded. Unusually for this family there is NO em dash after the label: the gap x=137-160 carries only bleed-through (min grey 58-68) where true printed ink reaches 0-7. The same test resolves three doubtful marks: the vertical stroke standing above the point after '1111' (x=486-494, min 74-80), the stroke after 'Bientôt' (x=731-738, min 60) and the stroke above the point after 'ever' (x=1112-1118, min 90) are all bleed-through, so the mark after '1111' is a plain point, there is no punctuation at all after 'Bientôt', and the mark after 'ever' is a plain point. Likewise the diagonal smudge at x=434-442 that appears to touch the third digit is bleed (min 61), not part of the glyph. All nine cipher glyphs are digits: the four-glyph group sits on a 22-26 px tabular pitch (stems 394/419/444/466) and the two-glyph group on the same pitch (859/884), and every glyph carries the left-only top flag of the digit 1 rather than the bilateral slab serif of a capital I. The label reads 'Reç.' here, with a clearly printed cedilla, where 18870710-MIG prints 'Rec.'."
+}

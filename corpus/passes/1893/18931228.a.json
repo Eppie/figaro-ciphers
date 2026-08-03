@@ -1,0 +1,9 @@
+{
+  "record_id": "18931228",
+  "pass": "a",
+  "image_sha256": "fc6b8c15938b9b6f56f09de9ef7d29ef508afd385a403ce808c7f8668dc4ebcb",
+  "ciphertext": "470,11 <tjs av.v.de> 74,21 <et de> 271,12 <j.v.> 130,40 <av.>¶314,29 17,7 <et v.>293,35 <en> 178,4 <de> 123,42 <d.v.>251,9.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Oversized initial 4 completes 470,11. Two lines and all closed-up abbreviation-number boundaries preserved."
+}

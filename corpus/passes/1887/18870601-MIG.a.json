@@ -1,0 +1,9 @@
+{
+  "record_id": "18870601-MIG",
+  "pass": "a",
+  "image_sha256": "be2e36051f050ec161d89eafde6b2f9c4f3a28e9ce247f3b0ff99a52561e036c",
+  "ciphertext": "<Reçu lettre. Courage!> 1115111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with a single seven-digit group. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body. Here the label is 'MIG.' with no em dash after it. The mark after 'Courage' is a printed exclamation point (tapered stroke plus separate dot), not a 1 or an l. Stem-profile measurement gives seven digit ones/fives at even pitch; the seven glyphs are 1 1 1 5 1 1 1. Numeral 1 is distinguished from the l of 'lettre' by its wider foot serif (17-21 px vs 14 px) and greater overall width."
+}

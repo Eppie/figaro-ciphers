@@ -1,0 +1,9 @@
+{
+  "record_id": "18791005-SigneR",
+  "pass": "a",
+  "image_sha256": "c0da5c956134f7c725c4655928e2cb7a7b1a4bda5186aa046d24e885b833ea69",
+  "ciphertext": "0430827 001086709 h900208909 080029 3052089.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Excluded the terminal signature “R.” and its separating dash; the lowercase h amid numerical groups is a clear printed glyph."
+}

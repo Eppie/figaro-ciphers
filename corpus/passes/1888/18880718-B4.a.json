@@ -1,0 +1,9 @@
+{
+  "record_id": "18880718-B4",
+  "pass": "a",
+  "image_sha256": "682d69b437e64eb2745be01887907fe6c25e2d0f82d16b0b70f73a20c73f5084",
+  "ciphertext": "g2,g4 <heur.,av.imp.att.dépê.,pourv.q.rien n’ap.>¶<obst., souf. aff. à cet. pens.,> n2, n8, <ami,Lux.>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Two printed lines. Bold drop-cap label B4 and following comma excluded; trailing M1. excluded as signature. Digit-bearing cells stay outside literal spans; French abbreviations are unexpanded. Source prints g2,g4 solid and ami,Lux. without a space."
+}

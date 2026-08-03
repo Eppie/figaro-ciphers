@@ -1,0 +1,9 @@
+{
+  "record_id": "19000625-2",
+  "pass": "a",
+  "image_sha256": "8afdc47e7e0252bf0e7a19598e316d97025780442d370dfd8c41ca953d678c76",
+  "ciphertext": "7, 15, 7 9, 2, 1, 8, 2, 17, 10, 9, 4 9, 13, 17. 8, 6¶4, 5, 5, 9, 2, 13, 7, 5, 9, 2, 17, 9 17, 10, 4, 13, 17, 9.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines; spaces without commas preserved as printed word boundaries."
+}

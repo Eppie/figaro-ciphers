@@ -1,0 +1,9 @@
+{
+  "record_id": "18790513-P",
+  "pass": "a",
+  "image_sha256": "3eac3cc67cb898448dd2644d2abdcae3e8076cc88a3220a949f0b7f9f240ec54",
+  "ciphertext": "<à MA. Coura.> m b g c f j#t a <mer. et sa.> 11 <vingt.>",
+  "grade": "B",
+  "charset": "mixed",
+  "notes": "Single printed line. Leading 'P.' is the label and is excluded; no signature. Everything except one letter-spaced run is set as ordinary abbreviated French and is bracketed as printed plaintext; the accent on 'à' is a grave (the stroke thickens at the upper left and tapers to the lower right). The run m b g c f j#t a is set with wide letter spacing (11 to 21 pixel gaps, against 3 to 7 pixels inside words such as Coura. and vingt.), which is why it is left as cipher. Inside that run one glyph between j and t is illegible and is given as #: it is a solid lozenge of ink about 11 by 9 pixels spanning from seven scan lines above the x-height line to three below it, widest across its middle and tapering at both ends, set solid against its neighbours (3 and 4 pixel gaps) rather than letter-spaced. It is too low and too wide for the apostrophe of this face and too high and too large for a point, and it is not the tittle of the j, which is a separate square dot directly over the j stem. '11' is left outside the plaintext brackets because it could be either a plain number continuing 'sa. ... vingt.' or a cipher group, and recording it as cipher material is the safer error. The glyphs are 1 and not l: each carries the diagonal flag that projects left of the stem below the apex."
+}

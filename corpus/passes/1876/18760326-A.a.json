@@ -1,0 +1,9 @@
+{
+  "record_id": "18760326-A",
+  "pass": "a",
+  "image_sha256": "b628b2ff8b91efaf7b0e1d88e165309db44691bfb737f03d59f211bba1031089",
+  "ciphertext": "14.2 23,547. <«Figaro»>. 10,202. 21,545. 13,216.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between rules. Printed label A. excluded. Figaro is unenciphered and printed inside French guillemets, so the complete quoted span is marked as plaintext. Numeric punctuation and spacing checked on enlarged tiles; no uncertain glyphs."
+}

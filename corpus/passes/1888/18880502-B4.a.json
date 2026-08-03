@@ -1,0 +1,9 @@
+{
+  "record_id": "18880502-B4",
+  "pass": "a",
+  "image_sha256": "b597e636e2219d9405e19de223c796c75c22a7e4bb93a71c318fa2bb56934890",
+  "ciphertext": "g2. <reçu avec bonheur les> 2 <dépêches. merci —>¶<impossible faire insérer avis avec nos lettres>¶<convenues — retour si triste,> b9, b7, m4, m7,<et sens>¶<ta présence> m2, n8, g9, <ami France.>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Label is a two-line bold drop-cap B followed by roman '4.'; excluded. Trailing bold signature reads 'M·1.' - a mid-height dot sits between the M and the numeral 1, which carries the flag and foot serif of a digit; excluded as signature. Body is plain French with eight letter+digit cipher tokens (g2, b9, b7, m4, m7, m2, n8, g9), all set in the same roman face as the surrounding text. The isolated '2' in 'les 2 dépêches' is left outside the literal spans because it cannot be shown to be plain French rather than a cipher token. 'm7,et' is printed without a space after the comma; both em dashes are printed with spaces around them. Faint bleed-through specks above line 1 and around 'g9' ignored."
+}

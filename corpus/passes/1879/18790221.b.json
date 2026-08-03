@@ -1,0 +1,9 @@
+{
+  "record_id": "18790221",
+  "pass": "b",
+  "image_sha256": "522c019746e41e22dd1963c9d394f7561de624d463d988fb2c4f22b5d3f1cc0e",
+  "ciphertext": "17 12430 24136 2004.5 33314 27935 18924 1851?4.22.",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Single line; no printed label and no signature. The fourth glyph of the last group is a full-height stem whose head projects to the RIGHT of the stem, the mirror of every other 1 on this line (all of which flag left); most plausibly a damaged or inverted 1 sort, so recorded as '1?' rather than silently normalized. The third glyph of '2004.5' is a 0 whose left side is broken in the print."
+}

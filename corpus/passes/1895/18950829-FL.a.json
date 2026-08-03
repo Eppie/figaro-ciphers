@@ -1,0 +1,9 @@
+{
+  "record_id": "18950829-FL",
+  "pass": "a",
+  "image_sha256": "b0a7f6f54fed9d597f8a87b0d8da469b714b7bbfdc10a8fd8e232f405ed0dc93",
+  "ciphertext": "6. <part en> 23. <Tu devrais venir> 10.5.8.18.5.¶<à> 6.11.4.9.10. <p. faire course, sera pl. sûr. Me>¶<prév.> 24. <h. avant. Ne reviens pas trop tôt à>¶<cause> 5.6.9.19.5.15.9.5. <Ouv. chasse Dim. Re->¶<çois ta lettre. De t. c. a. t.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Five printed lines. Label is a bold four-line drop-cap F followed by 'L.—' at the head of line 1; the label and the em-dash that follows it are excluded, and the first cipher group '6.' is set solid against that dash with no space. Signature '— C. C.' at the end of line 5 excluded, together with its em-dash. Printed plain French with numeric code groups embedded; abbreviations (p., pl., prév., h., Ouv., Dim., De t. c. a. t.) left unexpanded. This ad gives a clean calibration for 3 versus 8 in this fount: the 3 of '23.' on line 1 has a hooked top bar and an open left side just above the middle junction, while the 8s of '10.5.8.18.5.' have a fully closed upper loop. Line 4 ends with the printed hyphen of the word broken across the line break ('Re-' / 'çois'), kept as printed inside the literal span. Comma after 'course' on line 2 is printed and preserved."
+}

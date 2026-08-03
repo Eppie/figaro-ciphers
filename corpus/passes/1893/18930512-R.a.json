@@ -1,0 +1,9 @@
+{
+  "record_id": "18930512-R",
+  "pass": "a",
+  "image_sha256": "0c654cab1deef881356c8e19fd310bf4183863a22cc5cc254954f679145a6f2a",
+  "ciphertext": "7924 . 7796 . 0845 . 0422 ! 6332 . 3962 . 3432 ?¶8753 . 5220 . 0251 . 0574 . 0261 . 3697 .",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed rows. The oversized drop-cap 7 is the first digit of the opening group 7924, not a label: the record identifier is the trailing signature R., which is excluded. The point after final 3697 is retained as a separator before that signature. Exclamation after 0422 and question mark after 3432 are printed punctuation and preserved."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18930716",
+  "pass": "a",
+  "image_sha256": "562687246d86ae4b19da13035d3945d381fa47fae4bd1a37eef0dc2fa727163a",
+  "ciphertext": "2,22 53,31 <m’a> 28,32 320,4 341,46.316,32 251,7 194,3.¶227,1 <j.>265,24 <p.>3 338,12.344,21 194,3.263,28 <et> 6,23.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Oversized initial 2 belongs to first group 2,22. Two lines and all closed-up sentence/abbreviation boundaries preserved."
+}

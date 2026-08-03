@@ -1,0 +1,9 @@
+{
+  "record_id": "18790809-LC15",
+  "pass": "a",
+  "image_sha256": "d8ec062caca04c70cfecff9114bcfb41c68af3addeb879846bd755e9f20910b2",
+  "ciphertext": "96709mo3go5iogiui6082do37ymmy72s370.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line, one unbroken alphanumeric run with no internal spacing or separators; only the terminal full stop. Label 'L. C. 15.' followed immediately by an em dash with no space before it ('15.— 96709'), excluded from the ciphertext along with the dash. No signature. Letters used are lowercase m, o, g, i, u, d, y, s; digits 0,2,3,5,6,7,8,9. Checked at 6-8x: the 'u' in 'giui' has a bowl and right stem (not 'n'); the '5' in 'go5i' has a flat top bar and open lower bowl (not 's'); the '0' glyphs are narrow ovals clearly distinct from letter 'o', which is rounder and shorter. Horizontal rules above and below are the clipping frame. Faint speck above the second 'm' of 'ymmy'; ink dirt, not a mark."
+}

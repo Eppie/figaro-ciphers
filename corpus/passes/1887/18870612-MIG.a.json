@@ -1,0 +1,9 @@
+{
+  "record_id": "18870612-MIG",
+  "pass": "a",
+  "image_sha256": "d3fd1b361a0d17d5f25ee977cac05d53b5c9919c238fac09f3a6c0fe2133c37e",
+  "ciphertext": "<Reçu let. Merci,> 111. <Bientôt> 5.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with two digit groups. 'let.' is a printed abbreviation and is left unexpanded. The separator after 'Merci' is a comma, not a point, and is transcribed as printed. No point is printed after 'Bientôt'. A faint grey tick stands between 'Bientôt' and the 5 (image x 976-981); it is much lighter than the surrounding type and does not sit on the baseline, so it is treated as an ink speck and not transcribed as a character. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body. The signature is set '5.-- NO.'"
+}

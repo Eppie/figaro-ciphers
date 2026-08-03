@@ -1,0 +1,9 @@
+{
+  "record_id": "18870701-MIG",
+  "pass": "a",
+  "image_sha256": "1112dfb19b9efc6fd6eff8ab3637dd0b2cb86a294fccc5cb72e9b1565acfc502",
+  "ciphertext": "<Reç. let. grand merci.> 1155111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with a seven-digit group. 'Reç.' and 'let.' are printed abbreviations and are left unexpanded. 'grand' is set lowercase. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body."
+}

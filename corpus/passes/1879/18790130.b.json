@@ -1,0 +1,9 @@
+{
+  "record_id": "18790130",
+  "pass": "b",
+  "image_sha256": "24b3d75ff286c922e9b5279c898c56fe540e02550f1647bccf579cdd8e66d59c",
+  "ciphertext": "029 04305 019 001909 03900308909 <Cherbourg>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line. The ad ends 'Cherbourg R.': 'Cherbourg' is printed plaintext and is kept as a literal, 'R.' is treated as the signature and excluded. An ink blot overlaps the 'g' of Cherbourg; the word is still legible. Several adjacent digits are joined in the print (02, 00, 09, 03, 09); they were separated by inspection at 5-6x and counts were checked against the glyph pitch."
+}

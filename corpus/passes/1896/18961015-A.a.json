@@ -1,0 +1,9 @@
+{
+  "record_id": "18961015-A",
+  "pass": "a",
+  "image_sha256": "008733dede37b09cf2c945e474b25935c39ad7920d3f5600fb9ed3f116555751",
+  "ciphertext": "io;lafcc lardo gardant nloyf galko amo erbo¶frapa fraja pour cher nlea erdc.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Two printed lines between rules; line break preserved with ¶. Oversized left label A excluded. The semicolon in io;lafcc is printed solid with no following word space. French-looking groups such as gardant and pour cher are typographically continuous with the alphabetic cipher body and are therefore transcribed as ciphertext, not plaintext glosses. No uncertain glyphs or signature."
+}

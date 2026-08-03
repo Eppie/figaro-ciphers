@@ -1,0 +1,9 @@
+{
+  "record_id": "18850504-JN22",
+  "pass": "a",
+  "image_sha256": "fecded50895df9c62bc4d1f82018c92515749644bf5c3d006ad6d17139d1ef83",
+  "ciphertext": "<Dép.subit p.>15 <j.com.l'an. der. dés.>100.90.40.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. J.N.22. label excluded. Readable French runs are scoped in angle brackets and numerals remain outside. Printed solid settings Dép.subit, p.15, j.com.l’an., and dés.100.90.40. are preserved; apostrophe recorded as ASCII."
+}

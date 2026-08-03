@@ -1,0 +1,9 @@
+{
+  "record_id": "18870615-MIG",
+  "pass": "a",
+  "image_sha256": "c0062942597bcc89a5dce8f1deaa9efb3d68cd5518f22ff40da7bb3772604c41",
+  "ciphertext": "<Reç. lettre.> 951111. <For ever.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French plus the English phrase 'For ever.', with a six-digit group between them. 'Reç.' is a printed abbreviation and is left unexpanded. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body. The four ones were compared glyph by glyph against the l of 'lettre' in the same line; they carry the numeral flag and the wide foot serif. A detached ink fragment from the neighbouring column sits at the right edge (x 1274-1290) and is ignored."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18980208-13",
+  "pass": "a",
+  "image_sha256": "17acaab288f8f74cbb52ab2471c202b153adf1076d21796d5985505ac3d82e25",
+  "ciphertext": "Théor eniv ql doiv ê ad by car pr v res l qd voi",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between two horizontal rules. Label set as '13.' with a full stop at left (x 24-86); the label and its stop are excluded, and the 26 px gap after the stop is much wider than any word space in the line, so nothing about the first cipher group depends on where the label ends. Word division is unambiguous here, unlike some ads in this family: measured column gaps run 3-6 px inside groups and 11-21 px at spaces, with no gap in between, so the 14 groups are fixed by the metal and not by reading. The h of 'Théor' shows a hairline break between ascender and shoulder at the printing, not a glyph boundary. Accents are clear at 8x: acute on the e of 'Théor', circumflex on the lone 'ê'. Line ends at 'voi' with 30 px of blank before the right edge and no terminal punctuation. Faint bleed-through specks sit above the T and below the r of 'pr', ignored. No signature."
+}

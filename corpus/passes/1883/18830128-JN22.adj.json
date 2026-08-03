@@ -1,0 +1,10 @@
+{
+  "record_id": "18830128-JN22",
+  "pass": "adj",
+  "image_sha256": "fd67ddca12c857c60c641659436c0734a700441afdd618d7044c83f61c7e4d40",
+  "ciphertext": "P <dia. ne l. d. pl. le fr vo. le> 20. 100. 13.",
+  "grade": "A",
+  "charset": "mixed",
+  "agreement": "resolved",
+  "notes": "Adjudicated against archive/1883/18830128-JN22.jpg (hash re-checked). The passes are identical glyph for glyph - deleting '<' and '>' from pass A yields pass B character for character - so nothing about the printed text is in dispute; the sole disagreement is whether the French run is marked as printed plaintext. Every glyph re-read at 6x and confirmed: 'P dia. ne l. d. pl. le fr vo. le 20. 100. 13.', with the superior r of 'fr' carrying no following point, the 'l' of 'l.' a letter and not the digit 1 (it has no upper-left flag, unlike the 1 of '100' and '13'), and the faint grey streak in the wide space after 'P' left untranscribed - it is markedly lighter and narrower than every printed point on the line, as both passes independently found. Pass A's markup is adopted. The run is continuous lowercase French, including the unabbreviated function words 'ne', 'le' and 'le', while the code elements of this correspondence are numerals: here '20. 100. 13.', from the same recurring set (13 20 25 40 50 75 90 100) that every other JN22 advertisement uses. The split between printed words and code groups is therefore legible on the sheet, and marking it agrees with all eleven other JN22 records carrying a French run. Pass B never argued the run is cipher; its notes discuss only points and spacing, so the omission reads as a lapse in notation rather than a contrary reading. The lone capital 'P' is kept OUTSIDE the span, as pass A had it and as 'E' is kept outside in 18831204-JN22: a single letter set off by wide spaces cannot be assigned to printed plaintext or to code with confidence. Label 'J, N. 22.' excluded; the mark after J is a comma - a tailed teardrop descending below the baseline, unlike the round points after N and after 22 - as both passes found. No signature. Nothing is cropped at the right: the rules taper to a finished end past '13.'"
+}

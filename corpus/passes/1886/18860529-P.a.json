@@ -1,0 +1,9 @@
+{
+  "record_id": "18860529-P",
+  "pass": "a",
+  "image_sha256": "936d3cff34f36dba934e2a3bdb99e2fe721f96e5fdbb1625da13da4a977482ef",
+  "ciphertext": "F6 3m6e3 46b7ef 86cc f7cf 46 fr5 87 268 3m6e.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line. The leading capital P and the em dash that follows it are the label and are excluded, as in the MIG passes. No signature. The first body group opens with a capital F (no lower arm), not E. The word space before 3m6e3 and before the closing 3m6e. is narrower (14 to 15 pixels) than the others (23 to 31), but both are still word spaces: the gaps inside groups are only 4 to 6 pixels. In fr5 the r's arm ends in a heavy drooping terminal that broke away from the arm and prints as a detached blob between the r and the 5; the same r sort behaves the same way in 18851128-P, so it is the letter and not a separate point. A full point closes the line. A rule crosses the top and the bottom of the clipping and a two-pixel speck sits at the right edge; both are outside the advertisement and are ignored."
+}

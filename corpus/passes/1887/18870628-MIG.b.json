@@ -1,0 +1,9 @@
+{
+  "record_id": "18870628-MIG",
+  "pass": "b",
+  "image_sha256": "26b188915c8c63cdd38f0404860ee407027d1e9ad5ea1c5a1e6df68547c60ac8",
+  "ciphertext": "<Reçu let.> 111 <for ever.> 5511.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "TWO digit groups straddling the English plaintext. The first group '111' has no trailing punctuation before 'for'. Second group is 5,5,1,1 then a full stop. 'for ever.' lowercase."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18790406",
+  "pass": "a",
+  "image_sha256": "a0fc01559209355975a15caa885491394d15c56f3be68e38128cd12256b528bb",
+  "ciphertext": "990837 0430827 04727 003790509 066001908059 097x¶4909208909 9108709 560020801909.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines. The oversized initial 0 is part of the first group; terminal R. excluded as signature. Lowercase x, exact digit groups, spaces, line break, and terminal ciphertext period retained."
+}

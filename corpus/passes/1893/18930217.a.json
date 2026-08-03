@@ -1,0 +1,9 @@
+{
+  "record_id": "18930217",
+  "pass": "a",
+  "image_sha256": "46093c9c5adad4cb01e1a209480e0a53c6819f1433d54513f798356b501a8f19",
+  "ciphertext": "76,10 189,2 222,1 10,50 31,13 251,9 270,16 <J’> 28,11 <v>¶202,50 <p> 154,24 109,17 382,8 <ou> 126,46 301,7 <et>¶76,34 <v> 391,25 <M> 74,21 <est> 291,17 <du> 391,23 <pq.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Oversized initial 7 completes 76,10. Three lines and all plaintext abbreviations preserved."
+}

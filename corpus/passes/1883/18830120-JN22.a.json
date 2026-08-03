@@ -1,0 +1,9 @@
+{
+  "record_id": "18830120-JN22",
+  "pass": "a",
+  "image_sha256": "49a395e93c964d7c35490fc620b8dc3025b7f5b18816f1e141964c3c223182ab",
+  "ciphertext": "<Merci,> 25, <c'est tr. be.> 100. 40. 50. 90.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between two rules. Label 'J. N. 22.' at left excluded; a short dark dash-like speck sits in the label between 'J.' and 'N.' and is not transcribed. Two separator styles occur in the same line and are preserved as printed: commas around '25' and full stops between the trailing groups. '25' is printed inside the French run but is left outside the literal span, since it is a numeral and every digit must stay in the verifiable ciphertext. The apostrophe of 'c'est' is worn to a raised dot but is clearly a printed sort, not a speck: it sits on the same baseline offset as the apostrophes in the sibling ads. 'tr.' and 'be.' kept exactly as printed and not expanded. No signature."
+}

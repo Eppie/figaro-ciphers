@@ -1,0 +1,9 @@
+{
+  "record_id": "18881026-B4",
+  "pass": "a",
+  "image_sha256": "ce8c692e4e1b31e860f2783cc30c6fe81cdb6a4cf3310f03149279384fed580a",
+  "ciphertext": "g2. <rec. 2e l., merci,c’e.l’un.bonh.,seul sout dans>¶<ma terr. doul., j’écris ch. j., att. impat. le moy. pr>¶<l’env., es-tu b.port., a. de n.c.b.,>M4,n8,<Lux, Ami,>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Three printed lines. Label B4. excluded; trailing M1 excluded as signature. The raised e in 2e and raised r in pr are rendered inline. The ordinal 2e is retained inside the literal span, matching prior B4 treatment; body cipher cells M4 and n8 remain outside. Exact punctuation and spacing retained."
+}

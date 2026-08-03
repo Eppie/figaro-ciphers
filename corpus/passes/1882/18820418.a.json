@@ -1,0 +1,9 @@
+{
+  "record_id": "18820418",
+  "pass": "a",
+  "image_sha256": "36d6332129e3077a8b27c06b86e2d4f1057cf9e6d53816c5c5bc94c2e47cc1c8",
+  "ciphertext": "21 ke 28 jz 5 lq 12 jnefk zdzl 5 rue.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line. Terminal A. X. is excluded as a signature. All groups, spaces, and the period after rue are clear; rue is retained as ciphertext because it is embedded in the coded sequence rather than identified independently as a plaintext span."
+}

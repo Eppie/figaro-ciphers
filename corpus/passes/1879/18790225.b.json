@@ -1,0 +1,9 @@
+{
+  "record_id": "18790225",
+  "pass": "b",
+  "image_sha256": "1dee3bded5f40e968a145b9b1e9f2ce314f2d9f0a1bc66680b8cf390af987370",
+  "ciphertext": "0. 19. 24. 108. 6. 4. 2. 22. 48. 64. 99. 10. 8. 7. 1.¶88. —",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines. The ad opens with a large display-size 0 followed by a full stop, set at the left margin as a drop cap spanning both lines; it is transcribed first, as '0.'. The record carries no identifier in the archive, so the large 0 is treated as part of the advertisement rather than as a label. The ad closes '— P.': the em dash is kept, 'P.' is treated as the signature and excluded. A dark ink blob sits below line 2 around x=740; it is dirt."
+}

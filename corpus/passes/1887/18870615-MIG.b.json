@@ -1,0 +1,9 @@
+{
+  "record_id": "18870615-MIG",
+  "pass": "b",
+  "image_sha256": "c0062942597bcc89a5dce8f1deaa9efb3d68cd5518f22ff40da7bb3772604c41",
+  "ciphertext": "<Reç. lettre.> 951111. <For ever.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Digit group sits BEFORE the closing plaintext: '951111. For ever. NO.' The English 'For ever.' is capitalised here (contrast 18870626 and 18870628, which print lowercase 'for ever.'). Six digit glyphs: 9 (w=25, 28 split rows), 5 (w=24), then four 1s."
+}

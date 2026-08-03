@@ -1,0 +1,9 @@
+{
+  "record_id": "18830128-JN22",
+  "pass": "a",
+  "image_sha256": "fd67ddca12c857c60c641659436c0734a700441afdd618d7044c83f61c7e4d40",
+  "ciphertext": "P <dia. ne l. d. pl. le fr vo. le> 20. 100. 13.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line between two rules. Label excluded; it is printed 'J, N. 22.' - the mark after the J is comma-shaped, a teardrop with a tail descending below the baseline, clearly different in shape and vertical placement from the round full stops after 'N' and '22' in the same label. No dash separates label from message. The isolated capital 'P' after the label is left OUTSIDE the literal span: it carries no full stop, is set off by a wide space on both sides, and a lone letter cannot be assigned to printed plaintext or to cipher with confidence (same treatment as the lone 'l.' in 18811203-JN22). A faint grey vertical smudge sits in the space after 'P'; it is markedly lighter than the printed ink and elongated rather than round, so it is a speck and not a full stop, and it is not transcribed. The contiguous French run is kept exactly as printed with no expansion ('dia.', 'ne', 'l.', 'd.', 'pl.', 'le', 'fr', 'vo.', 'le'). The 'r' of 'fr' is set as a superior (raised) sort with no following full stop; it is recorded on the line as a plain r since the notation has no superscript token. The 'l' of 'l.' is a letter, not the digit 1: it matches the 'l' of 'pl.' and 'le' exactly and lacks the angled upper-left wedge flag that the 1 of '100' and '13' carries. Groups separated by full stops. The line ends at '13.' - both rules taper to a finished end just past it, so nothing is cropped off the right. Faint bleed-through and a small ink dot left of the J are ignored. No signature."
+}

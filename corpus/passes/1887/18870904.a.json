@@ -1,0 +1,9 @@
+{
+  "record_id": "18870904",
+  "pass": "a",
+  "image_sha256": "c215d07c19cf07f55fc14be1847faf7e412085eb20905f94f69c90947d6f42a7",
+  "ciphertext": "615201 622212 768 647061 61703 2165 2362209 62761.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line of eight numerical groups. The degraded second group was checked on enlarged and thresholded crops and reads 622212; spacing and terminal point retained."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18870618-MIG",
+  "pass": "a",
+  "image_sha256": "55c7d835c58ce7a22d1cc85054b936db5abfd053d5dfc66dfe3f51f0d5892949",
+  "ciphertext": "<Reçu let. Bientôt.> 1115.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with a four-digit group. 'let.' is a printed abbreviation and is left unexpanded. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body."
+}

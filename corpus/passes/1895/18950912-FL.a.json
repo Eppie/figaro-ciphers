@@ -1,0 +1,9 @@
+{
+  "record_id": "18950912-FL",
+  "pass": "a",
+  "image_sha256": "e462de0c4e9f8bf2be8754f863a57b8254c24be2ac4ffdfae5d31f36c28f22cb",
+  "ciphertext": "6. <pense partir de> 13. <vers le> 20. <En cas>¶<besoin pourras écr. à> 23.2.1.13. <y au> 46 <le jour>¶<de t. arrivée à> 6.11.4.9.10. <Att. let. av. impat.>¶3.11.9.15.5. <d. t. c.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Four printed lines. Label is a bold two-line drop-cap F followed by 'L.' at the head of line 1 (no em-dash after it); the label is excluded, and the first cipher group '6.' is separated from it by an ordinary word space (30 px, against 4-9 px for the intra-group gaps). Signature '— C. C.' at the end of line 4 is excluded together with its em-dash; that em-dash is the only one in the advertisement. Printed plain French with numeric code groups embedded; abbreviations (écr., t., Att., let., av., impat., d. t. c.) left unexpanded. The group '46' on line 2 carries NO terminal period: the next ink after the 6 (which ends at x1081) is the 'l' of 'le' at x1107, and the intervening 26 px are clean paper. Every other cipher group in the advertisement does end in a period, so this is a real difference in the setting and is transcribed as printed. The single-letter word 'y' on line 2 is the French adverb continuing the sentence and is treated as plaintext, not as a cipher glyph. Checked all 29 separators for a second dot at colon height (the anomaly present in 18950906-FL): the darkest pixel in that zone is 112 and the median is about 210, so every separator here is a plain period."
+}

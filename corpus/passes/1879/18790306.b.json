@@ -1,0 +1,9 @@
+{
+  "record_id": "18790306",
+  "pass": "b",
+  "image_sha256": "a45469bb8b5f8afe6032547aec901216ca123f4e855e3295eaafb12aa4846dec",
+  "ciphertext": "0 0399520827 09304927 05305001909 089103304909¶039001089 910870837 06600208 09304927 043001705¶0019 5701909",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Three printed lines plus a large display-size 0 set at the left margin as a drop cap spanning lines 1-2 (no full stop after it, unlike 18790225). It is transcribed first and separated by a space, although in print it butts against the first group (4 px, the same as an intra-group gap). The record carries no identifier in the archive, so the large 0 is treated as part of the advertisement rather than as a label. The ad ends 'R.', treated as the signature and excluded. Many digit pairs are joined in the print and were separated by inspection at 6-8x; the fifth glyph of line 1's second group is a 4 whose left diagonal is thin, confirmed against the clear 4 in line 2's '09304927'."
+}

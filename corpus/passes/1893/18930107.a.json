@@ -1,0 +1,9 @@
+{
+  "record_id": "18930107",
+  "pass": "a",
+  "image_sha256": "d643e90a2231b68448c2a99783c86ac2d0bb4acf8ab31f0f8f8da15075c7c09a",
+  "ciphertext": "68,44 23,1 313,18 11,18 357,33 7,46 18,33 <par son>¶338,15. <Pas fait> 84,8 <v> 248,35. <J’> 29,11 <v> 256,4 <ab>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Oversized initial 6 completes the first group 68,44. Two lines and plaintext fragments preserved; no terminal punctuation is visible."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18921218",
+  "pass": "a",
+  "image_sha256": "61de4cae290fdf5200e1f16b415cbfbde6a0fd7a56912c9d82541c9dc5b053a6",
+  "ciphertext": "234,22 <à> 209,44 <Pour> 242,11 140,7 6,19 364,33",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Terminal signature 'fe.' excluded. Printed cleartext is marked in angle brackets; six numerical groups, accent, capitalization, commas, and spaces retained."
+}

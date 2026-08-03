@@ -1,0 +1,9 @@
+{
+  "record_id": "18760329-A",
+  "pass": "a",
+  "image_sha256": "78f904bca16f3b4597fb4a208f8737727c96b5261a28caec8f795a20360591fe",
+  "ciphertext": "14.3 23,547. <Figaro> - 10, 202, 21,545. 13, 216.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between rules. Printed label A. excluded. Figaro is marked as unenciphered plaintext. The unusual spaces after the commas in 10, 202 and 13, 216 are genuinely printed and preserved; the hyphen after Figaro is part of the body. No uncertain glyphs."
+}

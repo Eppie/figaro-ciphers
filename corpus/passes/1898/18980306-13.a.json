@@ -1,0 +1,9 @@
+{
+  "record_id": "18980306-13",
+  "pass": "a",
+  "image_sha256": "de7f76957402d8a6c9946efc0319db3d187128a21787366d031e358f0b7b36b9",
+  "ciphertext": "pq é me vr v enn jusk ce j tt sac p.? ad me dem si b fé.",
+  "grade": "B",
+  "charset": "latin",
+  "notes": "Single printed line between two rules. Label is a bare '13' (x 18-66) with no full stop after it, unlike 18980208-13 in the same family; excluded, and the 10 px gap to the following p is read as a space. The one uncertainty is the mark after the 'p' of 'sac p': at x 854-859, y 74-78 there is a soft round blob whose darkest pixel is grey 135, sitting on the local baseline exactly where a period belongs, but the terminal period of this same line (x 1271-1282) is a solid near-black disc 11 px across. A 5 px, half-tone mark against an 11 px solid one is too big a discrepancy to call confidently, so it is given as '.?' rather than silently printed or silently dropped; a second pass should decide between an under-inked period and a paper speck. Everything else is confident. The line is set much tighter than 18980208-13 and the baseline slopes down about 8 px from left to right, so word division was measured rather than eyeballed: gaps run 2-7 px inside groups and 9-14 px at spaces, with a single value of 8 px falling on both sides - 'j|u' inside 'jusk' is solid while 'e|j' in 'ce j' and '.|a' in 'p. ad' are spaces. That is not inconsistent measurement but the j and the period having ink that reaches outside their bodies (the j's dot and left descender hook, the period's narrow body), and all three are unambiguous at 12x. Acute accents on the lone 'é' and on the final 'fé'. The f and é of 'fé' are separate sorts set with only 1 px between them, not a ligature. Faint bleed-through specks above the line throughout, ignored. No signature."
+}

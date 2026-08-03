@@ -1,0 +1,9 @@
+{
+  "record_id": "18950816-FL",
+  "pass": "a",
+  "image_sha256": "6b308db6275027d65df8c67c104f72b393f1f1b75d30a1107b57d6f6da9d848c",
+  "ciphertext": "23.2 8 18.53 — 10.11 9 1 3 — G5.4.15.11.9.1.¶<N°> 46. <Tu peux écrire d'ici le> 20. <J'y des->¶<cend, au> … <T à t.>",
+  "grade": "C",
+  "charset": "digits",
+  "notes": "Label is a bold drop-cap F followed by 'L. —' at the head of line 1; the label and the dash that follows it are excluded. The two further em-dashes on line 1 fall between cipher groups and are kept as printed separators. Line 1 mixes '.' and plain space as separators: '23.2 8 18.53' has no period between 2 and 8 or between 8 and 18 (a 3 px speck sits after the 2; true periods on this line measure 9-10 px). Fourth group opens with a capital latin G, not a 6 — the crossbar is unambiguous at 16x, and the 6 elsewhere in this batch is a closed teardrop; G is transcribed as printed and not normalised. '9 1 3' are separated by spaces only, and the middle glyph is 1, not 4 (the 4 in '5.4' shows the diagonal and crossbar clearly). Line 3: the printed plaintext word after 'au' is destroyed by an ink smear across the whole word and is recorded as an illegible run; it occupies about six letter widths and a t-ascender and a final r/s are the only shapes that survive. That run is plaintext, not ciphertext — the cipher line is complete and confident. Signature 'C C.' at the end of line 3 excluded; the first C carries no period. Charset computes as digits (27 of 28 cipher glyphs) despite the single G."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18980702-2",
+  "pass": "a",
+  "image_sha256": "ed2419234d0e8bfb207fec2490d74c9819f57f605319323f2a219186b6c0ed9f",
+  "ciphertext": "20 16 7 : 2 21 : 20 22 17 : 6 4 19 : 21 14 : 7 16 13,",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Final printed comma preserved."
+}

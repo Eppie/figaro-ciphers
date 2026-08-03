@@ -1,0 +1,9 @@
+{
+  "record_id": "18930112",
+  "pass": "a",
+  "image_sha256": "9436357e685e2ec1a3010bf42d384c161b9c6ae2b8fbdf3ce3ec061401627ddd",
+  "ciphertext": "<En tout> 3 387,44 23,1 2 <au> 68,44 1 <au> 338,15.49,4 81,32¶7,46 <par> 338,15 320,13 105,34 <par> 68,44. 3,30 <et>¶105,24 271,16 317,34 108,17 250,7 <au> 239,14 206,40.¶<J’> 140,32 30,13 145,4 <mais ne v> 1,7 265,8. <Ai> 362,9¶<le> 286,9. 113,19 <de v> 269,1. 141,16 295,4 <ef.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Oversized initial E belongs to “En.” Five printed lines, literal spans, and closed-up 338,15.49,4 preserved."
+}

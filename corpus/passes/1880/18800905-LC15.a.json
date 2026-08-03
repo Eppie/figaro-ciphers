@@ -1,0 +1,9 @@
+{
+  "record_id": "18800905-LC15",
+  "pass": "a",
+  "image_sha256": "84f28122a9e371707fa02ba44b6730f608f35de5acc960fdf2bed41fcf004ac4",
+  "ciphertext": "6mh2m9609m smg93p5sys6m5s7m g 9 836.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line; text band y=16-68, the bands at y=3-12 and y=73-86 are the clipping frame rules. Label 'L. C. 15' at x9-222 excluded; after the '15' it prints a baseline period (x213-222, y45-56) with a separate small ink dot above it (x211-218, y35-41), so at low resolution it reads as a colon - the 1880-08-28 ad of this run has a plain period there. No em dash after the label. No signature. 31 cipher glyphs plus a terminal full stop. SPACING: recorded from a column profile at threshold 140 over y=16-68. Ink groups and gaps are strictly bimodal: all intra-word gaps are 1-6 px, all word gaps are 13-24 px, with an empty valley between. Word gaps sit after '9609m' (24 px), after the second '...5s7m' (21 px), after 'g' (13 px) and after the lone '9' (17 px); the variation is consistent with the line being justified (ink runs x9-1279 in a 1287 px image). Two ink groups each contain two glyphs: x458-506 is '60' touching (w=49, i.e. two normal 24-25 px digits) and x675-728 is 'g9' touching (w=54). The largest intra-word gap is 6 px between the '7' at x1011-1036 and the final 'm' at x1043-1087; that is NOT recorded as a space - every other glyph-to-'m' junction in the line measures 2-3 px, and the smallest true word gap on the line is 13 px, so 6 px is a sidebearing effect of the '7' whose lower half leaves the right side of its body empty. The '0' in '9609' is a narrow oval, clearly distinct from the round 'o'-free digit '6' beside it; there is no letter 'o' anywhere in this ad. 'y' at x838-863 has a descender; 'g' glyphs (x675 area, x1109-1136) have closed lower bowls."
+}

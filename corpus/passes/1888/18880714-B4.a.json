@@ -1,0 +1,9 @@
+{
+  "record_id": "18880714-B4",
+  "pass": "a",
+  "image_sha256": "4f495479e77ab3efa266ca5beec0a2fa2bec57c30ab0913579c1ac59e5953356",
+  "ciphertext": "g2, 05, <enver der. mess.> 18, <enf.> 05, <tout les>¶<souff.pass.s’effac.dev.cet chèr.et douc.pens.,oui>¶m8 <où t’att. bonh.> C6, <et> g7 <pr que tout soit prép.>¶<à l’arr.,,> m3, n8, <ami, France,> n6.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Four printed lines. Bold drop-cap label B4 and following comma excluded; trailing M1. excluded as signature. All digit-bearing tokens, including standalone 18 and 05, remain outside literal spans. The raised r in pr is rendered inline. Exact source quirks retained: enver, tout les, chèr., and the doubled comma in l’arr.,,."
+}

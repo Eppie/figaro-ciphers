@@ -1,0 +1,9 @@
+{
+  "record_id": "18861219-T",
+  "pass": "a",
+  "image_sha256": "cd9c0055df91c0de47836727b5be9529b36019520dec46ecfd3e04889c2cfea2",
+  "ciphertext": "j5 opc4 sp7ef fr 25j6 sp6 06ff s7 275f 156c 74.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Initial T label excluded. The initial glyph in opc4 is a lowercase o at x-height, while the initial glyph in 06ff is a full-height zero; both are visually certain."
+}

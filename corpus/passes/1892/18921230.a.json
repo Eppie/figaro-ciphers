@@ -1,0 +1,9 @@
+{
+  "record_id": "18921230",
+  "pass": "a",
+  "image_sha256": "a2cb0b5883bb547060187060e4d41f5b5e69ba21883f765288467629aa951a21",
+  "ciphertext": "71,16 9,1 <mais> 206,19 151,17 136,19 3,27 369,18¶135,43 297,12 <et> 233,23 14,4 <aurait> 314,21 <et> 21,15.¶14,4 108,17. <à> 23,1 354,13. <Ai> 295,31 3,22 254,52 <et>¶267,9. <Que> 146,30 267,44 15,14 ?",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Four printed lines preserved with ¶. Oversized two-line label '2' excluded; terminal signature 'dc.' excluded. Printed French cleartext is marked in angle brackets. The question mark after 15,14 is separately spaced printed punctuation; all decimal commas and full stops retained."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18950810-FL",
+  "pass": "a",
+  "image_sha256": "96b27b932ac94004f1b4fa021baf113ebd5a9f8f40c4adeb01ff26ac5d75fd51",
+  "ciphertext": "<Changer le> 4 <par> 23 <soit> 2321 <et non> 421.¶<Partirai sem. proch. Avant indiquerai date.>¶<Arrêt à> 16. <Seulement au retour. Suis tr. rais.>¶<B. à t.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Label is a bold drop-cap F followed by 'L. —' at the head of line 1; excluded. Signature '— C. C.' at the end of line 4 excluded. The advertisement is printed plain French with numeric code groups embedded; only the digits are treated as cipher and all abbreviations (sem., proch., tr., rais., B. à t.) are left unexpanded as printed. Sentence-final periods that follow a digit group (421. and 16.) are kept outside the literal spans because their status as separators is ambiguous."
+}

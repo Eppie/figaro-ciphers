@@ -1,0 +1,10 @@
+{
+  "record_id": "18811024-38",
+  "pass": "adj",
+  "image_sha256": "c9d87134e26fb90a68cb04e79c12bf25485dccd5beab35964643b357dff9b1b1",
+  "ciphertext": "<V.>22587<m>12213,<Ec. ici p> 2428 <p> 1331 <Paris.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Resolved A/B spacing disagreement from the source image: no spaces are printed between V., 22587, m, 12213, and the following comma/Ec.; later spaces are retained.",
+  "agreement": "resolved"
+}

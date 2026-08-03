@@ -1,0 +1,9 @@
+{
+  "record_id": "18790625",
+  "pass": "a",
+  "image_sha256": "7100588ff94b5e13c2e6742982743f5c747a2aa60cc1cce970f739f4e24087d8",
+  "ciphertext": "0037905i 030020527. 080029 3052089 1. 9002089",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Terminal R. excluded as signature. The final glyph of the first group is lowercase i and was checked for its dot; exact digit groups, spaces, and internal periods retained. No ciphertext punctuation precedes the signature."
+}

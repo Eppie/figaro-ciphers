@@ -1,0 +1,9 @@
+{
+  "record_id": "18830128-JN22",
+  "pass": "b",
+  "image_sha256": "fd67ddca12c857c60c641659436c0734a700441afdd618d7044c83f61c7e4d40",
+  "ciphertext": "P dia. ne l. d. pl. le fr vo. le 20. 100. 13.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line; no line break. Label excluded: it is set as 'J, N. 22.' - the separator after J is a comma, not a point (its mark runs to 2 px below the baseline and is 12 px tall, against 8 px and no descender for the points after N and after 22). No signature. 'fr' is set with a superscript r and is NOT followed by a point; 'ne', 'le' (both occurrences) and the initial 'P' likewise carry no point, while 'dia.', 'l.', 'd.', 'pl.', 'vo.', '20.', '100.', '13.' all do. A faint grey streak sits inside the wide space between 'P' and 'dia.': it bottoms out at grey 130/255 where every printed point on this line reaches 0-4, and it is ~4 px wide against 7-8 px for the points, so it is read as a stain/scratch on the sheet and is not transcribed as punctuation. The space after 'P' is the widest on the line (37 px vs 20-30 px elsewhere) but still a single word space. Ignored: a speck at the extreme left edge outside the rule."
+}

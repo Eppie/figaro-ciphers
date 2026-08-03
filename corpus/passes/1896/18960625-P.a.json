@@ -1,0 +1,9 @@
+{
+  "record_id": "18960625-P",
+  "pass": "a",
+  "image_sha256": "be6a15232f930771088975493fc0ae813db907d4b74476e15e5f8aa1e09014bc",
+  "ciphertext": "Achat ton exact. fait m. bon. ibis cosio",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line. The opening capital P and the mark that follows it are the label and are excluded; that mark prints as two blobs stacked one above the other, an x-height speck over a heavier baseline point, so it reads as a point with a speck above it or as a colon, but either way it belongs to the label. The closing 'C.' is the signature and is excluded, matching the '— C.' signature of 18960702-P. The body mixes plain abbreviated French (Achat, ton, exact., fait, m., bon.) with code words (ibis, cosio); no <literal> spans are used because the two are set identically and separating them would be a decipherment judgement rather than a typographic one. Points are printed after exact., m. and bon. and are transcribed as printed. The clipping is rotated: the baseline rises about fifteen pixels from left to right. Heavy mottled bleed-through over the whole line; ignored."
+}

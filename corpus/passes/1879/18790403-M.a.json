@@ -1,0 +1,9 @@
+{
+  "record_id": "18790403-M",
+  "pass": "a",
+  "image_sha256": "b0667d8c69ddda64a041a6f45ea9951e4724ccf4ec90771f025f76e7d502f559",
+  "ciphertext": "128. 14. 17. 28. 66. 22. 48. 18. 2406.¶7. 1. 0. 0. 0.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "The two-line addressee label 'M de M.' and its following dash are excluded, as is the closing dash and sender signature 'N.'. The original line break is marked by ¶; every printed group point is retained."
+}

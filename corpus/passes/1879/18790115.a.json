@@ -1,0 +1,9 @@
+{
+  "record_id": "18790115",
+  "pass": "a",
+  "image_sha256": "bde62dbc6b8720b93422978824ec712d3b30ccf8c50b482693c6fc0041f47ae9",
+  "ciphertext": "1372010· 1611271015 222421878189 19 15 18 87 7184.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "No printed label or signature; the clipping is a single line of digits between horizontal rules above and below. The separator after 1372010 is a raised mid-height point (transcribed ·), vertically centred in the digit band, and is a different sort from the baseline period that closes the line after 7184 — the two are transcribed distinctly rather than normalised to one another. It is set tight against the preceding 0 and followed by a space. Group spacing is uneven from justification; the gap between 18 and 87 is about twice the others but is transcribed as a single space like the rest. Two faint grey specks near '15' (one before the 1, one between 1 and 5) are scan/paper noise, not printed sorts, and are ignored."
+}

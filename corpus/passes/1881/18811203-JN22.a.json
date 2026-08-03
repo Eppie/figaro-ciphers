@@ -1,0 +1,9 @@
+{
+  "record_id": "18811203-JN22",
+  "pass": "a",
+  "image_sha256": "b26f33d8049d77f6ba8f0e9e0bec60b6ddbb82860838de6c49eeac1be86804d6",
+  "ciphertext": "<Poss.> 5 l. 13. 50. 75. 100. 90. 40.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between two rules. Label 'J. N. 22.' at left excluded; no dash separates label from message here. Literal spans are used for alphabetic printed French only; no numeral is placed inside a span anywhere in this batch, so every digit stays in the verifiable ciphertext. 'Poss.' is kept exactly as printed and not expanded. The glyph after 5 is a lowercase l, not the digit 1: it has a rectangular top serif and full baseline serifs, whereas every 1 in this line (13, 100) carries the angled wedge flag at upper left. '5 l.' is left outside the span because the numeral separates it from the French word and a lone letter cannot be assigned to plaintext or cipher with confidence. Groups separated by full stops. No signature."
+}

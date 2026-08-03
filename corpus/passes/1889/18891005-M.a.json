@@ -1,0 +1,9 @@
+{
+  "record_id": "18891005-M",
+  "pass": "a",
+  "image_sha256": "b1c7c63d84bdc7829c56031d42b677bff74094513d4492a6e5a33c82248783bf",
+  "ciphertext": "c. V. pla.; m. sil. inad. m. tro. p. as. mal.<?> Dés. v. q. m.¶tai.<?> Ir. RaF12. Do. j. al. pl. lo.<?> Si v. p. seu. non.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Large two-line printed label 'M' excluded, as is the terminal sender signature 'W.'. The original line break is marked by ¶. All internal points, semicolon, question marks, accent, and capitalization are confident. Each attached printed question mark in a '.?' pair is represented as literal punctuation <?> so it is not misread as corpus uncertainty syntax."
+}

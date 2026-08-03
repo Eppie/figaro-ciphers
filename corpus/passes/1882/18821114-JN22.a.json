@@ -1,0 +1,9 @@
+{
+  "record_id": "18821114-JN22",
+  "pass": "a",
+  "image_sha256": "906a388573625f5fe944b1a3929c11f4a53b8bdc6f5d22cb554b9859138792ff",
+  "ciphertext": "100. 13. 75. 90. 40. <offrante d'un l. p. q. p.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between two rules. Label excluded: it is printed 'J N 22.' with no full stop after either initial, unlike every other ad in this batch, which prints 'J. N. 22.'; the mark below the J is its curled descender, not a period. Word order is reversed relative to the siblings, numbers first and the French run last. The trailing run is printed plain French with four single-letter abbreviations kept exactly as printed and not expanded; the whole contiguous French run is inside the literal span. 'ff' in 'offrante' is set as a joined ff pair and recorded as two f. The line ends at 'p.' - both rules taper to a finished end just past it, so nothing is cropped off the right. No signature."
+}

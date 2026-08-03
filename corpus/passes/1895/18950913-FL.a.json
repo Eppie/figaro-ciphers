@@ -1,0 +1,9 @@
+{
+  "record_id": "18950913-FL",
+  "pass": "a",
+  "image_sha256": "203e184df4e37dca6231010dceb69f814193de5acfc572c45724d7f1da1a6042",
+  "ciphertext": "<Approuvé. Si étais> 5.15.6.5.13.22.5. <par>¶19.5.13.5.10. <de> 23. <ce serait pour le lende->¶<main. D. t. c. à. t.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Three printed lines. Label is a bold two-line drop-cap F followed by 'L. —' at the head of line 1; the label and the em-dash after it are excluded. Signature '— C. C.' at the end of line 3 is excluded together with its em-dash. Those are the only two em-dashes in the advertisement, so none survives inside the transcription. Printed plain French with numeric code groups embedded; abbreviations (D. t. c. à. t.) left unexpanded, and line 2 ends with the printed hyphen of 'lende-' / 'main' broken across the line break, kept inside the literal span. The sign-off is printed 'à.' with a period after the à: the mark at x495-506 is a separate component from the à (x464-492), is period-sized (12x11 px against 8-11 px for the four unquestioned periods on the same line) and its lowest ink is at y166 against a line-3 baseline of y165-166, so it does not descend. It is transcribed as printed even though the parallel sign-offs in this label's other advertisements read 'à t.' with no point. Two stray marks on line 3 are NOT transcribed: a small diagonal streak at x381-387, y151-159 floating between 't.' and 'c.' fourteen rows above the baseline, and a speck at x559-568, y139-146 above the period of the final 't.'; neither sits on the baseline and both are type dirt. Checked every separator in the advertisement for a second dot at colon height (the anomaly present in 18950906-FL): the darkest pixel in that zone is 121, in the plaintext sign-off, and every separator in the two cipher lines reads 191 or lighter, i.e. clean paper."
+}

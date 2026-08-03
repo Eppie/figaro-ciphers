@@ -1,0 +1,9 @@
+{
+  "record_id": "18870705-MIG",
+  "pass": "a",
+  "image_sha256": "a39c7d78cae6ffbeea7d2aa72bbfdcd985a1eeed15b4e68debd00376974310ed",
+  "ciphertext": "<Rec. let.> 111. <Bientôt> 555. <for ever> III.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line. Label 'MIG. --' (with em dash) and the trailing signature 'NO.' are excluded from the ciphertext. The final group before the signature is three capital letters I, not three digit ones: the digit groups in this line are set on a 26 px tabular pitch (111 at x=476/502/528; 555 at x=803/~828/854) while the final group sits on a 21 px letter pitch (x=1122/1144/1164), and its glyphs carry the symmetric bilateral slab serifs of the capital I in the label 'MIG.' rather than the hooked left flag with no right projection that the digit ones show. 'Rec.' and 'let.' are printed abbreviations and are left unexpanded. The period after 'III' is followed immediately by 'NO.' with no word space (5 px gap, i.e. letter spacing), unlike the ~15-30 px word gaps elsewhere in the line; the signature is still read as 'NO.'"
+}

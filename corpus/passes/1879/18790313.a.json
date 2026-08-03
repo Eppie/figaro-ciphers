@@ -1,0 +1,9 @@
+{
+  "record_id": "18790313",
+  "pass": "a",
+  "image_sha256": "6d38cce7f2e587b0064e216f21eb9029253b6d2a1e322676a67711af787b3687",
+  "ciphertext": "030870039 003905208927 096708 097 05600200393002¶9108709 5002889001 013089 0460020370509",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two lines between horizontal rules. A large bold two-line drop initial stands at the head (x=16-58, y=28-121), excluded from the ciphertext as the printed label; the archive identifier for this record is empty, so it is recorded here: a flat-topped bold 3 — a horizontal top bar, a diagonal falling left, and a full lower bowl with a closed counter, which rules out a Z (whose foot would be a bar, not a bowl). Unlike the initial on 18790225 it carries no point. The trailing signature 'R.' at the end of line 2 (x=1096-1147) is excluded; the same initial signs 18790304 and 18790306 in this batch. No points, commas or other punctuation occur anywhere inside the cipher: groups are separated by word space only, with inter-group gaps of 20-28 px against intra-group gaps of 2-8 px. Both lines are set solid to the right margin, so no justification spacing had to be judged. Faint bleed-through from the reverse of the sheet runs along the lower right of the clipping, below the bottom rule, and is ignored."
+}

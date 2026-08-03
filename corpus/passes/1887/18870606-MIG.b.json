@@ -1,0 +1,9 @@
+{
+  "record_id": "18870606-MIG",
+  "pass": "b",
+  "image_sha256": "a60a9eeb7a38aaec4711ef9d2ab84a65d356503eb684a296162b655613609fce",
+  "ciphertext": "<Reç. lettre. Espoir confiance!> 11.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Abbreviation 'Reç.' left unexpanded as printed. 'confiance' is set with an fi ligature; transcribed as separate letters. The mark after 'confiance' is an exclamation mark, not a 1. Digit group is unusually short: exactly two glyphs (998-1017, 1026-1042) then a full stop, with 'NO.' following — nothing is cut off."
+}

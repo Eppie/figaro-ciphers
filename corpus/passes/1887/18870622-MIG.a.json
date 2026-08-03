@@ -1,0 +1,9 @@
+{
+  "record_id": "18870622-MIG",
+  "pass": "a",
+  "image_sha256": "7df206f6678245b9a742065c6c8d1b5c8d64403b50d04cd2eaf4f40b0ac04231",
+  "ciphertext": "<Merci pour tout.> 111111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with a six-digit group. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body. Heavy bleed-through from the reverse of the sheet covers the right half of the clipping and is ignored. The digit group is thickened by that bleed and segments into five ink runs; the vertical ink profile shows six separate stems at even pitch (x centres about 673, 699, 725, 751, 777, 802), so the group is six ones."
+}

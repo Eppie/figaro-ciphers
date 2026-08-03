@@ -1,0 +1,9 @@
+{
+  "record_id": "18940719-M",
+  "pass": "a",
+  "image_sha256": "7e9bbd79c15a378cee65baf7894decd6b131ccc5206270c3abf64e26430fe417",
+  "ciphertext": "74,21 et m 271,12 sont tjs 33,27 v. Je m 26,26 à¶v 211,11 et 357,3 à v 269,56: m le 270,39 v 134,6<?>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Large two-line printed label 'M' excluded. The original line break is marked by ¶; decimal commas, colon, accents, capitalization, and final question mark are confident. The attached terminal printed question mark is represented as literal punctuation <?> so it is not misread as corpus uncertainty syntax."
+}

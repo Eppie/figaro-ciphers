@@ -1,0 +1,9 @@
+{
+  "record_id": "18950825-FL",
+  "pass": "a",
+  "image_sha256": "1c03503cb8e2cb8707aaac80917dcd5ea56104782d31d1c5982fe5e9b9118e02",
+  "ciphertext": "5.18.18.5. <écrit rentrera mercredi prochain>¶28? <Son> 6.5.4.5. <va écrire épidémie> 9.13.9. <T. à t.>",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Two printed lines. Label is a bold two-line drop-cap F followed by 'L.' at the head of line 1 (no em-dash after it, unlike the other FL ads); the label is excluded. Signature 'C. C.' at the end of line 2 excluded. Printed plain French with numeric code groups embedded; abbreviations (T. à t.) left unexpanded. Second glyph of the line-2 group '28' is marked uncertain: its upper-left is not inked (raw grey 200-255 where the paper is ~249, i.e. genuinely no ink), so the top of the loop is open. It is read as 8 rather than 3 on the discriminative region: the left stroke is present in the rows immediately above the middle junction (abs rows 76-88), which is where the two confident 8s of line 1 also carry ink and where the confident 3 of '9.13.9.' on the same line is blank (that 3 carries its left flag at the very top instead, abs rows 70-78, with a clear gap just above the junction). Line 1's '18.18' are both unambiguous closed-loop 8s. No space is printed between 'épidémie' and '9.13.9.', nor between '9.' and 'T.'; the group '5.18.18.5.' and '6.5.4.5.' are set off from the surrounding words by ordinary word spaces. Trailing periods of the digit groups are kept outside the literal spans because their status as separator versus sentence stop is ambiguous."
+}

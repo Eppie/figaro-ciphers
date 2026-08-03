@@ -1,0 +1,9 @@
+{
+  "record_id": "18790213",
+  "pass": "b",
+  "image_sha256": "dfe3bfe6f4cb334a5851661e41a77d18ed24c36f2d1be4d682784c997108444b",
+  "ciphertext": "11 22 44 66 55 88 9108709 0 37 03039",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line ending 'R.', treated as the signature and excluded. Faint fragments of a neighbouring column show at the right edge of the clipping and were ignored. The gap between the isolated '0' and '37' is slightly narrower than the other interword gaps but is still a space."
+}

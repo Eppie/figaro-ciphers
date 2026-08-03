@@ -1,0 +1,9 @@
+{
+  "record_id": "18950814-FL",
+  "pass": "a",
+  "image_sha256": "071767590b26ff0eb1b59c006416855361996ad29801a6adc1a5b18c5bd76609",
+  "ciphertext": "<Reçu> 2 <let. Seras-tu à> 1529 ? 6... <dit ne>¶<pas aller en> 23. <revenir après saison de> 4..¶<Serai le> 18 <ou> 19 <à> 16... <Arrêt> 2 <j. à> 6114910.¶<Donnerai adresse que déciderai en allant.Ecrire>¶<Boncy. T. à t.>",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Label is a bold drop-cap F followed by 'L. —'; excluded. Signature 'C. C.' at the end of line 5 excluded. Printed plain French with numeric code groups embedded. The printed suspension points are transcribed as literal periods, NOT as the '…' damage token: line 1 '6...' and line 3 '16...' each carry three dots (measured, dot centres ~17-18 px apart), while line 2 ends '4..' with only two dots — the right text margin runs to x=1303 and there is no ink after x=1294, so the missing third dot is absent from the print rather than clipped. '?' after 1529 is printed with a space before it. Line 4 has no space in 'allant.Ecrire'; transcribed as printed. Abbreviations (let., j., T. à t.) left unexpanded."
+}

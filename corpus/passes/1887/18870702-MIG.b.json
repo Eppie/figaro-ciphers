@@ -1,0 +1,9 @@
+{
+  "record_id": "18870702-MIG",
+  "pass": "b",
+  "image_sha256": "b738da8db6dbd0963f0c0595685329efc271d203d01bf7a9534d76841a7c7d73",
+  "ciphertext": "<Lu après avis. Sois tranquille.> 11151.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "No em dash after the label here: it reads 'MIG. Lu après avis.' Five digit glyphs 1,1,1,5,1 then a full stop. Signature 'NO.' with no em dash."
+}

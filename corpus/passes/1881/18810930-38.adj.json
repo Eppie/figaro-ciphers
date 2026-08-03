@@ -1,0 +1,10 @@
+{
+  "record_id": "18810930-38",
+  "pass": "adj",
+  "image_sha256": "819643f0cb4fe5e76c8dd035c78a1cb7acb449b3be3ff530d0964e8dabe5e1bd",
+  "ciphertext": "3686 2527 31047; <à> 6 8338 <pas> 6207; <j> 13045¶25565 <ou> 20214; <moi pas> 18488; <av.> 11609 <s.; mais>¶<j> 0353 6428 13045 14417; <j'>23267 <enc.> 5141.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Resolved A/B digit disagreement from the source image: the disputed group is 14417.",
+  "agreement": "resolved"
+}

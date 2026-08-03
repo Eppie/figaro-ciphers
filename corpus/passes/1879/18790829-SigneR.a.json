@@ -1,0 +1,9 @@
+{
+  "record_id": "18790829-SigneR",
+  "pass": "a",
+  "image_sha256": "5998dfad05c86a76d8a38553e13dda9149ee47352733bccda18d15f16c830117",
+  "ciphertext": "2605059 093050019 <Caen> 7050779001 53709908",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Excluded the terminal signature “R.”; the clear printed place name Caen is marked as plaintext."
+}

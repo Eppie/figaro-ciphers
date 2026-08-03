@@ -1,0 +1,9 @@
+{
+  "record_id": "18790304",
+  "pass": "b",
+  "image_sha256": "be8bcae38b24c7f2142b4bfbb5d32cda94ed1a3b899ac2ebd0f534d87eb6182e",
+  "ciphertext": "0990837 0430827 3050190809 910870837 06609001?9.—",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Single line ending '.—R.': the em dash is kept, 'R.' is treated as the signature and excluded. The eighth glyph of the last group is a plain vertical stem with a foot serif and no top flag at all, unlike the two other 1s on the line, which both flag left; recorded as '1?'. Two digit pairs are joined in the print ('80' in group 3)."
+}

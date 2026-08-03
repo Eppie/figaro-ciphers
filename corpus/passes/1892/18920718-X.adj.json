@@ -1,0 +1,10 @@
+{
+  "record_id": "18920718-X",
+  "pass": "adj",
+  "image_sha256": "05895967b0302372a12d2d71653a2000ca3165314aeab076dc027eb07a118e96",
+  "ciphertext": "<Triste impossible> 16 144 207 16 <taut> 15 16¶14 19 15e 6c25d 4e <à> 15 204e. <Penséc unique>¶6 1215 14e. 21e 1a4s 24e4c4e1520.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Resolved against the image at 6x zoom: the printed clear text is taut (u-shaped third glyph, bowl at bottom) and Penséc (open c); pass a silently normalized both.",
+  "agreement": "resolved"
+}

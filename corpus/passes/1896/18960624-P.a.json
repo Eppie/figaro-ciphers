@@ -1,0 +1,9 @@
+{
+  "record_id": "18960624-P",
+  "pass": "a",
+  "image_sha256": "4767a30ccebc5e40103d730a3f9895741148c875c190f75447e525bd94ea1a6f",
+  "ciphertext": "Abat dont av. bes. lemon esp. retan guxo¶casa obtenu renseign. sdagotk guro",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Two printed lines beside a two-line bold drop-cap P; the P and the em dash that follows it are the label and are excluded, and the closing 'C.' is the signature and is excluded (the same hand signs 18960702-P as '. — C.', with the em dash that identifies it as a signature in this family). The body mixes ordinary abbreviated French (dont, av., bes., esp., obtenu, renseign.) with code words (Abat, lemon, retan, guxo, casa, sdagotk, guro), but the two are set in the same face, size and spacing, so no <literal> spans are used: separating them would be a decipherment judgement about which words are French, not a typographic observation. Points are printed after av., bes., esp. and renseign. and are transcribed as printed; the line break falls between guxo and casa with no hyphen. A band of interlinear grime and bleed-through runs the whole width between the two lines and puts ink below the baseline under a, b, m, s, u, x and two of the three n's of line 1; those marks are artefacts, not descenders, and the n of retan and the n of dont are ordinary n."
+}

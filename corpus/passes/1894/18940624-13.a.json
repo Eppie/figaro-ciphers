@@ -1,0 +1,9 @@
+{
+  "record_id": "18940624-13",
+  "pass": "a",
+  "image_sha256": "df9e545963ae40a3b8dba9f7c28408fbd89512c21a51831c7d6f3da60d112413",
+  "ciphertext": "m.bi.émé p.fè.mil bi mil ka.dép.compro.Es puy<?>",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "The line ends with a printed question mark. It is written <?> because a bare ? is the notation's uncertainty marker: 'puy?' tokenises as an uncertain y and base_reading() would silently delete the mark. The <> here means 'read this literally', not 'plain-text word'. Single printed line between two rules. Label '13' at left (no period after it) excluded. Accented letters occur and are transcribed as printed: the accents on 'émé' and 'dép' are acute, the accent on 'fè' is grave (top of the stroke left of its foot, unlike the acutes) - verified at 20x. Word spacing verified by column ink profile: gaps of 11-19 px are word spaces (after the label, after 'émé', after 'mil', after 'bi', after 'mil', after 'Es'); the 5-8 px gaps around interior periods are not spaces, so 'fè.mil' and 'compro.Es' are set solid. Capital E in 'Es' and capital-free elsewhere. Terminal '?' is printed. No signature."
+}

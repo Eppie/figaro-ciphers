@@ -1,0 +1,9 @@
+{
+  "record_id": "18970302-13",
+  "pass": "a",
+  "image_sha256": "7a7a5d700db01cb169fc55221e2234c0557b78289fd402c70c461d4e0275059f",
+  "ciphertext": "voud,éc.ts les j.oui m ces y. oui ose dire les by.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between two rules. Label '13' at left excluded. Both , and . occur and are transcribed as printed; the accent on 'éc' is acute. Spacing is cleanly bimodal here: word spaces measure 14-24 px, everything inside a group measures 1-10 px, so the wider-looking gaps after the comma of 'voud,' (10 px) and before the periods of 'éc.' (10 px) and 'j.' (8 px) are punctuation sidebearings, not spaces, and those groups are set solid. 'y.' is followed by a genuine 20 px space. Several groups happen to spell French words (les, oui, ose, dire); they are printed inside the cipher body, not as plain-text commentary, so nothing is bracketed. Faint bleed-through from the reverse of the sheet across the line; ignored. No signature."
+}

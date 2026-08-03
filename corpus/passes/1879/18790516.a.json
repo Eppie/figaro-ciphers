@@ -1,0 +1,9 @@
+{
+  "record_id": "18790516",
+  "pass": "a",
+  "image_sha256": "59b5d6253ead77e1d67d867b88804cc437e1600d08c8877ad56a91cb290a9278",
+  "ciphertext": "002059 099002039 039001001089 08910029 003790520837¶8705 02002705 9108709 03703039 <Lille>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines. Terminal R. excluded as signature. Lille is printed in clear and marked as a literal span; exact digit groups, spaces, and line break retained. No punctuation is printed between Lille and the excluded signature."
+}

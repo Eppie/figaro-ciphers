@@ -1,0 +1,9 @@
+{
+  "record_id": "18970212-13",
+  "pass": "a",
+  "image_sha256": "fcbde952b49eed5890f3358e5cfed0a220090e2f73d390a01a50a7653526d548",
+  "ciphertext": "m'amu bp al.v dem.bal sol.k di G<?> px2 coi<?> by long",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Two printed question marks occur, after G and after coi. They are written <?> because a bare ? is the notation's uncertainty marker: 'G?' tokenises as an uncertain G and base_reading() would silently delete the mark. The <> here means 'read this literally', not 'plain-text word'. Single printed line between two rules. Label '13' at left excluded; it is set almost solid against the body (3 px gap to the following m), not spaced off. Apostrophe in m'amu is a printed right quote, given here as ASCII '. Capital G and the digit 2 are the only non-lowercase glyphs; 2 has the flat foot and curled head of the numeral. The line is letterspaced for justification, so word spaces are only slightly wider than letter gaps: measured column-gap widths are 3-6 px within groups, 8-13 px at word spaces. Two junctions measure 7 px and are the only judgement calls: 'k di' is read as spaced and 'px2' as solid, which is how both read at every magnification (the x-arm and the 2-tail interlock across the px2 gap). No signature and no terminal punctuation after 'long'."
+}

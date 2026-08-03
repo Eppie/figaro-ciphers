@@ -1,0 +1,9 @@
+{
+  "record_id": "18830907-JN22",
+  "pass": "a",
+  "image_sha256": "8424c9b289663f706a7044e35eb7437aba72ee1d27964ad41032ed5520695859",
+  "ciphertext": "<Pourq. t'envo-je ?> 13. 25. 100. 75. 90. 40.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between two rules. Label excluded: it is printed 'J N 22.' with no full stop after either initial, as in 18821114-JN22 and unlike the 'J. N. 22.' of most ads in this family; the mark under the J is its curled descender. The em dash after the label is also excluded as a typographic separator. A small blob sits just right of the dash at x=251-255; on a pixel map it occupies rows 47-51, level with the dash and well above the baseline where the full stop of '22.' sits (rows 51-61), so it is a speck and not a printed period, and it is not transcribed. The French run is kept exactly as printed with no expansion ('Pourq.', 't'envo-je'). The apostrophe is a raised comma-shaped sort, recorded as a plain apostrophe. The hyphen in 't'envo-je' is set tight with no spaces; the question mark is separated from 'je' by a full word space, the normal French setting, and that space is preserved inside the literal span. Six numeric groups, each closed by a full stop. The line ends at '40.' - the rules taper to a finished end just past it, so nothing is cropped off the right. No signature."
+}

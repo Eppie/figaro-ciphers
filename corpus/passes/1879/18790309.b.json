@@ -1,0 +1,9 @@
+{
+  "record_id": "18790309",
+  "pass": "b",
+  "image_sha256": "a07731e60c641c2c2ba3268e3805a40fe0792b9cad9ee908005d87fd6821709f",
+  "ciphertext": "17 27938 34235 5/6 12429 12625.27 32916.17 33019.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line; no printed label and no signature. '5/6' contains a printed solidus that runs from above the cap line to below the baseline (rows 18-69 against a baseline at 58); it is a slash, not a 1 or a broken digit."
+}

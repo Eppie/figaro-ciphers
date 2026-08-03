@@ -1,0 +1,9 @@
+{
+  "record_id": "18870702-MIG",
+  "pass": "a",
+  "image_sha256": "b738da8db6dbd0963f0c0595685329efc271d203d01bf7a9534d76841a7c7d73",
+  "ciphertext": "<Lu après avis. Sois tranquille.> 11151.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with a five-digit group. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body. Here the label is 'MIG.' with no em dash after it."
+}

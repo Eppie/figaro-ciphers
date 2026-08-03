@@ -1,0 +1,9 @@
+{
+  "record_id": "18860629-JN22",
+  "pass": "a",
+  "image_sha256": "88e82cb02c23dde1da8659ed0b2c7a7326572b3d6668ce296de6764a7090df66",
+  "ciphertext": "<Pars du> 1 <au> 31.H.100 75 90 40 <vais b.m'enn.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. J.N.22. label excluded. Readable French runs are scoped in angle brackets and numerals remain outside. Isolated capital H. is conservatively left outside the literals, following this family’s treatment of isolated capitals. Solid 31.H.100 and apostrophe in m’enn. retained; apostrophe recorded as ASCII."
+}

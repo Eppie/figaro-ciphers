@@ -1,0 +1,9 @@
+{
+  "record_id": "18980722-13",
+  "pass": "a",
+  "image_sha256": "e42028984c45d07dd31faa0057a02a2b1dc75c5eb029180f13b4afbecc93f841",
+  "ciphertext": "alo g n di jr hr rev 15<?> ad souf prob Py pr mê.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between two rules. Bare label 13 excluded. Printed question mark after 15 is encoded as <?> so it is not mistaken for an uncertainty suffix. Capital P in Py and acute accent on the final é of mê. The figures 15 are part of the cipher. No signature."
+}

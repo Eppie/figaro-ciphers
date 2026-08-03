@@ -1,0 +1,9 @@
+{
+  "record_id": "18790115",
+  "pass": "b",
+  "image_sha256": "bde62dbc6b8720b93422978824ec712d3b30ccf8c50b482693c6fc0041f47ae9",
+  "ciphertext": "1372010· 1611271015 222421878189 19 15 18 87 7184.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line; no printed label and no signature. The separator after the first group is a small raised dot (ink at rows 38-45 of a text band whose baseline is row 62), plainly distinct from the full stop that closes the line (rows 52-62, and larger); transcribed as a middot, not normalized to a period. The gap between '18' and '87' is about 1.4x the other interword gaps on the line but well short of a double space, so it is recorded as a single space."
+}

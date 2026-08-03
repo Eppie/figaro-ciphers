@@ -1,0 +1,9 @@
+{
+  "record_id": "18750124-Leopold",
+  "pass": "a",
+  "image_sha256": "3a2b98b53d9ea5a96375612c7d4ab78854460a931ad0c7c233e9338a9ae3e04f",
+  "ciphertext": "<Même ouvrage, tome IV, pages> 10, 37, 49, 75, 81, 83, 97, 104, 122. <— Pre-¶mière lettre à gauche. — Réponse par Paul et Virginie, édition Charpentier 1867. —¶Soyez sincère.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Printed label Léopold excluded; book/key directions marked as literal around the encoded page-number sequence."
+}

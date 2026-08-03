@@ -1,0 +1,9 @@
+{
+  "record_id": "18790309",
+  "pass": "a",
+  "image_sha256": "a07731e60c641c2c2ba3268e3805a40fe0792b9cad9ee908005d87fd6821709f",
+  "ciphertext": "17 27938 34235 5/6 12429 12625.27 32916.17 33019.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no printed label and no signature, and the archive identifier for this record is empty. The fourth group contains a printed solidus, '5/6': a single steep stroke at x=444-464 running from y=18 down to y=69, i.e. rising above and descending well below the digit band (about y=17-64), which distinguishes it from the hyphens seen on 18790227 in this batch. It is transcribed as a solidus and not normalized to a 1, a hyphen or a point. Points are internal to two groups ('12625.27', '32916.17') and terminal at the end of the line; all three sit on the baseline. Inter-group gaps are 28-43 px against intra-group gaps of 2-11 px, so the grouping is unambiguous; the widest intra-group gap, 11 px after the narrow 1 of '12429', is the ordinary side bearing of that sort. A small mark at the extreme left edge (x=2-6, y=34-48) belongs to the clipping edge, not to this advertisement. The clipping is slightly rotated, the baseline rising about 10 px from left to right. Bleed-through from the reverse of the sheet is faintly visible below the line and is ignored."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18870716-MIG",
+  "pass": "a",
+  "image_sha256": "1649b9e6cf6725d1b1f651d4e616041ae0fde30f89d24d0218aade86606b052c",
+  "ciphertext": "111! <Reç. let.> 11 555. 99. 5111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Label 'MIG. --' (with em dash at x=158-201) and the trailing signature 'NO.' are excluded; a fragment of the neighbouring column survives beyond x=1100 and is ignored. The mark closing the first group is an exclamation point, not a point: at x=304-308 there is a printed shaft running y=22-44, then a break at y=45, then the round dot at y=46-61 (x=300-311). Every other separator in the line is a bare point (after 'ç', after 't', after '555', after '99', after '5111'), each a dot 8-10 px wide with no shaft; the faint verticals standing over the points after '99' and after '5111' are bleed-through (min grey 76-92, where printed ink here reaches 0-20). Between '11' and '555' there is a real word space: 23 px of white against the 3-9 px that separates digits inside a group, and the faint mark at x=609-616 in that space is bleed (min 87), not punctuation. All glyphs read as digits. The leading '1' of each of the three groups shows a weak or absent top-left flag, so its top serif looks symmetric, but the group pitch is the tabular digit pitch of 23-27 px (stems 234/257/284, 571/597, 856/880/905) rather than the 21-22 px letter pitch that the capital I takes in this family, and the same weak-flag leading '1' occurs in the confirmed digit group of 18870705-MIG; the well-inked 1s here show the digit's left-only flag (left extension 6-7 px, right extension 0)."
+}

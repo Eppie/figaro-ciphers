@@ -1,0 +1,9 @@
+{
+  "record_id": "18930511-R",
+  "pass": "a",
+  "image_sha256": "c0bf96884726cc8484b2073323aaf10ea004064c0fc69df9eba2dc31e4364ef1",
+  "ciphertext": "8409 . 9755 . 8284 . 0486 . 8184¶0841 . 0422 . 8395 . 0601 . 1767¶3593 . 4740 . 9797 . 1167 . 8895¶0501 . 5548 . 3593 . 0361 .. 4669¶7834 . 6189 . 7243 . 9296 .",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Five printed rows. Opening drop-cap label 'MAY. —' excluded; trailing signature R. excluded. The point between final 9296 and the signature is retained as a separator. All 25 four-digit groups were inspected at 8x. Row 4 genuinely prints two adjacent points between 0361 and 4669; every other internal separator is a single point."
+}

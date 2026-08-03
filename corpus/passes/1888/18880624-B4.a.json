@@ -1,0 +1,9 @@
+{
+  "record_id": "18880624-B4",
+  "pass": "a",
+  "image_sha256": "a670aba62f380c32d37f01a199e39ce8f7afb0960ff719b6f964ad7e988dad3b",
+  "ciphertext": "g2,b9 <ai cou.,>g3 <ne pouv.écr.,enf.>021/2 <av.ret.,n.>¶<aur. reva de n. souf., q. bonh.,> n8, m2,n6.<ami> M1.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Two printed lines. The ad opens with a two-line bold initial B followed by '4,' in body type; the label token therefore reads 'B4,' and is excluded as the label, matching the identifier. It is orthographically identical to the body's letter+digit cells, so a reader may wish to treat it as one. Scoping rule applied uniformly across this batch: every digit-bearing token is left outside <> as ciphertext; runs of readable, abbreviated French are wrapped in <> with their punctuation, and abbreviations are never expanded. Trailing 'M1.' is retained in the ciphertext rather than stripped as a signature: it is set in body type, is not set off by a dash, and is orthographically identical to the other cells. '021/2' is printed solid, with no space before the fraction. In 'de n. souf.' the glyph is lowercase n, not '11': at 16x the two stems are joined by a continuous shoulder springing from the top of the left stem, and neither stem carries the diagonal flag of a numeral 1. Second glyph of 'M1.' is a numeral 1 (flag plus full foot serif). Faint bleed-through across both lines; ignored. Rule beneath the ad is the clipping border."
+}

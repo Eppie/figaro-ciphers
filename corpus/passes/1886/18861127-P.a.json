@@ -1,0 +1,9 @@
+{
+  "record_id": "18861127-P",
+  "pass": "a",
+  "image_sha256": "38f288b8bdf0057ffde971a54690802366915642cd28ed543cd2beb1876242fe",
+  "ciphertext": "87 - f500 - 3m6e - 86e3 - 06ff - 63e- 468 - n6 - f7586 - 74",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line. The leading capital P and the hyphen that follows it are the label and are excluded. No signature and no terminal point: the last group 74 is complete (its 4 is the same width as the other figures) and leaves a right margin matching the left one, so the line is not cut. Groups are divided by hyphens, spaced on both sides everywhere except after 63e, where the hyphen is set tight against the e (2 pixel gap, against 9 to 18 pixels at every other division); that spacing is reproduced as printed. The round glyphs in f500 and 06ff are figure-height zeros, not letter o or capital O; the only x-height letters in the line are e, m and n. Two faint grey specks sit above the cap line, one after 06ff and one over the e of 63e; both are bleed-through from the reverse of the sheet and are not transcribed. A rule crosses the top and the bottom of the clipping."
+}

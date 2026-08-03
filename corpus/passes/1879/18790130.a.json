@@ -1,0 +1,9 @@
+{
+  "record_id": "18790130",
+  "pass": "a",
+  "image_sha256": "24b3d75ff286c922e9b5279c898c56fe540e02550f1647bccf579cdd8e66d59c",
+  "ciphertext": "029 04305 019 001909 03900308909 <Cherbourg>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no leading label, and the archive identifier for this record is empty. The line ends 'Cherbourg R.' — the trailing 'R.' is a signature initial set in the same roman face after a word space and is excluded from the ciphertext; it is worth noting because the archive registers no identifier here, so the exclusion is a judgement and a second pass may scope it differently. 'Cherbourg' is printed plain French (a place name) in the same roman as the digits and is marked as a literal, not cipher. The final g carries a heavy ink blot that fills its descender; the letter is still legible. Two faint grey marks at mid height, one before '001909' and one before '03900308909', are NOT printed points: their darkest pixel is about 118 where every printed sort on this line reaches 0, so they are bleed-through/paper noise and are ignored. All five numeric groups are separated by plain word spaces with no printed punctuation."
+}

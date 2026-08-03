@@ -1,0 +1,9 @@
+{
+  "record_id": "18840113-JN22",
+  "pass": "a",
+  "image_sha256": "22ac73cbce1b83aada5ec311cdd7900dde3b73fc1a2a3e40ed4cb9e1a8a35f77",
+  "ciphertext": "<Mes v. de b. Err>#<p. Em.> 50 100. 13. 75. 90. 40.",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Single printed line between two rules. Label excluded: printed 'J N 22.' with no full stop after either initial (an ink-profile scan of the line shows J, N and '22.' as three runs with word spaces between and no small run after J or N), as in 18821114-JN22 and 18830907-JN22. No dash after the label. One glyph is illegible and is recorded as '#': between 'Err' and 'p.' at x=586-608 there is a solid black mass about 23x23 px, as dark as the printed ink and standing on the baseline at x-height. It is far too large to be a full stop - the full stop after 'b.' in the same line measures 10x11 px - and at 28x it shows no counter and no recognisable letterform, only a wedge broad at the upper right tapering down-left into a narrow stem. It is not a speck: it sits in a glyph position. An ink-profile scan puts it inside the word: it touches the second r with no measurable gap and is followed by a 6 px gap before 'p', whereas word spaces in this line measure 16-22 px. It is therefore left OUTSIDE the literal spans, which are broken around it, because assigning it to printed plaintext would be a guess; no space is added on either side because the printed gaps there are letter gaps, not word spaces. The rest of the French run is kept exactly as printed with no expansion ('Mes', 'v.', 'de', 'b.', 'Err', 'p.', 'Em.'). Separators are mixed and are preserved as printed: '50' carries no full stop and is divided from '100.' by a word space, while every later group is closed by a full stop. The line ends at '40.' - the rules taper to a finished end just past it, so nothing is cropped off the right. No signature."
+}

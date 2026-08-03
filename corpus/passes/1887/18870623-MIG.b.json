@@ -1,0 +1,9 @@
+{
+  "record_id": "18870623-MIG",
+  "pass": "b",
+  "image_sha256": "a4d4d37cd7b80e52790900875b29393695abba3146cd28b273b806944669e781",
+  "ciphertext": "<Reçu let. grand merci.> 1115111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "'grand' is printed lowercase after 'let.'; left as printed. The second digit glyph has an unusually long descending top flag and at first look resembles a 4; a row-by-row ink map settles it as a 1 — no enclosed counter and no ink right of the stem at crossbar height, matching the 1s in 18870529 and unlike the confirmed 4s in 18870529/18870602. Sequence is 1,1,1,5,1,1,1."
+}

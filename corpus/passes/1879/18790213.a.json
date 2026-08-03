@@ -1,0 +1,9 @@
+{
+  "record_id": "18790213",
+  "pass": "a",
+  "image_sha256": "dfe3bfe6f4cb334a5851661e41a77d18ed24c36f2d1be4d682784c997108444b",
+  "ciphertext": "11 22 44 66 55 88 9108709 0 37 03039",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no leading label, and the archive identifier for this record is empty. Trailing signature 'R.' (roman capital plus baseline point) is excluded from the ciphertext; the same trailing initial appears on 18790130 in this batch. Groups are separated by plain word spaces only — no printed points, commas or other punctuation anywhere inside the line. The clipping is very slightly rotated: the baseline rises about 10 px from left to right, which does not affect any reading. Strong bleed-through from the reverse of the sheet occupies the right third of the clipping after 'R.'; it is mirrored and faint (darkest pixel about 91 across that region, where printed sorts on this line reach 0) and is ignored, as is an isolated 2 px speck near x=1227."
+}

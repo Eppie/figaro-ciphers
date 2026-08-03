@@ -1,0 +1,9 @@
+{
+  "record_id": "18930709",
+  "pass": "a",
+  "image_sha256": "9faba598ce4fb72ef910bf8165fa96f1d27b4d70588e7f7febbb45067d4ddbef",
+  "ciphertext": "<J. v.> 28,11 228,5 <en> 388,8 117,22 <le> 14. 296,40. 148,24.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line; plaintext abbreviations and numeric punctuation preserved."
+}

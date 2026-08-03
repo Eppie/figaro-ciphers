@@ -1,0 +1,9 @@
+{
+  "record_id": "18790221",
+  "pass": "a",
+  "image_sha256": "522c019746e41e22dd1963c9d394f7561de624d463d988fb2c4f22b5d3f1cc0e",
+  "ciphertext": "17 12430 24136 2004.5 33314 27935 18924 18514.22.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no label and no signature, and the archive identifier for this record is empty. Unlike the other digit ads in this batch the points here are internal rather than terminal: '2004.5' and '18514.22.' carry points inside the group, so the point is not simply a group terminator and the spacing is transcribed exactly as printed. All three points sit at the baseline (ink about y=51-59 where the digit band is y=21-59 at that x, and y=42-50 where the band is y=16-52 at the right-hand end), so none is the raised mid-height point seen on 18790115. The clipping is rotated: the baseline rises about 15 px from left to right. The second 0 of '2004' printed with broken top and bottom curves and splits into two vertical strokes in a column profile; at magnification it is an unambiguous 0. A 3 px speck at x=1238 past the final point, and faint bleed-through at the extreme right edge, are ignored."
+}

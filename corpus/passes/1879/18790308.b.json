@@ -1,0 +1,9 @@
+{
+  "record_id": "18790308",
+  "pass": "b",
+  "image_sha256": "9071ae7cc87d9b87fade895838bbf93c7e98edabd01050aaa0a40b2ce98bbbd2",
+  "ciphertext": "19. 24. 1008. 9.45. 6.11. <Sec.> 14. 28:? 32. 64.",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Single line; no printed label and no signature. 'Sec.' is set in roman upper and lower case among the numerals; it is kept as a literal rather than counted as cipher glyphs, and is not expanded. After '28' there are two marks stacked vertically: a normal full stop on the baseline and a fainter mark directly above it at exactly colon-dot height (rows 31-36, x-height top row 30). No other stop on the line has anything above it (min grey 118 there against 227-251 above every other stop), so the upper mark is real ink; read as a lightly inked colon and recorded as ':?' rather than normalized to a period."
+}

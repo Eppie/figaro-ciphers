@@ -1,0 +1,9 @@
+{
+  "record_id": "18790507-ZO",
+  "pass": "a",
+  "image_sha256": "f70abc8e80c64e3aaacb59cd3c294408ec622d8a4b84dc770ed35bf2b8307792",
+  "ciphertext": "<Oui, mais avec beaucoup de loyauté.>¶21—3-1-29.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Excluded the printed label “Z. O.”; the clear sentence is marked as plaintext and the following numerical sequence is preserved, including the long dash after 21."
+}

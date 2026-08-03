@@ -1,0 +1,9 @@
+{
+  "record_id": "18790512-XZ",
+  "pass": "a",
+  "image_sha256": "4ce03f6ca89bbe3b44a047882dc9919334feb39a97549183d02ea5d2023343a4",
+  "ciphertext": "<Non>. 23. 1. 42. N. 21 X.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Excluded the printed label “X. Z.”; the clear printed word Non is marked as plaintext, while the numerical/initial shorthand is retained verbatim."
+}

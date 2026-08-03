@@ -1,0 +1,9 @@
+{
+  "record_id": "18830708-JN22",
+  "pass": "a",
+  "image_sha256": "72fc195f036c060f7d2693b3dd6a9474d4da93672ff25304c11beb4f67d26574",
+  "ciphertext": "<Vœ. de b. fête. aff. inatt.> 13. 13. <déjà.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between two rules. Label 'J. N. 22.' at left excluded, together with the em dash that follows it; the dash is heavy printed ink, unmistakably a sort and not a speck, but it is a typographic separator and not a cipher glyph. Two French runs, one before and one after the numerals, each in its own literal span; both are kept exactly as printed with no expansion ('Vœ.', 'de', 'b.', 'fête.', 'aff.', 'inatt.', 'déjà.'). The second glyph of 'Vœ.' is the oe ligature cut as a single sort, transcribed as the single character œ and not expanded to 'oe'. 'aff.' is set with a joined ff pair and recorded as two f. The accent on 'fête' is a circumflex, a clear caret. In 'déjà' the two accents differ and were resolved on a pixel map at 25x: over the e the mark is short and leans top-right (acute), over the a it is longer and leans top-left, bottom-right (grave). Only two numeric groups, both '13', each followed by a full stop; they are separate impressions with a full word space between them. The line ends at the full stop after 'déjà' - the rules taper to a finished end just past it, so nothing is cropped off the right. No signature."
+}

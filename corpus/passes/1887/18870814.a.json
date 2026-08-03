@@ -1,0 +1,9 @@
+{
+  "record_id": "18870814",
+  "pass": "a",
+  "image_sha256": "de5fe5cbca83cffc7452cca95017e10eb909b588fe8b490083f52c62cf238fce",
+  "ciphertext": "28368. 2631159. 68201. 68868. 220801. 62761.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line of six numerical groups; terminal points and spaces retained."
+}

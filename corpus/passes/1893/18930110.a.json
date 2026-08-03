@@ -1,0 +1,9 @@
+{
+  "record_id": "18930110",
+  "pass": "a",
+  "image_sha256": "23858f5c2efde03574ab11b7fa3509cc9d10b8292211877a46116f5c45e72b2e",
+  "ciphertext": "23,1 84,33 122,42 119,48 <en> 125,49 <de v> 136,19 <mais>¶313,18 3,28 <n> 11,19 <à> 375,23 271,16.338,25 <étant très>¶196,48 <et> 352,26 200,16 <d. ces> 82,10 <ai> 84,41 <y> 136,19¶<sans> 118,52 <v> 248,35. 300,33 115,24 ? <cd.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Oversized initial 2 completes 23,1. Four lines, closed-up 271,16.338,25, and separately spaced question mark preserved."
+}

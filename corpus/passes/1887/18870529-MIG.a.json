@@ -1,0 +1,9 @@
+{
+  "record_id": "18870529-MIG",
+  "pass": "a",
+  "image_sha256": "a16e598045d40fda77c0942b858f0f76b4742c9f98433ae49041334ac23f6d80",
+  "ciphertext": "<Nouveau merci pour lettre.> 114511.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French with a single six-digit group; the digits are transcribed as printed and the French is bracketed as printed plaintext. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body. Label reads 'MIG. --' and the signature '-- NO.', each with an em dash. Digit ones carry the flag and full foot serif of the numeral 1 and are wider than the lowercase l of 'lettre' in the same line, so they are read as digits, not letters."
+}

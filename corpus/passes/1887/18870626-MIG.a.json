@@ -1,0 +1,9 @@
+{
+  "record_id": "18870626-MIG",
+  "pass": "a",
+  "image_sha256": "aeaa1039b2eafda71f443fbe4cc358ac3851faa9037978eb8dbbb436edb40ad9",
+  "ciphertext": "<Reçu let. Merci!> 11511 <for ever.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Body is printed plain French plus the English phrase 'for ever.', with a five-digit group between them. 'let.' is a printed abbreviation and is left unexpanded. The mark after 'Merci' is a printed exclamation point, not a 1 or an l. No point is printed after the digit group. Label 'MIG.' and the trailing signature 'NO.' are excluded from the ciphertext, together with the em dash that separates them from the body."
+}

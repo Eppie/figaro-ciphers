@@ -1,0 +1,9 @@
+{
+  "record_id": "18870602-MIG",
+  "pass": "b",
+  "image_sha256": "3e3ab1bc14272f1ce96b118719d34c54c4fded0e7942a7fd3b18d51338191e7a",
+  "ciphertext": "<Reçu deux fois.> 11145111.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Printed French plaintext then one digit group of eight. Label 'MIG. —'; signature 'NO.' with no em dash. Segmentation gives 1,1,1,4,5,1,1,1: glyph 4 (w=22) has the enclosed counter and right-extending crossbar of a 4, glyph 5 (w=25) is a 5."
+}

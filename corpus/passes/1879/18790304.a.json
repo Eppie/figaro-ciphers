@@ -1,0 +1,9 @@
+{
+  "record_id": "18790304",
+  "pass": "a",
+  "image_sha256": "be8bcae38b24c7f2142b4bfbb5d32cda94ed1a3b899ac2ebd0f534d87eb6182e",
+  "ciphertext": "0990837 0430827 3050190809 910870837 066090019.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no printed label, and the archive identifier for this record is empty. The trailing signature '—R.' (em dash x=1179-1228 at y=38-43, roman capital R, point) is excluded from the ciphertext; the same initial signs 18790306 and 18790313 in this batch. Only one point is printed on the line, closing the last group, and it is on the baseline; the other four groups are separated by word space alone (inter-group gaps 18-19 px against intra-group gaps of 2-8 px). No digit is normalized on the strength of the neighbouring groups' obvious resemblance. The 0 at x=559-582 carries an ink spur rising to y=14, about 6 px above the digit band; the letterform is an unbroken oval and the reading is not in doubt. The clipping is slightly rotated, the baseline rising about 6 px from left to right. Specks at x=1084 and around y=68-69 near the lower rule are noise, and bleed-through from the reverse of the sheet is ignored."
+}

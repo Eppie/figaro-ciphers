@@ -1,0 +1,9 @@
+{
+  "record_id": "18880630-B4",
+  "pass": "a",
+  "image_sha256": "0dc1e5e7d2a470d1a474bcb0ecf66d9ce23bdfefe5ab838c812ae6b9b679ece9",
+  "ciphertext": "g2,<j'élèv.m.pens.vers ce mom.proch.où> m8,<mon>¶m9, 02, <déjà> m2, <cet pens. cons. souf.,>g9,<Lux.>",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Two printed lines. Label is a two-line bold drop-cap B followed by '4,' in body type, i.e. 'B4,'; excluded, matching the identifier. Trailing 'M1.' excluded as signature: it is set in a heavier face than the roman body and follows the closing 'Lux.'; at 14x the glyph after M has a diagonal flag at the apex and a foot serif projecting both sides of the stem, so it is a numeral 1, not L or l. Scoping follows the B4 family convention of 18880502 and 18880624: digit-bearing tokens stay outside <> as ciphertext, runs of abbreviated French are wrapped in <> and never expanded. '02' is a cipher cell of two full-height numerals; the first is a narrow tall oval matching the height of the following 2 and clearly taller than the x-height 'o' of 'cons.' in the same line, so it is the digit 0 rather than a letter o. Line 1 is set almost solid: no spaces after the commas or after the periods in 'g2,', 'j'élèv.m.pens.vers', 'mom.proch.où' or 'm8,mon'; word spaces are present only in 'vers ce mom.' and before 'm8'. In 'j'élèv.' the first e carries an acute and the second a grave. Line 2 has spaces after the commas as far as 'm2, cet', then is set solid from 'souf.,g9,Lux.M1.' onward. Light bleed-through mottling across both lines and a fragment of a neighbouring line clipped at the top edge; ignored. Rules above and below are the clipping border."
+}

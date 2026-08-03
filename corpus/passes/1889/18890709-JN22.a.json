@@ -1,0 +1,9 @@
+{
+  "record_id": "18890709-JN22",
+  "pass": "a",
+  "image_sha256": "e454d3f8a8dadc56eb02c40f03fe57782ad1234b3bd2dddcd6b6a25086ddae52",
+  "ciphertext": "<Mes vœux de bonh.>40 <mais> 13 13 75 100 <tant.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. J N 22 label excluded. Readable French runs are scoped in angle brackets and numerals remain outside. The no-space setting bonh.40 is preserved; œ ligature and terminal period retained."
+}

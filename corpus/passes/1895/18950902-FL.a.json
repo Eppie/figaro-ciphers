@@ -1,0 +1,9 @@
+{
+  "record_id": "18950902-FL",
+  "pass": "a",
+  "image_sha256": "54703f807a9f27129f556c9e16d4453ea3cfc05c9890aac4b6b354ab6bc64990",
+  "ciphertext": "<Serai absent les> 5 <et> 6. <M'ennuie par->¶<tout. Avant d'y être, ai assez de la chas. Oui !>¶<je> 3.11.9.15.5. <b. Emb.> 15.9.15.9. — 13.22.5.4.9.5.¶<p. ton> 13.22.11.4.18.5.10.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Four printed lines. Label is a bold three-line drop-cap F followed by an italic 'L. —' at the head of line 1; the label and its em-dash are excluded. Signature '— C. C.' at the end of line 4 excluded with its em-dash. Lines 1 and the opening of the ad are set in italic and the setting reverts to roman at 'tout.' on line 2 — a fount change only, no bearing on the reading. The em-dash on line 3 stands between two cipher groups (after '15.9.15.9.' and before '13.22.5.4.9.5.') and is kept as a printed separator. The separator after the first '13' on line 3 is printed noticeably larger than the other points (13 rows tall against 9-10) and tapers slightly to the lower left, but it does NOT descend below the baseline: its lowest ink is at y=149 and the line's baseline, measured off the digits '13', '22' and '5', is y=149-150, whereas the confirmed comma of 'être,' on line 2 runs from y=91 to y=110 with the line-2 baseline at y=102-103, i.e. eight rows of descender. It is therefore transcribed as a period, not a comma. French spacing puts a space before the '!' of 'Oui !'; transcribed as printed. A small stray ink mark sits above the O of 'Oui' (type damage or a shed accent); it is not transcribed. Line 1 ends with the printed hyphen of 'par-' / 'tout' broken across the line break, kept inside the literal span."
+}

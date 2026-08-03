@@ -1,0 +1,9 @@
+{
+  "record_id": "18881215",
+  "pass": "a",
+  "image_sha256": "79690cb9b023519c6d0a41494f339e34b5ba88a8db1e6f70e04dcf80e8cd0fb0",
+  "ciphertext": "2126 4669 2539 6287 9513 8566 7213¶3240 2916 1787 9214 8447 7924 3661¶3714 5902 1836 4262 4320 9599 6411¶3732 2316 1298 4394 2157 9311",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Four printed rows of four-digit groups preserved with ¶. The first three rows contain seven groups and the fourth contains six; column spacing is represented by single spaces."
+}

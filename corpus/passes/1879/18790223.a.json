@@ -1,0 +1,9 @@
+{
+  "record_id": "18790223",
+  "pass": "a",
+  "image_sha256": "3e6cf6290855db225e93f3b47c831d22aeeb14f35808c8ce1c224a4df45a9c1b",
+  "ciphertext": "17 16235 24.7 23.24 1223 18413 24227 2204 15815 2394.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single line between horizontal rules; no printed label and no signature, and the archive identifier for this record is empty. Points here are not uniform group terminators: two are internal to their group ('24.7', '23.24') and only the last one closes the line ('2394.'), so the spacing is transcribed exactly as printed and no point is added or removed. All three points sit on the baseline (ink about y=51-60 against a digit band of about y=20-66). Word spaces between groups measure 13-31 px against intra-group gaps of 2-11 px; the narrowest of them, between '16235' and '24.7', was checked by digit-centre spacing (38 px there against 25 px inside the group) and is a genuine space. The clipping is slightly rotated, the baseline dropping about 6 px from the middle to the right end. A 1 px speck at x=1019, between '2204' and '15815', is noise. Faint bleed-through from the reverse of the sheet is visible across the line and is ignored."
+}
