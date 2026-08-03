@@ -1,0 +1,325 @@
+Y7 inventory
+caesar-25-plus-14: 3
+mirror-25: 82
+plaintext: 8
+total: 93
+
+Early image-checked transcriptions and mechanical outputs:
+
+18891108
+Y7 egb-b. bpz. B. bbx. sad. f. j. elh. e. 3af. f. loa.
+Y7 sup-p. pen. P. ppl. hor. t. y. sav. s. bot. t. ado.
+
+18891111
+Y7. fd. fdte. f. elh. B. F. a3pt. elgq. 3lx. Ugz. l3et. naybda. tybdg. bd. az. Bldftd. lbdpe. Hapg. ldo. fdte. lzzth. Z. aep. pzh. qx. Ytx. fpzo. 3lt.
+Y7. tr. tris. t. sav. P. T. obei. sauf. bal. Jun. absi. compro. impru. pr. on. Partir. apres. Voeu. ard. tris. anniv. N. ose. env. fl. Mil. tend. bai.
+
+18891115
+Y7. lt. nd. f. nazf. F'amp. ggdt. Bxltze. 3l. Up. f. lo.
+Y7. ai. cr. t. cont. T'obe. uuri. Plains. ba. Je. t. ad.
+
+Noisy bulk OCR outputs:
+
+18891108 [caesar-25-plus-14]
+Y7 sup-p. pen. P. ppl. hor. t. y. sav. qs. Poi. t. ado.
+
+18891111 [caesar-25-plus-14]
+to tûis, £ sa. P. T. oÿei sauf. bl. Jun. X8dt.
+compro. impru. pr. on. Pxrtir. Xpres Voeu. ard.
+tris. Xnniv. N. ose. env. fl. Mil. tend. b1i.
+
+fs SI
+
+18891115 [caesar-25-plus-14]
+Y7. Xi. cr. t. cont. T'obxe. fjûi Plainé b. Je. t, ad.
+
+18891206 [mirror-25]
+HEGGU let. ami. degom. soigneu, envelop. et.
+lss. interi. -Rug. pref. p. ecr. danu. l. m. bai.
+
+18891213 [mirror-25]
+Y 7. im p. envoy. l. a6i. Ecrst. &zq. Desesper.
+
+18891221 [mirror-25]
+D1. av. v.comp-fig L et.p.r.N.os.ecr Tjs.fid.t:ad.
+
+18891231 [mirror-25]
+Ÿ: dues, d. v.abanb. Souh. arden. Qouv. aN pr. t.ce.
+q. j. Aado.: Soy. pl. heur. q. cel. dont. tuez. bonh*
+
+18900102 [mirror-25]
+7. tro, miser. Ne. peu. viv, ainu. Conj.venz.P.Av,
+Ÿ v. tenu. fzd. t. v. progm. jur. Devien. fou. iq,
+
+18900123 [mirror-25]
+Y7. tr. inq. Pai.recu.let.prom.t,ad.O.ecr.Vend.bai,.
+
+18900130 [mirror-25]
+Y7. sil. effr. Treëb. Qouv. mal. Tach.ecr.Rev.vizt.
+
+18900131 [mirror-25]
+7. pens. incid. etrangev.a.1s.Let.n. prouv.p.espion.
+Ÿ mHknU. 1r, du. mond. os calm, pa. vn . A.
+
+18900217 [mirror-25]
+Y7. tr.trist.si. long. s.Qouv.Tach.reven.vit .V.ad.
+
+18900222 [mirror-25]
+Y7.24. v,de,coeur.en.cet. anniv.Tr. heér. let.a.dim.
+
+18900420 [mirror-25]
+BF. hesitat. semb. smpoi. Accep. meil. condit
+
+18900503 [mirror-25]
+Y 7. desol. Esper. vs. troms Soy. prud. Vs.ai8.ten.
+
+18900505 [mirror-25]
+ŸF.uom.tro.malh! San.dang.ecr.g.Soig.t.Prud.T.id.
+
+18900507 [mirror-25]
+Y7, supprim. fl. p. prud. Pens. tjs. pres.t.Souf.av.t.
+
+18900511 [mirror-25]
+Y7. pens.quit. p. Esp. voir. tot. Pai.d. impru. Tend.
+
+18900513 [mirror-25]
+B1 vzs.lsp.t. rev. btUt. sn. dang: pr.t. saqt. Bais.
+
+18900515 [mirror-25]
+7. 1. ose. ecr. bois. ismpru. course Trouv.mieu.
+B Eqcor. Mzfzy UN Bu sv. vmpos gutr.let.qou.R.
+
+18900524 [mirror-25]
+Y7. coeur. et. pensee. touj. pres. t. npouf. av. t.
+
+18900525 [mirror-25]
+Y 7. irai. pa. Chant Serai. Ru. Roy. 5. h. anuieux.
+
+18900620 [mirror-25]
+Ÿ 7. inq. sant. et. explic. T. esp. Sam, Temp. lon. B.
+
+18900625 [mirror-25]
+Y7: tr. inq- V. crain.mal- Pens.a.v- V. aim- Tend. ba.
+
+18900626 [mirror-25]
+WF. desesq. So uf. av. t. Soi. tr. prud.Pens.tjs.a.t.
+
+18900704 [mirror-25]
+7.2, 8ovn: desisr. for8el, pref. ÿ, prud.m. absten.
+B Sv. insist. Ho . Paris. face. 8are, deciee.
+
+18900709 [mirror-25]
+Y7. N ose. ecr. 2u, P. trop. vgpru. As. let. Pout. R.
+
+18900714 [mirror-25]
+B1. tr. heur. ?erci. T.aim. pl. q. jam.ai. retr. cour.
+
+18900730 [mirror-25]
+BF. P2i. let. depui. Vzt. Crai+. uomplsc. Av. v. ec?
+
+18900814 [mirror-25]
+Y 7. ard. voeu. p. vot. bonh. Puisssiez. v. etr. heur.
+
+18900902 [mirror-25]
+Ÿ7 impo. 11. Tach. recul. jusq. 14. Let. P. R. Tend.
+
+18900908 [mirror-25]
+Y7. sz. desir Comp.Ven. tele. au. B. m. arrang.p.ca.
+
+18900921 [mirror-25]
+Y 7. te. Gont, tet.a.tort, T.2im pl. que. jam.— Conf.
+
+18901114 [mirror-25]
+B1.tr.inq.s.l.Cr. soy.mal.Tach.ecr.V.2im.Bais.
+
+18901119 [mirror-25]
+BF-Horib. irq.Si.mal.ecr.S.m,prev. caus.sil.T. 2.
+
+18901125 [mirror-25]
+Y7 desol Som trop malq. Vais. tr. b. T.ad. pl.q.jam.
+
+18901216 [mirror-25]
+B1. s21. nou: dep. zet. ch. fer. Tr. inq. Tach.ecr,T-a.
+
+18901219 [mirror-25]
+Y7. tria. av.t. Inq.t. sant. Sozig.t. Don.tls.nouv. T7.
+
+18901228 [mirror-25]
+Y7. malhu. san. nouv dep. l. du. 15. Crain. complic.
+
+18901231 [mirror-25]
+7. Dqsol.Impo. envoy. par. post, Ssgnatur,.neces.
+Dhzqu, 8oy. gagn. temp. Cloun. meca]. Louvr.
+
+18910104 [mirror-25]
+Y7 sui.de. coeur g av, t.Courag.Pens.a.ceu.q.rest,
+
+18910106 [mirror-25]
+BF. pk. q. ja8. av. t.de, pens. aujdh, Soign.].8il.bai.
+
+18910113 [mirror-25]
+B: Non.Ai trop chag-dep lgt. Veu p.aller. 2u. dev,
+- Qouv. doun. N. accept, jzgfqg snvoq.Tro.
+Hu accept. vie.et. la. przse .Aurez.Jeud.Ang.
+P, UR 5; let. ordin. contenan. ce. q. savez, Tenb.
+
+18910117 [mirror-25]
+ŸF. desol. cf%g, iqvol. Gerst, p. reproc. Tr.8alh.
+
+18910118 [mirror-25]
+Y7.t. 2do. Te. coqjur. reven. som. tro. miser.ts.2.
+
+18910205 [mirror-25]
+Y7. extreg. surpri. znq. malh, d. vot. oubli. inlupq.
+
+18910206 [mirror-25]
+B: 1. IV XU ks 2 fou.
+ Conjur. reven. Ass. longt. 8. tortur. Let. P. R.
+
+18910213 [mirror-25]
+B1 conj. enc. 1. f.tenir. prom.env.m.N.bris.p.ma.vi.
+
+18910220 [mirror-25]
+Fniscoeu.ni.honn.Iqgratzt.et.egoism.compl.Meil
+\" souh. a. pet. B.q.j.aim.. malg, vq impard. cond.
+
+18910401 [mirror-25]
+
+
+18910524 [mirror-25]
+Y7 bieq heur depech. Etais. tr. anx. prud. T, adr.
+
+18910531 [mirror-25]
+B1. heur t. sav mieu Tach ecr, quan. t. trouv. seu.
+
+18910604 [mirror-25]
+Y7as.let.P.Rrula Tremoil.Desol cou.d.tet.T.2d
+
+18910606 [mirror-25]
+Y7 ret. ou.indiq. Tr.8alh.Ne.Gm.expl iq.p.vot.cond.
+
+18910708 [mirror-25]
+Y7. coni. ven consult. Urg, t. soig.immed.Let.P R,
+
+18911018 [mirror-25]
+n'U yet;P.R:Tr.makh.malentend.entr.nu.T.ad.tou.Ne.
+puz.viv. s.t.Soi.bon.Pard.mechan. Tu.m.aim.mal.t.
+
+18911101 [mirror-25]
+Y7. Grim, exp. p. Lun. be. q. deg. Agi. bog. entend.
+
+18911108 [mirror-25]
+B1. mesll .souh tr sinc de vot tr malh ami.
+
+18911225 [mirror-25]
+Y7. Louv. exped. ioui. Arrang. vs. en. conseq.
+
+18920104 [mirror-25]
+BF. Przi. don. Qouv. Ÿ. q. j.2im. tdt. Par tag. v. inq.
+
+18920314 [mirror-25]
+Y. 7. priere. prendre. let. P. R. lue. V. C.
+
+18920401 [mirror-25]
+Y.7.Prier.prend.let.post rest.endr.habit,
+
+18920414 [mirror-25]
+Y 7. Louv. enverra. jouj. Aurez. let. P. R.samed.
+
+18920418 [mirror-25]
+Ÿ.7. Deso.tel.rec. tro. tar. p. prev.s.fzx.aut.rd.v.
+
+18920426 [mirror-25]
+B.1.Pri.prend.pet.bleu.q.acquiesce.a.v.des. 5
+
+18920510 [mirror-25]
+Y. 7. — Let. P. R. mi0. tend. souvensru.
+
+18920513 [mirror-25]
+Y.7.— Tr.peine.d.v.let.si.debourag.Aur.let.Sam.
+
+18920529 [mirror-25]
+BŸ 7. — Pren. let. P. R. v.aim.tdt.Sui.tr.malh.san.v,
+
+18920604 [mirror-25]
+BŸ7, — Let.P.R.tr.heur.de.v.affect.V.ado.pl.q.jam.
+
+18920612 [mirror-25]
+UH HUG VU FU JH HUFHK xklv
+Ÿ. 7. — Vs. attend. Dima1. a. 2. heur. Rue. S. R.
+
+18920616 [mirror-25]
+Ÿ 7. 21. Rue. de. l. arcade. 21. Duval. Vs. ado.
+
+18920622 [plaintext]
+Y.1.Tr. malh. d. vot. procédé impardon. Let. Post.
+
+18920623 [plaintext]
+Y 7. Grief “dispropor. à doul. av. caus. Av.2.1.P.R.
+
+18920626 [mirror-25]
+Y 7. — Compte. s. v. Disan. Ru. S. R.
+
+18920630 [mirror-25]
+Y. 7. — Deses.Aven.5. effr.Suppl.obten.Ben.T.ad.
+
+18920701 [mirror-25]
+B.1.—Peizn.et.surpr.retar.inex)p.q.4.m.av.cach.
+
+18920705 [mirror-25]
+Y7.tro. malh. s21. t. N. y.pui. tenir. Conjur. ven. B.
+
+18920707 [mirror-25]
+Y. 7: —: Aur: let -22m.avec.echaqt P en.t jr.a.t.Bai.
+
+18920901 [mirror-25]
+B.1. — Desql. appren.B.si. mal. Iq. Tach.don.nouv.
+
+18920905 [mirror-25]
+Y.7.— Inq. B. Sil. inüxp. Retire. let. aQcien. 1om.
+
+18921026 [mirror-25]
+B, 1. — m2d. H. est. pri. retirer. let, P. R.
+
+18921106 [mirror-25]
+7.Vsrejur.dev.Dieu.inqoc.inf.calom.Ad.pr.tjr.
+Ÿ GHY: uy zf; pouv. vs. Gqlé. sur. vot.enf.
+
+18930101 [mirror-25]
+Y. 7. Mug dœec nug jn. tendr. pour. cher. pet. Ÿ.
+
+18930318 [mirror-25]
+UU kl 2 GN jz NU XG jujqhà
+Ÿ tr. grav. et, suzh 21. pr, vs. — mGefiez. vs. et.
+profzt. avi. Communiq. en. main. prop. si. desir.
+
+18930327 [plaintext]
+TE — Prie.prend.P.R.let.urg.et grav.pr.vs.ou fix.
+rd.-vs pour explicat: dans vot. intérêt.
+
+18931018 [mirror-25]
+B1.Fh. qli. de. sil. persis. Dueqn. en. don. explic.
+
+18931231 [mirror-25]
+Y7.—Desol.malad.Nos.meil. voeu.py.vs.et.che.B,
+
+18940205 [plaintext]
+Y 7.Déso.v.say.malh.quan.conviend.m.voi.fai.sig,
+
+18940221 [mirror-25]
+mul KK FU FG Fu M eg UHZ ç Mqu
+B7. Reclam. explic. silen. Tend. voeu. pr. B.
+
+18940309 [plaintext]
+Y.7. Impos. all. vs. voir. Trouverez let. explic,
+
+18940331 [plaintext]
+Y. 1. — Prière prendre lettre et répondre.
+
+18940424 [plaintext]
+Y 7. Prière prendre lettre end. habit. :
+mm
+
+18940814 [plaintext]
+term
+Y7.Vœu.sinc.p.vot.bonh.malgr. I. mal q.vs m'av.f.
