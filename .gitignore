@@ -1,0 +1,6 @@
+# Local mirror fetched by download_figaro_archive.py — never committed
+/archive/
+
+__pycache__/
+*.pyc
+.DS_Store
