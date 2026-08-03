@@ -1,0 +1,9 @@
+{
+  "record_id": "18890808",
+  "pass": "b",
+  "image_sha256": "33f7bbc1e651584228285ad11927ec3d12298a7a7e3160f7b768db06f8221270",
+  "ciphertext": "G.A r l v b a t p f s qu pourr.t v temp b lon écr.pl s.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Unlabelled ad (empty identifier): single printed line between two rules. Opens \"G.\" set at the same size and weight as the rest of the line, so it is kept in the ciphertext although it may be an addressee initial. No typographic distinction anywhere in the line between the isolated letters and the French-looking abbreviated groups, so no <literal> span is asserted. Word spaces measured from the column profile: intra-group gaps 1-6 px, spaces 12-21 px; the 8-9 px gaps after the points in \"G.A\", \"pourr.t\" and \"ecr.pl\" are period side-bearing, not spaces. No digits in the clipping; every vertical stroke read as l matches the l of \"lon\"."
+}

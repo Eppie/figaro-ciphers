@@ -1,0 +1,9 @@
+{
+  "record_id": "18760120-MEA",
+  "pass": "a",
+  "image_sha256": "07a0b67678d59a943677d9260e8a9b892d487ca2f57bf3ded8f083c8a302eae2",
+  "ciphertext": "Esp. pas mal. ir. 59. V. 21. Si t. v. p. retour, ¶ M, 26 Si emp, V. écr. sam. F, ou 59 si p. mal.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Two printed lines. Label \"M. E. A.\" excluded: the M is a display-size drop initial at the left spanning both lines, its full point set at the foot beside line 2, with \"E. A.\" following in text size on line 1; the archive identifier is MEA. No dash separates label from body and no signature is printed. No literal spans are assigned: the body is abbreviated French interleaved with bare numerals (59, 21, 26, 59) and the boundary between clear abbreviation and cipher cannot be drawn from the clipping, so every glyph is recorded as printed rather than claimed as plaintext. Commas and full points were separated by whether the mark descends below the baseline: descending after \"emp\", \"F\" and the opening \"M\" of line 2, sitting on the baseline after \"t\", \"v\", \"p\", \"sam\", \"ecr\", \"V\" and the final \"mal\". The 1 of \"21\" carries the diagonal top-left flag of the figure, while the l of \"mal\" on the same line has a flat slab top serif, so the two sorts are distinguished by form."
+}

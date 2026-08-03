@@ -1,0 +1,9 @@
+{
+  "record_id": "18930317-EG",
+  "pass": "a",
+  "image_sha256": "a5f91b0cf0bec1b70d4dadd7c67066517a5dd560b9e14107a27035ba8ac20255",
+  "ciphertext": "<Merci de votre précieuse lettre. C'est en->¶<tendu. Un ami> 29.14.7.18.27 — 29.19.28.26 —¶29.19.14.25. <Demain.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Three printed lines belong to this advertisement. Label 'E G.' — the E is a display-size drop initial spanning lines 1-2 — followed by an em dash separating label from text; both excluded. A fourth line inside the same pair of rules reads 'Adresser lettres a M. Gaston Calmette, au Figaro.'; line 3 ends short so line 4 starts a new paragraph — it is the column's standing footer, not part of this advertisement, and is excluded. 'precieuse' carries its acute accent; 'C'est en-' is divided across lines 1/2 with a printed hyphen kept inside the span. The em dashes between the number groups are printed and retained, including the one that ends line 2 (it is internal, not a closing rule). All 1-sorts inside the number groups are figures (long diagonal flag, wide base serif)."
+}

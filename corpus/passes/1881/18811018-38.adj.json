@@ -5,6 +5,6 @@
   "ciphertext": "36427 <m> 34069. <J'>23267 5240 10135 16674 <av. v.>¶<et> 3686 <Paris> 15357 <d.> 27 <a.> 31; 4452 <m'y> 17240¶<alors> 2527 26539 8216 15581 <et v.> 1569 K L M 20048.",
   "grade": "A",
   "charset": "digits",
-  "notes": "Source glyphs and spacing are clear. The isolated K L M may be plaintext initials or letter ciphertext; retained untagged pending system-level evidence.",
-  "agreement": "contested"
+  "notes": "Glyphs and spacing are clear at 2x and both passes read them identically; the two differ only on whether the isolated capitals K L M are printed literal material or ciphertext. All undisputed literal scaffolding here is lowercase French (m, av. v., et, Paris, alors, et v.); K L M matches none of it and is a run of consecutive alphabet letters rather than plausible initials. Under the corpus convention, excluding material from substitution is the claim that requires evidence, so they stay in the ciphertext untagged. Recoverable either way from this note.",
+  "agreement": "resolved"
 }

@@ -1,0 +1,9 @@
+{
+  "record_id": "18891231-BMA",
+  "pass": "a",
+  "image_sha256": "f11f6fac281e00aca39f4e0b907b8ff642f7e72810101061363b2f41886279c9",
+  "ciphertext": "<Avant> 3 <j’envoie> 1 <p. nouv. an.>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between rules. The label B. M. A. (with full stops after each initial) and its following em dash are excluded, as is the closing signature — G. at the far right. The body is ordinary abbreviated French; the only non-word sorts are the two figures 3 and 1, both unmistakable digits (each shows the flag and wide baseline serif; the clipping contains no lowercase l for comparison but the p, n and v of nouv. rule out any confusion). Per the convention that a literal span may not run through a numeral, both figures are recorded outside the spans, though in context they may be an ordinary date and quantity rather than cipher. The apostrophe in j’envoie is the printed raised comma."
+}

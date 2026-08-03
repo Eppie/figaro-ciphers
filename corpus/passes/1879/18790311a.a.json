@@ -1,0 +1,9 @@
+{
+  "record_id": "18790311a",
+  "pass": "a",
+  "image_sha256": "b63e39606d10a8e4ce29826c2c3fea3a922409782be66655fce205c5cfe1a2a8",
+  "ciphertext": "029006227 09 001 508790021 9001 03905909 R.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed cipher line; read from crop.py overlapping source tiles."
+}

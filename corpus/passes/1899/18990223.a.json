@@ -1,0 +1,9 @@
+{
+  "record_id": "18990223",
+  "pass": "a",
+  "image_sha256": "be6a15d5c130192115672fed429619ad749c4994db2dbbcda77c0fbcfa3e3074",
+  "ciphertext": "3. 18 14 7 23 20 7. 3 24. 22. 22 3. 5 10 7 20 11 22. 21 17 23.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed cipher line with no label; leading '3.' is retained as ciphertext."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18930805-DOS",
+  "pass": "a",
+  "image_sha256": "dc23014c2791b46e601582e3d513b8ac959df445b59421d5fa27a34cae6575b7",
+  "ciphertext": "<Imp al B. vais> pmvyr, tgafv, <1 m. Reg.>",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line. Label 'DOS.' excluded (a space follows it). Only 'pmvyr,' and 'tgafv,' are non-French and are left as ciphertext; the surrounding runs are printed French in the abbreviated personals style and are marked literal. '1 m.' is kept inside the literal span as a printed quantity, parallel to the corpus README's own <env. 1000 b. a t.> example, but an adjudicator may reasonably prefer to record the 1 as cipher. The closing 'Reg.' may be a signature rather than a word; it is inside the literal span either way. The l of 'al' is the plain stem sort; the figure 1 before 'm.' has the long diagonal flag and wide base serif. Commas after pmvyr and tgafv are printed commas, not points."
+}

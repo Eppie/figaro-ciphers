@@ -1,0 +1,9 @@
+{
+  "record_id": "18800722-FILS",
+  "pass": "a",
+  "image_sha256": "1c15e27017000fc647364035438bc44cc810dd398c2f22f68918f82dc707f6da",
+  "ciphertext": "<Reçu chez …>¶<… par télé. …>¶<Ser. gare avec lett.>",
+  "grade": "C",
+  "charset": "other",
+  "notes": "Label FILS excluded. Three printed French text lines; damaged portions are marked with ellipses."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18790413c",
+  "pass": "a",
+  "image_sha256": "d3b2486be632e888d89a6079ef9c7627f2fe4427703cf10ae07abaf2156d37f5",
+  "ciphertext": "A + B = X - Z = 23.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed symbolic line."
+}

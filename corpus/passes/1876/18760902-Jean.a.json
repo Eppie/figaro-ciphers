@@ -1,0 +1,9 @@
+{
+  "record_id": "18760902-Jean",
+  "pass": "a",
+  "image_sha256": "ba5bcc6dca93443913a32cd5112438f49eb65e2a92652ee45072cb3aa142eeda",
+  "ciphertext": "X. Z. <rempla. acc. aigu par f grave par a.> Zaev 7q ¶ m46qn m646mvqvafv 7n 7nqfm 46qvaqscm5z.",
+  "grade": "B",
+  "charset": "mixed",
+  "notes": "Two printed lines. Label \"Jean\" excluded: the J is a display-size drop initial at the left spanning both lines, with \"ean\" following in text size; no dash separates it from the body. \"X. Z.\" is kept in the ciphertext rather than marked literal, since it may be cipher letters as easily as initials. The clear French instruction is marked literal. The first letter of \"aigu\" is a solid ink blot; its silhouette (bowl at lower left, stem at right) matches an a, but the glyph is not fully legible, which is why the grade is B. Old-type lowercase q is transcribed as a letter, not as a lookalike 9. There is no space between \"46q\" and \"vaqscm5z\", nor between \"m646\" and \"mvqvafv\"; the printed word divisions are kept as set. No signature is printed."
+}

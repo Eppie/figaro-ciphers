@@ -1,0 +1,9 @@
+{
+  "record_id": "18830517-pella",
+  "pass": "a",
+  "image_sha256": "94dddd334d6c035cce0f6ccb58d8a586d87402e7d2c3a130bd92b4fa002517c0",
+  "ciphertext": "<d'occa. Désesp.> 3 9 10 37 14 7 9 59 14 37¶<si pas> 25 23 9 20 3 25 7 3 37 20 37 34 23.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines; pella label excluded. Clear French text is literal; numerical groups and line break preserved."
+}

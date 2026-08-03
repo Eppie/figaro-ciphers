@@ -1,0 +1,9 @@
+{
+  "record_id": "18931030-JS",
+  "pass": "a",
+  "image_sha256": "dba7923c5a84f2f63d4d331f770398d25c24ec6c3f85d6a6b629839be9806cd9",
+  "ciphertext": "bn.lon.san.Nic.Mad.bn.heur.d.l.rqvuvr.dqmkvn",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line. Label 'Js' excluded; a space follows it before 'bn.'. The whole remainder is recorded as ciphertext: 'rqvuvr' and 'dqmkvn' are plainly enciphered, and none of the shorter groups (bn / lon / san / Nic / Mad / heur / d / l) is unmistakable French, so none is marked literal — a later reader may wish to treat some of them as printed abbreviations (Nic. and Mad. are capitalised and could be proper names). All l-sorts are lowercase l (plain stem, small top-left tick); no figure occurs anywhere in the clipping. No terminal point is printed: the reading ends at 'dqmkvn' about 17 px short of the right edge."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18790904-444",
+  "pass": "a",
+  "image_sha256": "867ac65c48f39e1c4cd3374732871d96878f9e118a68b5243317c28bfe1924cb",
+  "ciphertext": "<Tenu parole tous deux. Merci. Tenez au> 444. <courant suivant convention; je> 26723, <je> 01026 <et je suis> 70326 266? #536 <pour> 67229.",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Label 444. excluded. Image read with crop.py --fit and five overlapping source tiles; several digits at the end remain uncertain."
+}

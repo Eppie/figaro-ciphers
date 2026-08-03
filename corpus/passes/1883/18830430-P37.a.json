@@ -1,0 +1,9 @@
+{
+  "record_id": "18830430-P37",
+  "pass": "a",
+  "image_sha256": "48d1a1f3d313f617a8fd785dc509f6046bedd350343e90c69703e08f02a097bb",
+  "ciphertext": "<Merci, venez plus vite.> 51 — 28, 4, 50,¶29, 32, 33, 31, 6, 14, 1, 16, 5.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines. The head is set 'P. 37. B. —': a two-line display initial P whose full stop sits on the second line's baseline, then 37. and B. on line 1, then an em dash; the whole head is excluded as label and addressee initial. The French opening is printed clear and is kept in a literal span. 51 carries no full stop; the em dash after it is internal to the message and is transcribed. The second glyph of the third group on line 2 is heavily inked and looks like a 9 at first sight, but matched against unambiguous exemplars in the same clipping it correlates 0.94 with the 3 of the following 31 and only 0.71 with the 9 of 29, so the group is 33."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "18940111",
+  "pass": "a",
+  "image_sha256": "cefdb91e455ad65bb0ece9b976bad163944c9f7d755645fcc0abfb67ca5590f4",
+  "ciphertext": "<Soyez> 189,2 68,15 <la> 382,31 <et> 271,13 <à l’au-delà.>¶<Soyez> 354,4 q.m.342.1 n.<sera> 209,39 259,2 <ni> 199,53.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines. The oversized initial S is part of each literal ‘Soyez’, not a label. Solid q.m.342.1 and n.sera are retained; readable sera alone is scoped. No terminal signature is printed."
+}

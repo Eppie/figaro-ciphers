@@ -1,0 +1,9 @@
+{
+  "record_id": "18891023-PO",
+  "pass": "a",
+  "image_sha256": "e0d56aa45794f34020d7a2793bfbad897d3e4e6cd9205dd5a4aad0fe6b7aea0f",
+  "ciphertext": "8. 05m 450. t5813. 8515q8. 450.mzt.7fmo.85mo.B.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line between rules. The printed label is Po. — capital P, lowercase o, full stop — where the archive identifier is PO; the label and its full stop are excluded and no dash separates it from the text. 0/O settled by measurement: the round sorts in 05m, 450 and 450 are cap-height narrow ellipses identical to one another, while the o of the label Po. and the o sorts in 7fmo. and 85mo. are x-height and visibly rounder, so the first set are digit zeros and the second lowercase o. The 1 of t5813 shows the digit flag; no lowercase l occurs. Spacing is uneven and is transcribed as printed: the first five groups are separated by spaces, but from 450. onward the groups run on with no space after the full stops (450.mzt.7fmo.85mo.B.). The closing B. is set tight against the preceding group rather than after a space, so it is kept in the ciphertext rather than read as a signature. Faint fragments of neighbouring advertisements above and below the rules are excluded."
+}

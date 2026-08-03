@@ -1,0 +1,9 @@
+{
+  "record_id": "18830830-ABM",
+  "pass": "a",
+  "image_sha256": "2e134903faf1c31c6a593b66bcbc873107c015da466ae12f6c83c96268171b97",
+  "ciphertext": "n 4 r 1 u m e a 1 8 s 8 n 8 6 1 a 6 1 8 0 3 y.",
+  "grade": "A",
+  "charset": "mixed",
+  "notes": "Single printed line. Bold label 'A B M.' followed by an em dash separating label from message; both excluded. Every glyph is letterspaced individually. The 1s are digit ones (diagonal top flag plus full foot serif, unlike the plain-stemmed l of this fount) and the 0 is full digit height, not a lowercase o. Final period after y is printed."
+}

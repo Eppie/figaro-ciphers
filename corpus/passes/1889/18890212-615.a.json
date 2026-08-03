@@ -1,0 +1,9 @@
+{
+  "record_id": "18890212-615",
+  "pass": "a",
+  "image_sha256": "27eb61bf6cfa5ec0198c1113b9cf8fe1a6449f38f6926c13be1c7b23352728c1",
+  "ciphertext": "XBZ — R — M P.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between rules. The printed label 615 is set in the same size as the text and is followed by an em dash; label and its separating dash are excluded from the ciphertext (615 is already the archive identifier). The dashes between the remaining groups are the same length as the label dash and are kept as printed separators. The closing group M P. is preceded by the same kind of dash as the other groups, so it is kept in the ciphertext, but it could equally be a signature. Nothing follows the final full stop; the right half of the strip is blank. Faint fragments of neighbouring advertisements above and below the rules are excluded."
+}

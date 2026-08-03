@@ -10,11 +10,11 @@ from __future__ import annotations
 
 import csv
 import json
-import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
 import plan_batches
+from notation import cipher_glyph_count, needs_second_pass
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,11 +46,6 @@ def load_passes(pass_name: str) -> dict[str, dict[str, object]]:
         payload = json.loads(path.read_text(encoding="utf-8"))
         found[str(payload["record_id"])] = payload
     return found
-
-
-def cipher_glyph_count(text: str) -> int:
-    without_literals = re.sub(r"<[^<>]*>", "", text)
-    return sum(character.isalnum() for character in without_literals)
 
 
 def batch_map() -> tuple[dict[str, str], int]:
@@ -125,14 +120,13 @@ def main() -> None:
     pending_a = set(targets) - set(pass_a)
     redundant_a = (set(unsolved) & covered) & set(pass_a)
 
-    required_b = set()
-    for record_id in target_a:
-        first = pass_a[record_id]
-        glyphs = cipher_glyph_count(str(first["ciphertext"]))
-        if first["grade"] != "A" or (
-            glyphs >= 20 and first["charset"] in {"digits", "mixed"}
-        ):
-            required_b.add(record_id)
+    required_b = {
+        record_id
+        for record_id in target_a
+        if needs_second_pass(
+            str(pass_a[record_id]["ciphertext"]), str(pass_a[record_id]["grade"])
+        )
+    }
 
     by_year: dict[str, Counter[str]] = defaultdict(Counter)
     for row in rows:
@@ -214,7 +208,7 @@ def main() -> None:
         "- `workbench_transcribed`: a dossier already contains a complete, image-checked ciphertext.",
         "- `corpus_pass_a`: eligible standalone target with an initial diplomatic transcription.",
         "- `pending_pass_a`: eligible standalone target with no initial transcription yet.",
-        "- Pass B is mandatory after any doubtful pass A and for digit/mixed ciphertexts of at least 20 glyphs; clean short ads are sampled separately.",
+        "- Pass B is mandatory after any doubtful pass A and for every ciphertext of at least 20 glyphs, whatever its charset; clean short ads are sampled separately.",
         "- Agents write only disjoint per-record pass files. Shared TSVs and this inventory are rebuilt centrally.",
     ]
     if warnings:

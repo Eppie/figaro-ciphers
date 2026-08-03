@@ -1,0 +1,9 @@
+{
+  "record_id": "18891016-JMBD",
+  "pass": "a",
+  "image_sha256": "ab86f6428513cb95f45a95c291bbb70404ff3e775347d0ffdb2299d1680c2142",
+  "ciphertext": "13579 <oui> 2680 <non> 4 <Chamerot>",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line between rules. The label J. M. B. D. (full stop after each initial) is excluded, as is the closing signature — L. after the em dash. The message mixes figure groups with printed French words, so the spans are closed around each numeral: 13579, 2680 and the single 4 are recorded as ciphertext, oui, non and the proper name Chamerot as printed plaintext. The leading 1 of 13579 is a digit (long apex flag, broad baseline serif); there is no lowercase l anywhere in the clipping. A small detached angled ink mark sits below the baseline between oui and 2680, roughly 7 px below the line and clear of it; it is not set as a comma would be and is treated as a mark on the sheet, not as printed punctuation. Faint fragments of neighbouring advertisements above and below the rules are excluded."
+}

@@ -1,0 +1,9 @@
+{
+  "record_id": "19000715",
+  "pass": "a",
+  "image_sha256": "5260cdcc53db12d069e2639cbde89ced785822d14ea7aaab702befe3d146ebd5",
+  "ciphertext": "23,9,4,7 1,7,10,17,7 7,5,7,2,21,7 2,8 5,7,17,4,2.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Diplomatic source reading; space-separated numeric cipher groups retained."
+}

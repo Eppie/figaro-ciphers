@@ -1,0 +1,9 @@
+{
+  "record_id": "18891023-VS",
+  "pass": "a",
+  "image_sha256": "a81f5164290969d1ed04d7acf927b6f5f316cab09bbc17d0dcda998376eff4a6",
+  "ciphertext": "? p êt inst m di oui 1 p m x me ci o s m q dir ver vˢ",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between rules, set letterspaced throughout: almost every sort stands alone with a word-width gap either side. The label V S (archive identifier VS) is excluded; it is set in the same size and weight as the rest of the line, so the point where the label ends is fixed by the identifier rather than by the print. The printed question mark that follows sits with roughly 11 px clear on each side, less than the 19-22 px word gaps elsewhere but not touching the S, so it is recorded as standalone punctuation at the head of the ciphertext; it may instead belong with the label. A faint grey macron-shaped smudge sits above the m between p and x; it is markedly lighter and more mottled than any printed stroke in the clipping and matches other grey marks scattered over the sheet, so it is read as show-through, not as a printed diacritic, and the sort is transcribed as a plain m. The single 1 (after oui) shows the digit flag and broad baseline serif; no lowercase l occurs. The o sorts are all x-height lowercase; there is no digit zero. The final v carries a raised superior s, transcribed with the modifier-letter form. Several fragments of French (oui, dir, ver) appear but the word divisions do not line up with them, so nothing is marked as printed plaintext."
+}

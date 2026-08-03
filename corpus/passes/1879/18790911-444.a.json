@@ -1,0 +1,9 @@
+{
+  "record_id": "18790911-444",
+  "pass": "a",
+  "image_sha256": "e8f85504d9f897479cd7ee835947846fab369013ce806bdcd897615f157c1ab7",
+  "ciphertext": "<Bien> 40216 <je> 49611 <à> 70830 <et à> 70830 62424¶444. <s' un> 44311 <pr> 15414; <ai cep.> 2762? <vos> 46923;¶<usez sans> 173?9 26017 <et prév.> 54315; <jo> 01026; 51110.",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Label 444. excluded. Read from crop.py stacked panels and overlapping source tiles; several border glyphs remain marked uncertain."
+}

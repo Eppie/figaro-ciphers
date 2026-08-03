@@ -1,0 +1,10 @@
+{
+  "record_id": "18940624-13",
+  "pass": "adj",
+  "image_sha256": "df9e545963ae40a3b8dba9f7c28408fbd89512c21a51831c7d6f3da60d112413",
+  "ciphertext": "m.bi.émé p.fè.mil bi mil ka.dép.compro.Es puy<?>",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Resolved from the source: émé carries acute accents, fè a grave accent, and dép an acute accent; label 13 excluded and terminal printed question mark retained literally.",
+  "agreement": "resolved"
+}

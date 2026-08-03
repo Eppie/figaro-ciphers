@@ -1,0 +1,9 @@
+{
+  "record_id": "18830426-P37",
+  "pass": "a",
+  "image_sha256": "fb1e731efe509171779526d75ad711ddbe41576f365096b123a1fde0f6869b05",
+  "ciphertext": "<Huit francs la ligne,> 13. — 38, 37, 7,¶6, 3, 7, 2, 9, 6, 120, 2, 4, 14, 10, 4, 7, 6, 3, 7, 7,¶10, 3, 12, 2, 9, 3, 10, 4, 4, 10.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Three printed lines. The head is set 'P. 37. B. —': a two-line display initial P whose full stop sits on the second line's baseline, then 37. and B. on line 1, then an em dash; the whole head is excluded as label and addressee initial. The French opening is printed clear and is kept in a literal span. The em dash after 13. is internal to the message and is transcribed; the rules above and below the advertisement are not. Digits checked on raw enlargements without sharpening."
+}

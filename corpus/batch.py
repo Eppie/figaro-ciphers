@@ -6,7 +6,12 @@ batch id and resolves its own work list through this helper.
 
     python3 corpus/batch.py b007            # the batch's records
     python3 corpus/batch.py b007 --todo     # only records without a pass A yet
+    python3 corpus/batch.py b007 --needs-b  # records owed a second pass
     python3 corpus/batch.py --list          # batch ids, groups and sizes
+
+``--needs-b`` reads the pass-A files and applies the rule in notation.py, so
+which advertisements get keyed twice never depends on a transcriber correctly
+reporting its own glyph counts.
 """
 
 from __future__ import annotations
@@ -14,6 +19,8 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+
+from notation import needs_second_pass
 
 
 HERE = Path(__file__).resolve().parent
@@ -44,6 +51,11 @@ def main() -> None:
         help="which pass --todo should test for (default: a)",
     )
     parser.add_argument(
+        "--needs-b",
+        action="store_true",
+        help="records whose pass A earns a second pass and does not have one",
+    )
+    parser.add_argument(
         "--tsv",
         action="store_true",
         help="bare tab-separated rows with no comment lines, safe to parse",
@@ -68,7 +80,19 @@ def main() -> None:
     batch = matches[0]
 
     records = batch["records"]
-    if args.todo:
+    if args.needs_b:
+        owed = []
+        for record in records:
+            year = record["date"][:4]
+            first = HERE / "passes" / year / f"{record['record_id']}.a.json"
+            second = HERE / "passes" / year / f"{record['record_id']}.b.json"
+            if not first.is_file() or second.is_file():
+                continue
+            payload = json.loads(first.read_text(encoding="utf-8"))
+            if needs_second_pass(str(payload["ciphertext"]), str(payload["grade"])):
+                owed.append(record)
+        records = owed
+    elif args.todo:
         remaining = []
         for record in records:
             year = record["date"][:4]

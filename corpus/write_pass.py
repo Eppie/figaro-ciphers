@@ -23,7 +23,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import re
 import sys
 from pathlib import Path
 
@@ -32,7 +31,10 @@ from notation import (
     GRADES,
     NotationError,
     charset_of,
+    cipher_glyph_count,
     implied_grade,
+    lint,
+    needs_second_pass,
     validate,
 )
 
@@ -50,11 +52,6 @@ def load_record(record_id: str) -> dict:
             if record["record_id"] == record_id:
                 return record
     raise SystemExit(f"{record_id}: not in archive/records.jsonl")
-
-
-def cipher_glyph_count(text: str) -> int:
-    """Alphanumerics outside <literal> spans: how much ciphertext there is."""
-    return sum(c.isalnum() for c in re.sub(r"<[^<>]*>", "", text))
 
 
 def main() -> None:
@@ -103,6 +100,16 @@ def main() -> None:
                 "the uncertainty markers."
             )
 
+        errors, warnings = lint(text)
+        if errors:
+            raise SystemExit(
+                "convention errors:\n"
+                + "\n".join(f"  - {problem}" for problem in errors)
+                + "\nSee the conventions section of corpus/README.md."
+            )
+        for warning in warnings:
+            print(f"warning: {warning}", file=sys.stderr)
+
     image = ROOT / "archive" / record["image_path"]
     digest = hashlib.sha256(image.read_bytes()).hexdigest()
     if digest != record["image_sha256"]:
@@ -131,6 +138,8 @@ def main() -> None:
     glyphs = cipher_glyph_count(text)
     print(f"wrote {destination.relative_to(ROOT)}")
     print(f"  charset={payload['charset']}  cipher_glyphs={glyphs}  grade={args.grade}")
+    if args.pass_name == "a" and needs_second_pass(text, args.grade):
+        print("  earns an independent pass B")
 
 
 if __name__ == "__main__":

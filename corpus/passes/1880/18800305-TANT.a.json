@@ -1,0 +1,9 @@
+{
+  "record_id": "18800305-TANT",
+  "pass": "a",
+  "image_sha256": "ce554722d2f76c2b4a0628bc72628a5c0811677e51e83fbcd5a8cd07089205ec",
+  "ciphertext": "126.19.20.20.38.61.36.264.17.330.19.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Label TANT excluded; one numeric cipher line."
+}

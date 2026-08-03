@@ -1,0 +1,10 @@
+{
+  "record_id": "18790308",
+  "pass": "adj",
+  "image_sha256": "9071ae7cc87d9b87fade895838bbf93c7e98edabd01050aaa0a40b2ce98bbbd2",
+  "ciphertext": "19. 24. 1008. 9.45. 6.11. <Sec.> 14. 28: 32. 64.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Sec. is printed plaintext, including its point; the separator after 28 is a printed colon.",
+  "agreement": "resolved"
+}

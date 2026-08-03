@@ -1,0 +1,10 @@
+{
+  "record_id": "18790225",
+  "pass": "adj",
+  "image_sha256": "1dee3bded5f40e968a145b9b1e9f2ce314f2d9f0a1bc66680b8cf390af987370",
+  "ciphertext": "0. 19. 24. 108. 6. 4. 2. 22. 48. 64. 99. 10. 8. 7. 1.¶88.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Both passes read the figures identically; they differed on the display initial and the close. Re-read at 2.3x: a display-size figure 0 followed by a full stop stands at the left margin spanning both printed lines, and it is retained at the head of the ciphertext per the corpus convention on drop initials — on an unlabelled advertisement it may be the label rather than cipher, and that cannot be settled from the clipping, but a retained glyph with a note is recoverable either way. The advertisement closes \"88. — P.\"; the dash and the signature P. are excluded as signature, which neither pass recorded in full.",
+  "agreement": "resolved"
+}

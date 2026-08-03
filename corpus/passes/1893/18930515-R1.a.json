@@ -1,0 +1,9 @@
+{
+  "record_id": "18930515-R1",
+  "pass": "a",
+  "image_sha256": "87d2cb4d65f0b71d39ee86242c175195fa4ef05885bee296f9f100651db962b8",
+  "ciphertext": "4805260002075926 . 6559257514787 . 2473 . 4595 .¶4806 . 8116 . 66152204 . 8127 . 84743991 . 938126¶011584e . 0351 . 7783 . 9306 ! 8204 ! 5910 . 2501 .¶2250 . m'5704 . 4962 . 5933 . 5751 . 3236 . 3874 .¶9373 . 5850 . 8289 . 3433s !",
+  "grade": "B",
+  "charset": "digits",
+  "notes": "Label R1. and terminal M. signature excluded. The non-numeric e, apostrophe after m, and exclamation separators are literal printed glyphs; recheck advised."
+}

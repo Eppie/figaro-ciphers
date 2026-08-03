@@ -1,0 +1,9 @@
+{
+  "record_id": "18891002-BB",
+  "pass": "a",
+  "image_sha256": "d489d6cdde0a16b686bc1ac73a32e56704424f34598adf36dd5ffec063ce0ebb",
+  "ciphertext": "2126 5736 4329 4351 2233 8962 9136 3587 2517¶4239 6318 7834 7523.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines between rules. The label is set as a display-size bold B occupying the full depth of both lines at the extreme left, followed on line 1 by an ordinary-size capital B; together these are the archive identifier BB, so both are excluded from the ciphertext. Everything after them is four-digit groups separated by spaces, ending in a full stop; the right two thirds of line 2 are blank. All digits are clean and cap-height lining figures; the 1 sorts (in 2126, 4351, 6318) all show the digit flag and there is no lowercase l anywhere in the clipping. Faint fragments of neighbouring advertisements above and below the rules are excluded."
+}

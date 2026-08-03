@@ -1,0 +1,10 @@
+{
+  "record_id": "18790304",
+  "pass": "adj",
+  "image_sha256": "be8bcae38b24c7f2142b4bfbb5d32cda94ed1a3b899ac2ebd0f534d87eb6182e",
+  "ciphertext": "0990837 0430827 3050190809 910870837 066090019.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "The final group is 066090019. The following em dash and R. are a closing separator/signature and are excluded.",
+  "agreement": "resolved"
+}

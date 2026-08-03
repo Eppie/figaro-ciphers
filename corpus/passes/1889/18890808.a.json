@@ -1,0 +1,9 @@
+{
+  "record_id": "18890808",
+  "pass": "a",
+  "image_sha256": "33f7bbc1e651584228285ad11927ec3d12298a7a7e3160f7b768db06f8221270",
+  "ciphertext": "G.A r l v b a t p f s qu pourr.t v temp b lon écr.pl s.",
+  "grade": "A",
+  "charset": "latin",
+  "notes": "Single printed line between two rules. Record has no identifier in the archive; the line opens with a same-size capital \"G.\" followed immediately (no space) by \"A\", so the opening G. may be an unrecorded label rather than cipher — kept in the ciphertext per convention. The opening run A r l v b a t p f s is letterspaced with gaps the width of a word space; later groups (qu, pourr.t, temp, lon, ecr.pl) are set tight. Full stops after pourr and ecr are followed with no space. No digits anywhere in the clipping, so no 1/l ambiguity. Faint fragments of neighbouring advertisements above and below the rules are excluded."
+}

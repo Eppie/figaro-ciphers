@@ -1,0 +1,9 @@
+{
+  "record_id": "18880505-34MAD",
+  "pass": "a",
+  "image_sha256": "bc8808a2400d9d834df4f5c78f91d82c8bb0d796195f73d95a35ecbf8b90057f",
+  "ciphertext": "425. 4. 347, 342 <et> 343. 346. 354.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Single printed line. Leading label '34 MAD.' is excluded. The conjunction 'et' is clear literal; number-group punctuation is retained."
+}

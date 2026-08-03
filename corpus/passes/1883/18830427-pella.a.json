@@ -1,0 +1,9 @@
+{
+  "record_id": "18830427-pella",
+  "pass": "a",
+  "image_sha256": "f7b059b1bf6d46a9739bce6c439bc1297ca3b187a61385bf4c7f76ca2faacc37",
+  "ciphertext": "<d'occa. Aff. marche bien. Faut du temps. Tous>¶<b. santé.> 3. 103. 20. 7. 14. 14. 7. 27. 28. 7. 14. 20.",
+  "grade": "A",
+  "charset": "digits",
+  "notes": "Two printed lines; pella label excluded. Clear French abbreviations are literal spans; numeric groups, periods, spaces, and line break preserved."
+}
