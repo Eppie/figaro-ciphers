@@ -20,18 +20,25 @@ transcriptions, readings, translations, and verification scripts.
 
 ## Layout
 
-- `dossiers/<family>/` — one directory per cipher family:
+- `workbench/<family>/` — one directory per cipher family:
   - `README.md`: the exact recovered system, eligibility and source-control
     notes, per-advertisement readings with translations of the French;
   - `transcription.tsv`: image-checked diplomatic ciphertext, one row per
     advertisement (`record_id` ↹ `ciphertext`);
   - `solve_<family>.py`: deterministic verifier and decipherer — the
     canonical artifact;
-  - `source-sha256.txt`: SHA-256 digest of each source clipping JPEG.
+  - `source-sha256.txt`: SHA-256 digest of each source clipping JPEG;
+  - `ocr/`: Tesseract locating aids, never authoritative.
+- `corpus/` — diplomatic ciphertext transcriptions of the source-unsolved
+  advertisements no dossier covers, with a glyph-confidence notation and
+  tiered two-pass verification (see `corpus/README.md`).
+- `sources/` — external research sources: redistributed when rights are
+  certain, otherwise catalogued by exact item, source URL, and SHA-256.
 - `download_figaro_archive.py` — mirrors the clippings and record metadata
   from the source database into `archive/` (not committed here; see below).
 
-Family dossiers are being added incrementally.
+`workbench/README.md` is the overview of results: the project definition of
+a solved advertisement and a one-paragraph summary of every family.
 
 ## Reproducing the results
 
@@ -40,7 +47,7 @@ Family dossiers are being added incrementally.
 python3 download_figaro_archive.py
 
 # 2. Run any family's verifier
-python3 dossiers/<family>/solve_<family>.py
+python3 workbench/<family>/solve_<family>.py
 ```
 
 Each `solve_<family>.py` is self-checking: it loads `archive/records.jsonl`
@@ -59,7 +66,10 @@ exact bytes it was solved against by SHA-256.
 External reference material (period codebooks, dictionaries, treatises) is
 included only where redistribution rights are clear. Everything else is
 identified precisely — exact edition, source URL, and SHA-256 of the
-consulted files — so a reader can fetch and verify the same sources.
+consulted files — so a reader can fetch and verify the same sources. A few
+dossiers reference locally retained scans of period codebooks and
+dictionaries; those scans are catalogued in `sources/README.md` rather than
+redistributed.
 
 ## Notation
 
