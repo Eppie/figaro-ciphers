@@ -1,0 +1,123 @@
+record_id	date	identifier	body	sequence	verification	notes
+18870720-MIG	1887-07-20	MIG	31111. 59955. 11111. <for ever.>	31111|59955|11111	visual_exact	The initial 3 is joined directly to the following ones and is part of the numerical phrase.
+18870723-MIG	1887-07-23	MIG	31111. 99555. 111. <Illusion.>	31111|99555|111	visual_exact	The initial 3 is joined directly to the following ones.
+18870726-MIG	1887-07-26	MIG	113 <merci> 1199. 11114551.	113|1199|11114551	visual_exact	Clear French separates three numerical groups.
+18870728-MIG	1887-07-28	MIG	131. <Aujourd'hui!> 111111.	131|111111	visual_exact	Both groups are sharply printed.
+18871010-MIG	1887-10-10	MIG	<Rec. let.> 1111115551111 <Bientôt>	1111115551111	visual_exact	Six ones, three fives, and four ones; no terminal point is printed before the clear word.
+18871014-MIG	1887-10-14	MIG	3.111111555511111111.	111111555511111111	visual_exact	Leading 3 followed by a point is treated as an ordinary numbered reply and excluded from sequence.
+18871018-MIG	1887-10-18	MIG	3.11111.555.111. <Revoir.>	11111|555|111	visual_exact	Leading numbered reply excluded.
+18871201-MIG	1887-12-01	MIG	3.1111.55.1111155111.	1111|55|1111155111	visual_exact	Leading numbered reply excluded.
+18871208-MIG	1887-12-08	MIG	3.111111.555.11111111.	111111|555|11111111	visual_exact	Leading numbered reply excluded.
+18871215-MIG	1887-12-15	MIG	3.11111.5555.11111. <for ever.>	11111|5555|11111	visual_exact	Leading numbered reply excluded; earlier OCR invented extra 4/1 glyphs that are absent.
+18871222-MIG	1887-12-22	MIG	3.1111. <Oui. merci.> 11555.9.55111.	1111|11555|9|55111	visual_exact	Leading numbered reply excluded.
+18871225-MIG	1887-12-25	MIG	3.111. <Tu comprendras musicien.> 55.111.	111|55|111	visual_exact	Leading numbered reply excluded; this is the explicit musical clue.
+18871229-MIG	1887-12-29	MIG	3.1111.555.99.555.1111.	1111|555|99|555|1111	visual_exact	Leading numbered reply excluded.
+18880102-MIG	1888-01-02	MIG	3.111. <Tout moi.> 111.9.5 <for ever> 511.	111|111|9|5|511	visual_exact	Leading numbered reply excluded.
+18880105-MIG	1888-01-05	MIG	3.1111.995555.11111111111.	1111|995555|11111111111	visual_exact	Leading numbered reply excluded; final run contains eleven ones, checked at enlarged image scale.
+18880118-MIG	1888-01-18	MIG	991111. <guéris.> 11155599911111.	991111|11155599911111	visual_exact	Two numerical groups separated by clear French.
+18880126-MIG	1888-01-26	MIG	111. <Heureux> 111555 <souris.> 11115511.	111|111555|11115511	visual_exact	Three numerical groups.
+18880128-MIG	1888-01-28	MIG	<Je souffre avec toi.> 5555.1111.	5555|1111	visual_exact	Two sharply separated runs.
+18880202-MIG	1888-02-02	MIG	<Espacerai lettr. p. prudence.> 111.555111.	111|555111	visual_exact	Clear French followed by two groups.
+18880314-MIG	1888-03-14	MIG	311111555111 <Bientôt.> 11111.	311111555111|11111	visual_exact	The initial 3 is joined directly to the following ones and is retained.
+18880319-MIG	1888-03-19	MIG	3.1111.555.111.999.55.1111.	1111|555|111|999|55|1111	visual_exact	Leading numbered reply excluded.
+18880329-MIG	1888-03-29	MIG	3.1111.9999.5555.11111111.	1111|9999|5555|11111111	visual_exact	Leading numbered reply excluded.
+18880405-MIG	1888-04-05	MIG	3.11111.999999.111111.	11111|999999|111111	visual_exact	Leading numbered reply excluded.
+18880604-MIG	1888-06-04	MIG	3.111155. <Souvenirs, espoirs.> 551111.	111155|551111	visual_exact	Exact reversed numerical frames around the clear words.
+18880609-MIG	1888-06-09	MIG	3.1111.5555. <Devise, promesses.> 1111.	1111|5555|1111	visual_exact	Leading numbered reply excluded.
+18880617-MIG	1888-06-17	MIG	3.11155. <Vais bien.> 111111.	11155|111111	visual_exact	Earlier OCR misread a 5 as 4; the image has only 1 and 5.
+18880623-MIG	1888-06-23	MIG	3.11111555. <Devise.> 5551111.	11111555|5551111	visual_exact	Exact reversed numerical frames around the clear word.
+18880630-MIG	1888-06-30	MIG	3.1111. <Revoir approche> 5511.	1111|5511	visual_exact	Leading numbered reply excluded.
+18880707-MIG	1888-07-07	MIG	3111555 9999. <for ever> 55111.	3111555|9999|55111	visual_exact	Initial 3 is joined directly to the following ones and is retained.
+18880713-MIG	1888-07-13	MIG	3.1111 999.1111 <compte jours> 11.	1111|999|1111|11	visual_exact	Leading numbered reply excluded.
+18880721-MIG	1888-07-21	MIG	3.1111 999 <Souris> 99 1111.	1111|999|99|1111	visual_exact	Leading numbered reply excluded.
+18880904-MIG	1888-09-04	MIG	<Reste d'âme avec toi.> 111191.	111191	visual_exact	Single numerical phrase after clear French.
+18880911-MIG	1888-09-11	MIG	<Toujours gaie et heureuse.> 111991.	111991	visual_exact	Single numerical phrase after clear French.
+18880919-MIG	1888-09-19	MIG	<Souvenirs, espoirs, devise.> 11119911111.	11119911111	visual_exact	Four ones, two nines, and five ones checked at enlarged image scale.
+18880925-MIG	1888-09-25	MIG	<Vaillance> 99 1111 555 111 <illusion.>	99|1111|555|111	visual_exact	Four numerical groups between clear cue words.
+18881106-MIG	1888-11-06	MIG	<Tout moi dit> 1. <Pensée suit. Illusion.> 1155.	1|1155	visual_exact	The isolated 1 may also be a numbered reference; it is retained because its role is not certain.
+18881110-MIG	1888-11-10	MIG	3.111111.55. <Promesse. Devise.> 11111.	111111|55|11111	visual_exact	Leading numbered reply excluded.
+18881116-MIG	1888-11-16	MIG	3.111.555.1111 <souris. Illusion.> 111.	111|555|1111|111	visual_exact	Leading numbered reply excluded.
+18881120-MIG	1888-11-20	MIG	3.111.555. <Rassuré heureux.> 111111.	111|555|111111	visual_exact	Leading numbered reply excluded.
+18881123-MIG	1888-11-23	MIG	3.1111 555 <sourire constant.> 1111.	1111|555|1111	visual_exact	Leading numbered reply excluded.
+18881126-MIG	1888-11-26	MIG	<Serai très calme.> 5555 11111.555	5555|11111|555	visual_exact	The phrase genuinely ends on 5 rather than 1.
+18881127-MIG	1888-11-27	MIG	3.1111 <Sois rassurée. Souris> 111.	1111|111	visual_exact	Leading numbered reply excluded.
+18881130-MIG	1888-11-30	MIG	3. <J'obéirai.> 16. <Brûle tout.> 11111.	11111	visual_exact	The initial 3 and the printed 16 are clear numbered references; the closing run is retained.
+18881202-MIG	1888-12-02	MIG	3. <Obéi.> 1. <fini.> 5. <Espace> 2. 6. 111.	111	visual_exact	The leading 3 and isolated 1, 5, 2, and 6 are explicit numbered replies; only the closing run is analyzed.
+18881206-MIG	1888-12-06	MIG	3.111.55 <samedi puis dates fixes. difficultés.> 1	111|55|1	visual_exact	Leading numbered reply excluded; the final isolated 1 is retained.
+18881214-MIG	1888-12-14	MIG	3.3.115 <tout terminé. Souris.> 511.	115|511	visual_exact	The two initial 3s are numbered references and excluded.
+18881221-MIG	1888-12-21	MIG	3.111155. <Vœux, souhaits.> 1111. <Devise.> 11.	111155|1111|11	visual_exact	Leading numbered reply excluded.
+18881225-MIG	1888-12-25	MIG	3.111. <Souvenirs semblables,> 111555111.	111|111555111	visual_exact	Leading numbered reply excluded.
+18890101-MIG	1889-01-01	MIG	3.111.555.9.555. <Similitude> 1.	111|555|9|555|1	visual_exact	Leading numbered reply excluded.
+18890104-MIG	1889-01-04	MIG	3.1111 55.9.555.1111.	1111|55|9|555|1111	visual_exact	Leading numbered reply excluded.
+18890111-MIG	1889-01-11	MIG	3.111.55.9999.551111.	111|55|9999|551111	visual_exact	Leading numbered reply excluded.
+18890123-MIG	1889-01-23	MIG	<O. mais> 5 <égar. ou faus. dest.> 5 11111.	11111	visual_exact	The isolated 5s are numbered references in the clear sentence and excluded.
+18890127-MIG	1889-01-27	MIG	<O. cette envois. Soupçonne employé.> 151.	151	visual_exact	Single closing numerical phrase.
+18890129-MIG	1889-01-29	MIG	<Lis CESSE et pas CETTE. ... Continuer ce mode de corresp. jusqu'à avis contraire.> 111.	111	visual_exact	Long clear logistical notice abbreviated here; its closing run is exact.
+18890201-MIG	1889-02-01	MIG	<Non pour 2. Compris cesse. Correspondrai par Fig. 4 fois par semaine ...> 51.	51	visual_exact	Long clear logistical notice abbreviated here; its closing pair is exact.
+18890202-MIG	1889-02-02	MIG	<Très bien. 1. 1. Nombre lignes indifférent. Il y aura toujours provision suffisante.> 111.	111	visual_exact	The two isolated 1s are numbered replies and excluded; the closing run is retained.
+18890207-MIG	1889-02-07	MIG	<Souvenir hôt. Pax.> 111 <souris.> 511. <for ever.>	111|511	visual_exact	Two numerical groups between clear cues.
+18890208-MIG	1889-02-08	MIG	<Suis rassuré. ligne de mardi pas de moi ... ligne convenue dans fig.> 1115.	1115	visual_exact	Long clear logistical notice abbreviated here; closing group exact.
+18890210-MIG	1889-02-10	MIG	<Rassuré par 1ere ligne.> 11111.551111.	11111|551111	visual_exact	Two closing numerical groups.
+18890214-MIG	1889-02-14	MIG	<Union d'âme. espoir. ne te fatig. pas.> 111551.	111551	visual_exact	Single closing numerical phrase.
+18890219-MIG	1889-02-19	MIG	1111555. <Similitude constante.> 1111.	1111555|1111	visual_exact	Numerical frames around clear cue.
+18890220-MIG	1889-02-20	MIG	<Silence inquiète. Pourquoi rien dans Fig.? Rassure-moi.> 11111 551	11111|551	visual_exact	Two closing numerical groups.
+18890222a-MIG	1889-02-22	MIG	<rassurée par ligne mardi souris.> 111511	111511	visual_exact	Single closing numerical phrase.
+18890222b-MIG	1889-02-22	MIG	<Rassurée par avance.> 1111.55.111 <for ever.>	1111|55|111	visual_exact	Three groups before clear English cue.
+18890224-MIG	1889-02-24	MIG	<Communion> 11 <Similitude> 15. <Illusi.> 11.	11|15|11	visual_exact	Digits are interleaved with three clear cue words; no fixed word-to-number equivalence is implied.
+18890228-MIG	1889-02-28	MIG	<Oh! oui similit.> 11 <Désirs. à toi for ev.> 1751	11|1751	visual_exact	The 7 in the final group is a genuine numeral.
+18890302-MIG	1889-03-02	MIG	1.9 <possible n'est-ce pas?> 15111.5591.	1|9|15111|5591	visual_exact	The opening 1 and 9 may be numbered references; retained because their role is uncertain.
+18890305-MIG	1889-03-05	MIG	<Pas enco. certitu. mais doux esp.> 9.1151.	9|1151	visual_exact	Two closing numerical groups.
+18890307-MIG	1889-03-07	MIG	<Espoir q. soit ardent.> 11 <communion> 11511.	11|11511	visual_exact	Digits interleaved with clear cues.
+18890309-MIG	1889-03-09	MIG	<Esper> 9 <malgré tout.> 551111991111.	9|551111991111	visual_exact	Isolated 9 followed by a longer phrase.
+18890317-MIG	1889-03-17	MIG	<Souvenances.> 115511 <for ever> 11115111.	115511|11115111	visual_exact	Two groups around clear English cue.
+18890319-MIG	1889-03-19	MIG	111 <mieux> 115 <souvenirs> 5 111.	111|115|5|111	visual_exact	Four numerical groups interleaved with clear cues.
+18890321-MIG	1889-03-21	MIG	<Merci ligne.> 111. <Vaillan. souris.> 111511.	111|111511	visual_exact	Two numerical groups.
+18890323-MIG	1889-03-23	MIG	1155 <similitude absolue> 5511111.	1155|5511111	visual_exact	Numerical frames around clear cue.
+18890328-MIG	1889-03-28	MIG	4 <pas te voir le> 5. <mais> 5 11. <tu auras lig.> 151	11|151	visual_exact	The 4 and two 5s are clear numbered/date references and excluded from the analyzed sequence.
+18890330-MIG	1889-03-30	MIG	11 <Similitude> 15 <Illusion> 111559.	11|15|111559	visual_exact	Three numerical groups interleaved with clear cues.
+18890405a-MIG	1889-04-05	MIG	<Pensées une.> 115191 <le> 5. 11 <for ever> 11951	115191|11|11951	visual_exact	The isolated 5 is a clear date reference and excluded.
+18890405b-MIG	1889-04-05	MIG	<Souvenirs> 511. <Communion, espoirs.> 15911.	511|15911	visual_exact	Two numerical groups between clear cues.
+18890406-MIG	1889-04-06	MIG	1 <merci> 1155 <sourire constant> 9111.	1155|9111	visual_exact	The initial isolated 1 is a numbered reference and excluded.
+18890411-MIG	1889-04-11	MIG	<besoin envoyer 2. rien grave mais avis utile adresser où? sois pas inquiet> 1151911	1151911	visual_exact	The 2 is a numbered reference; closing group exact.
+18890412-MIG	1889-04-12	MIG	32 <personnel double envelop.> 1155991.	1155991	visual_exact	The leading 3 and 2 are numbered references; closing group exact.
+18890414-MIG	1889-04-14	MIG	3. <rien à redouter.> 1155999.551.	1155999|551	visual_exact	Leading numbered reply excluded.
+18890417-MIG	1889-04-17	MIG	<Merci.> 111 <Union âme cœur> 115 <souris> 911.	111|115|911	visual_exact	Three numerical groups interleaved with clear cues.
+18890418-MIG	1889-04-18	MIG	115999991111. <Souris> 111.	115999991111|111	visual_exact	Five nines in the first phrase checked at enlarged image scale.
+18890425-MIG	1889-04-25	MIG	<Désirs espoirs.> 11511 99 11 55 111 911111	11511|99|11|55|111|911111	visual_exact	Six numerical groups after clear cue.
+18890427a-MIG	1889-04-27	MIG	<Suis toute près toi âme> 11 9 <réalité> 1151	11|9|1151	visual_exact	Three numerical groups interleaved with clear cues.
+18890427b-MIG	1889-04-27	MIG	<Similitude absolue> 999.111111.	999|111111	visual_exact	Two closing numerical groups.
+18890619-MIG	1889-06-19	MIG	<Provision reçue.> 11111111.	11111111	visual_exact	Single closing run of eight ones.
+18890622-MIG	1889-06-22	MIG	<Abonnem' repris> 111155 <vaillance> 1151	111155|1151	visual_exact	Two numerical groups around clear cue.
+18890623b-MIG	1889-06-23	MIG	111.555.99.555.111111.	111|555|99|555|111111	visual_exact	Five sharply separated groups.
+18890627-MIG	1889-06-27	MIG	115511 <rassurée, merci.> 11991 <for ever> 11.	115511|11991|11	visual_exact	Three groups around clear cues.
+18890702-MIG	1889-07-02	MIG	111.555.99. <union, illusion> 11.	111|555|99|11	visual_exact	Four groups around clear cues.
+18890706-MIG	1889-07-06	MIG	11591 <espoirs.> 11911 <communion> 1191511.	11591|11911|1191511	visual_exact	Three groups interleaved with clear cues.
+18890706b-MIG	1889-07-06	MIG	113499 <désespoir pari> 11.	113499|11	visual_exact	The initial group contains genuine 3 and 4 glyphs; reading checked at enlarged image scale.
+18890707-MIG	1889-07-07	MIG	? <se méfier de X> 111155599111.	111155599111	visual_exact	Opening question mark and clear warning excluded; closing group exact.
+18890713-MIG	1889-07-13	MIG	<Pui je t'envo.?? quel jour? pa. grav. util.> 1159.	1159	visual_exact	Single closing numerical group.
+18890718-MIG	1889-07-18	MIG	3.5.9.1. <éviter X pour toi. Direct si néces.> 11.	11	visual_exact	The opening four digits are an explicit numbered list and excluded; closing pair retained.
+18890723-MIG	1889-07-23	MIG	999 11111 99999 11111.	999|11111|99999|11111	visual_exact	Four groups; both one-runs contain five glyphs.
+18890807-MIG	1889-08-07	MIG	3.1111. <Je l'espérais, mais la certitude rend absolument heureux.> 11599111	1111|11599111	visual_exact	Leading numbered reply excluded.
+18891113-BMA	1889-11-13	BMA	3. <Parfait.> 111.55.1111.	111|55|1111	visual_exact	Leading numbered reply excluded.
+18891120-BMA	1889-11-20	BMA	3.1111.555111. <Illusion> 11.	1111|555111|11	visual_exact	Leading numbered reply excluded.
+18891128-BMA	1889-11-28	BMA	3.1111 55 <Vaillance> 1111.	1111|55|1111	visual_exact	Leading numbered reply excluded.
+18891204-BMA	1889-12-04	BMA	3.1111 555 <souvenirs, espoirs.> 11.	1111|555|11	visual_exact	Leading numbered reply excluded.
+18891211-BMA	1889-12-11	BMA	3.11155. <Pensée constante.> 11.	11155|11	visual_exact	Leading numbered reply excluded.
+18891218-BMA	1889-12-18	BMA	3. <oui.> 111.55. <Communion en tout.> 11.	111|55|11	visual_exact	Leading numbered reply excluded.
+18891225-BMA	1889-12-25	BMA	3.111551 <souvenirs et pensées.> 111.	111551|111	visual_exact	Leading numbered reply excluded.
+18900102-BMA	1890-01-02	BMA	3111155 1 <for ever> 555111.	3111155|1|555111	visual_exact	Initial 3 is joined directly to the following ones and is retained.
+18900109-BMA	1890-01-09	BMA	3. 11 <compris> 711551111555111.	11|711551111555111	visual_exact	Leading numbered reply excluded; the 7 is a genuine numeral.
+18900116-BMA	1890-01-16	BMA	3.111155 <illusion> 55 111111.	111155|55|111111	visual_exact	Leading numbered reply excluded.
+18900122-BMA	1890-01-22	BMA	3.111 <Inquiet santé> 555 1111.1111.	111|555|1111|1111	visual_exact	Leading numbered reply excluded.
+18900129-BMA	1890-01-29	BMA	311115 <même soir> 5551111.	311115|5551111	visual_exact	Initial 3 is joined directly to the following ones and is retained.
+18900205-BMA	1890-02-05	BMA	311155. <oui> 5 <beaucoup> 5 <et beaucoup> 111.	311155|5|5|111	visual_exact	Initial 3 is joined directly to the following ones and is retained.
+18900220-BMA	1890-02-20	BMA	3.111.555 <et même> 9.5511111.	111|555|9|5511111	visual_exact	Leading numbered reply excluded.
+18900226-BMA	1890-02-26	BMA	3.1115 <oui> 955.111. <Illusion> 11.	1115|955|111|11	visual_exact	Leading numbered reply excluded.
+18900305-BMA	1890-03-05	BMA	3.1111. <Vraiment> 9.55111111.	1111|9|55111111	visual_exact	Leading numbered reply excluded.
+18900312-BMA	1890-03-12	BMA	3.11111.55 999.555.111111.	11111|55|999|555|111111	visual_exact	Leading numbered reply excluded.
+18900319-BMA	1890-03-19	BMA	3.111 55 99999.555.11111111.	111|55|99999|555|11111111	visual_exact	Leading numbered reply excluded.
+18900326-BMA	1890-03-26	BMA	S.11111 99999 1111111111.	11111|99999|1111111111	visual_exact	The leading character is capital S, not numeral 3, and is excluded.
+18900402-BMA	1890-04-02	BMA	3.11. 9<oui>99 <Communion> 11199111.	11|9|99|11199111	visual_exact	Leading numbered reply excluded; oui is literally framed by one 9 and two 9s.
+18900423-BMA	1890-04-23	BMA	3.111.55.999.5555. <similitude.> 1111.	111|55|999|5555|1111	visual_exact	Leading numbered reply excluded.
+18900430-BMA	1890-04-30	BMA	3.1111. <oui> 99.55.1111. <Illusion> 1.	1111|99|55|1111|1	visual_exact	Leading numbered reply excluded.
+18900507-BMA	1890-05-07	BMA	3.1111.99999.111.9999.1111.	1111|99999|111|9999|1111	visual_exact	Leading numbered reply excluded.
