@@ -22,7 +22,7 @@ cryptanalysis dossier.
 
 ## Results
 
-The dossiers below establish exact, reproducible systems for **365
+The dossiers below establish exact, reproducible systems for **382
 advertisements** that the source database lists as unsolved. The eight `77`
 and fifteen `90` clippings are not among them because their exact dictionary
 edition has not yet been identified.
@@ -72,6 +72,24 @@ with VTA:
 - `lb48_18810731/` deciphers the source-unsolved LB48 address with ordinary
   26-letter Atbash. The opening `St-` is in clear; the literal surname
   `Rizher` contains an apparent enciphering slip for `Richer`;
+- `70_71/` fills the only two source-unsolved gaps among 31 advertisements
+  labelled 70-71. Both May 1897 ads use ordinary 26-letter Atbash; image audit
+  corrects corpus `ivgld` to printed `ivglfi` (`retour`) and localizes two
+  printed/enciphering slips without counting the 29 source-solved records;
+- `go/` recovers a reciprocal substitution on a reversed 24-letter alphabet
+  omitting `w` and `x` across both source-unsolved GO advertisements. It also
+  identifies printed `E` and `et` as cipher rather than clear text and
+  localizes the two errors in final `cgtkuat` without changing the table;
+- `54/` solves the three October 1893 advertisements with the continuous
+  Vigenère key 2,3 on the traditional 25-letter no-`w` alphabet. Exact
+  ciphertext words link them to the later `25` correspondents; one stream
+  skip, six malformed cipher cells and the private token `ajd9` are localized
+  without changing the system;
+- `ve/` establishes all eight 1887–1890 VE advertisements as a continuation
+  of the CH correspondence under the same CEAD Vigenère key and 25-letter
+  no-`w` alphabet. Direct `Autun` and `mon frère ici` ciphertext links confirm
+  the relationship; six bad cells, two dropped glyphs and one private opening
+  word are retained explicitly;
 - `pierre_18961219/` identifies a deliberately ambiguous but exactly
   reproducible vowel cipher: `a/e/i/o/u` become `b/f/k/p/x`, while every
   consonant stays unchanged. Re-enciphering the recovered French reproduces
@@ -172,6 +190,10 @@ with VTA:
   the easily missed second clipping of 20 August 1879. The exact mixed-symbol
   substitution is recovered across the 40 ads from 14 August 1879 onward. The
   two July digit-only openers use a different system and remain unresolved.
+- `ndj/` establishes that both source-unsolved June 1879 NDJ advertisements
+  use the exact mixed-symbol table independently recovered in `dia_dja/`,
+  making them the earliest known use of that table. Every observed glyph is
+  covered; malformed setting and private passages remain literal.
 - `avril/` establishes the homophonic numerical layer used over telegraphic
   word-initials in all 20 source-unsolved AVRIL ads from 1887–1893. Every
   numerical glyph that occurs in the eligible clippings is mapped; uncertain
