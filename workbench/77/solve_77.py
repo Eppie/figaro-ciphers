@@ -56,9 +56,9 @@ TRANSCRIPTIONS = {
 }
 
 
-# High-confidence contextual cribs.  The dictionary headword is shown; the
-# correspondents inflect it as French grammar requires.
-HEADWORDS = {
+# Contextual cribs only.  None is a source-book lookup, so these substitutions
+# are useful for prose analysis but do not count as recovered codebook cells.
+CONTEXTUAL_CRIBS = {
     "01026": "adorer",
     "01310": "affliger",
     "01524": "aimer",
@@ -83,8 +83,8 @@ def display(group: str) -> str:
     """Show a known headword or a literal unresolved block address."""
 
     padded = group.zfill(5)
-    if padded in HEADWORDS:
-        return f"[{HEADWORDS[padded]}]"
+    if padded in CONTEXTUAL_CRIBS:
+        return f"[{CONTEXTUAL_CRIBS[padded]}?]"
     block, entry = address(group)
     return f"{{{block:03d}:{entry:02d}}}"
 

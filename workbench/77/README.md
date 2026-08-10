@@ -1,106 +1,68 @@
-# “77” series (1886): coordinate structure recovered, exact dictionary pending
+# “77” series (1886): page-coordinate system, exact source pending
 
-Status: **unsolved**. The coordinate structure
-is secure, but the exact printed dictionary edition has not yet been
-identified and verified. That source identification is required before any of
-the eight advertisements can be considered solved. Most individual codebook
-cells therefore remain as addresses rather than guessed words.
+Status: **unsolved; not counted**. All eight advertisements are
+source-unsolved, but no codebook cell has yet been verified against the
+printed source required to decode it.
 
-## System
+## What is established
 
-Every code group is an address in an alphabetically ordered French dictionary
-or vocabulary:
+After left-padding four-digit groups with zero, every one of the 90 numeric
+tokens has the form `PPP:LL`:
 
-1. Left-pad a four-digit group with zero.
-2. The most likely reading is that the first three digits are a printed page.
-3. The final two digits are a line or entry coordinate on that page.
+- 74 distinct groups and 68 distinct `PPP` values;
+- `LL` is always between `02` and `42`;
+- the largest observed `PPP` is `701`;
+- eleven full groups recur exactly in the contemporaneous “90” series.
 
-Thus `1026` is tentatively `010:26`. The exact meaning and counting convention
-of the final pair cannot be asserted until the source edition is found.
+The best surviving interpretation is **printed page plus line/entry** in an
+alphabetically arranged French dictionary or vocabulary. For example,
+`1026` is displayed as `010:26`. This is a structural inference, not yet a
+decoded word. Neither the exact book nor the zero/one-based counting rule for
+`LL` is known.
 
-Across the eight clippings there are 90 code tokens and 74 distinct groups.
-Every one satisfies the `BBB` + `00–49` rule; there are no exceptions. The
-highest observed first coordinate is `701`.
+## Contextual cribs (not recovered cells)
 
-The decisive semantic check is that independently cribbed words rise in exact
-French alphabetical order when sorted by their numerical address:
+These readings make good source-screening targets, but none may be called an
+exact lookup until it appears at the required printed coordinate:
 
-| Code | Contextual crib | Context |
+| Group | Likely reading | Context |
 |---|---|---|
-| `01026` | `adorer` | `je vous adore` |
-| `01310` | `affliger` | `je m'afflige` |
-| `01524` | `aimer` | `si vous m'aimez`; `je vous aime` |
-| `03010` | unknown | candidate `baiser`, not secure |
-| `06934` | `chéri, -ie` | `ma chérie` |
-| `13720` | unknown | candidate `esprit`, not secure |
-| `33811` | unknown | candidate `heureux`, not secure |
-| `49609` | `pensée` | `jamais ma pensée…` |
-| `55613` | `quitter` | `…ne vous quitte` |
+| `01026` | `adorer` | repeated `je vous …` |
+| `01310` | `affliger` | `je m'…` |
+| `01524` | `aimer` | `si vous m'…`; `je vous …` |
+| `06934` | `chéri, -ie` | `ma …` |
+| `49609` | `pensée` | `jamais ma …` |
+| `55613` | `quitter` | `… ne vous …` |
+| `70119` | `vie` | `ma …`, also repeated in 90 and 5225 |
 
-The secure cribs rise in French alphabetical order with their first
-coordinates. Combined with the bounded suffix and extensive exact overlap
-with the “90” family, this establishes a dictionary-coordinate structure. It
-does not identify the required dictionary edition.
+Thus the tempting readings “Je vous adore, ma chérie” and “Jamais ma pensée
+ne vous quitte” remain cribs, not completed decryptions.
 
-## Secure continuous fragments
+## Links to the larger corpus
 
-The codebook is still needed for the bracketed portions, but several passages
-can already be read continuously.
+The exact 77/90 intersection is:
 
-### 1886-08-15
+```text
+01026 02133 02518 03019 13720 23029 26722 27523 43802 49126 70119
+```
 
-> Si vous m'aimez, soyez heureuse. Pas une minute mon esprit ne vous
-> quitte. […] Je suis heureux que vous lisiez ceci. […]
-
-English:
-
-> “If you love me, be happy. Not for one minute does my mind leave you.
-> […] I am happy that you are reading this. […]”
-
-### 1886-08-28
-
-The opening is secure but the final coded verb is not:
-
-> Je vous aime et vous [03010].
-
-English: “I love you and [03010] you.”
-
-### 1886-09-01
-
-The certain ending is:
-
-> Je vous adore, ma chérie.
-
-English: “I adore you, my darling.”
-
-### 1886-09-03
-
-The certain ending is:
-
-> Je m'afflige et je [vous] adore.
-
-English: “I grieve, and I adore you.”
-
-### 1886-09-17
-
-> Jamais ma pensée ne vous quitte. Je vous adore et vous [03010].
-
-English:
-
-> “My thoughts never leave you. I adore you and [03010] you.”
+The 1879 identifiers `5225` and `444` contain another 17 groups also found in
+77 or 90. This establishes an antecedent use of the same numerical vocabulary
+seven years earlier and materially enlarges the source-search corpus.
 
 ## Reproduction
 
-`solve_77.py` stores the image-checked transcriptions, pads and splits every
-numeric group, verifies the 50-entry invariant, and substitutes only the nine
-documented contextual cribs:
-
 ```sh
 python3 workbench/77/solve_77.py
+python3 workbench/90/analyze_shared_codebook.py
 ```
 
-Unresolved cells are printed as `{BBB:EE}`. This deliberately distinguishes a
-mechanically recovered address from a plaintext guess.
+The first command prints contextual guesses with a question mark and all
+other cells as literal `{PPP:LL}` addresses. The second recomputes the exact
+overlaps from the 77/90 scripts and canonical 1879 corpus transcription.
+
+Candidate editions and prioritized next steps are recorded in
+[`../90/SOURCE-SCREEN.md`](../90/SOURCE-SCREEN.md).
 
 ## Source clippings
 
@@ -115,6 +77,5 @@ mechanically recovered address from a plaintext guess.
 | 1886-09-10 | `../../archive/1886/18860910-77.jpg` | `463feb3a57dcf4337bfd46c130b4355da2b2b3106c23a00ac473f27e3f8707a7` |
 | 1886-09-17 | `../../archive/1886/18860917-77.jpg` | `beac2f405650e7e8f1f5889fef2c4190f9aba38d3d805c6470ff40b7dd780d33` |
 
-OCR was used only to accelerate source-book screening. The newspaper
-transcriptions and all decisive glyphs were checked against the clipping
-images.
+OCR was used only to screen candidate books. Newspaper readings and decisive
+digits were checked against the clipping images.

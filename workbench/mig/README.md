@@ -86,13 +86,41 @@ transition across punctuation or intervening clear words:
 1 -> 7              1 occurrence
 ```
 
-One hundred thirty-three of the 141 checked ads end their numerical material
-on `1`; six end on `5` and two on `9`. This is not the behavior expected from
-substituted French. It is compatible with a tonic-centered reading: `1`
-behaves as a tonic/final, `5` as a dominant-like pole, and secure runs include
-`4-5-1` and `9-5-1` motions. A framing or terminator convention could also
-produce a final-`1` bias, so the statistic is strong classification evidence,
-not by itself a semantic key.
+`analyze_structure.py` measures the ad-level terminal and symmetry effects.
+Its null model independently shuffles the verified digit multiset inside each
+ad, preserving every ad's length and symbol counts. One hundred thirty-three
+of the 141 checked ads end their numerical material on `1`; only 98.14 are
+expected under that composition-controlled null. The exact Poisson-binomial
+tail probability is `4.05e-14`. Thus the final is not an artifact of `1` being
+the commonest symbol.
+
+The approach to the final is nearly as constrained. Of those 133 terminal
+`1`-runs, 96 are immediately preceded by `5`, 26 by `9`, ten ads contain only
+`1`, and one is preceded by `3`. After adjacent repeats are collapsed at the
+ad level, 96 contours end `5-1`, 26 end `9-1`, 24 end `9-5-1`, and three end
+`4-5-1`.
+
+Symmetry is also real. Twenty-six complete digit strings are exact
+palindromes, against 15.49 expected after the same within-ad shuffle
+(`P[X >= 26] = 3.50e-5`). Ninety of 141 run-collapsed ad contours are
+palindromic. The commonest contours are:
+
+```text
+1-5-1          52 ads
+1-5-9-5-1     13 ads
+1               10 ads
+1-9-1            7 ads
+1-5-9-1          7 ads
+1-9-5-1          5 ads
+```
+
+The BMA continuation preserves this grammar: all 23 BMA ads with a verified
+numerical phrase end on `1`, and 17 have palindromic run-collapsed contours.
+This is compatible with a tonic-centered reading in which `1` behaves as a
+tonic/final and `5` as a dominant-like pole. If `9` is a literal upper second,
+`9-5-1` is also a descending-fifths motion. A framing, terminator, or
+rise-and-return convention can create the same structures, however. The
+statistics establish intentional closure and symmetry, not a semantic key.
 
 The placement around clear words reinforces this reading. Two particularly
 clean examples are exact reversals:
@@ -124,11 +152,21 @@ private letter-dependent shorthand.
 
 ### Morse or another binary code
 
-Treating `1` and `5` as dot and dash produces occasional Morse characters by
-chance (`111 = S`, `555 = O`, and so on), but the image-confirmed `4` and `9`
-symbols, repeated `9999` groups, and inconsistent boundaries do not yield a
-reproducible reading across independent ads. Reversing dot and dash does not
-fix the problem.
+`screen_simple_codes.py` exhausts all six assignments of the common symbols
+`1`, `5`, and `9` to Morse dot, dash, and separator. Printed group boundaries
+and the verified rare digits are treated as separators, a favorable policy for
+the hypothesis. No assignment yields repeatable French. The superficially
+best assignment (`1` as separator) accepts 198 of 208 fragments, but only
+because it turns the numerous same-sign runs into the Morse letters E, I, S,
+H, T, M, and O; its concatenated output is not language. Reversing dot and
+dash merely exchanges those artifacts.
+
+A fixed five-bit Bacon/Baudot-like reading also lacks its required framing.
+After retaining only `1` and `5`, just 29 of 141 per-ad streams have lengths
+divisible by five. Splitting at `9` and the rare digits makes only 33 of 206
+segments divisible by five, with all five residues otherwise broadly
+represented. These tests reject the direct standard forms, not every possible
+private binary protocol.
 
 ### Musical notation and Tosti's *For Ever and For Ever!*
 
@@ -172,26 +210,56 @@ secure phrases repeatedly make motions such as `4-5-1` and `9-5-1`. That is a
 structural interpretation, however, not evidence that the correspondents used
 the published Chevé convention.
 
+### Broader period notation and musical cryptography
+
+David and Lussy's 1882 *Histoire de la notation musicale* was checked as a
+contemporary survey of the field. Its review of Souhaitty, Rousseau,
+Galin-Paris-Chevé, Jue, Delcamp, and Striby supplies no closer match. The
+numerical pitch systems use `1` through `7` plus necessary octave, accidental,
+duration, rest, or staff signs; Delcamp's Arabic numbers `32, 16, 8, 4, 2, 1`
+encode duration under graphic notes. None produces MIG's bare `1/5/9` grammar.
+
+Bibliophile Jacob's 1858 *La Cryptographie ou l'art d'écrire en chiffres* was
+also checked because it describes an actual period “emploi des notes de
+musique” cipher. That method maps 24 letters to distinct staff notes with a
+rotating dial keyed by clefs and meter figures. MIG has none of the required
+staff, note, clef, or meter structure. Both primary sources and exact passages
+are retained under
+`../../research/sources/mig-candidates/period-surveys/`.
+
 ### 1877 chromatic numerical systems
 
 A retained historical survey reports that H. Hohmann and Leo Kuncze each
 introduced a chromatic number notation in 1877, using digits 1 through 9 for C
 through A-flat and special signs for the remaining pitches. These systems are
 chronologically possible and accommodate a literal `9`, but they do not yet
-explain MIG: the usual `1`, `5`, and `9` would spell an augmented triad C-E-
-A-flat, while the ads omit the published octave bars and special pitch signs.
-The original 1877 pamphlets have not been located, so this remains a
-conditional comparator rather than an accepted or definitively rejected key.
-The survey is retained under
+explain MIG. The usual `1`, `5`, and `9` would spell the augmented triad
+C-E-A-flat. In light of the verified symmetry, this is a concrete positive
+match: the 13 `1-5-9-5-1` contours would be literal symmetric arpeggios of that
+triad. The numerous `1-5-1` arches would likewise be musical figures. More
+broadly, 183 of the 205 verified run-collapsed transitions inside continuously
+printed groups stay within `{1,5,9}`; on the chromatic mapping, every transition
+among those three pitch classes is a major third in one direction or the other.
+
+It is not yet an exact identification. The ads give no octave bars or explicit
+duration signs and do not explain how an arpeggio carries a private meaning;
+avoiding the systems' three special high-pitch signs is possible and therefore
+not a disproof. The exact Kuncze title is *Tonciffernotation für die
+Neueklaviatur* (Ráb, 1877), but a current specialist catalog has neither a
+physical nor electronic copy, and no original Hohmann or Kuncze pamphlet has
+been located. This is now the leading published-notation comparator, not an
+accepted key. The survey, Kuncze example, checksums, and catalog lead are
+retained under
 `../../research/sources/mig-candidates/chromatic-numeric-notation/`.
 
 ### Simple substitution / fixed-radix encodings
 
 The extreme dominance of `1`, changing run lengths, clear numbered replies,
 and stock private words are incompatible with a straightforward
-digit-for-letter monoalphabetic substitution. Pairing or regrouping the four
-most common symbols as base-4 or Bacon-style units does not preserve stable
-boundaries or produce repeatable French.
+digit-for-letter monoalphabetic substitution. Pairing or regrouping the common
+symbols as fixed-radix units does not preserve stable boundaries or produce
+repeatable French; the reproducible five-bit boundary failure is reported
+above.
 
 ### Run-length coordinates
 
@@ -220,12 +288,18 @@ leading hypothesis.
 
 ## Conclusion
 
-The evidence supports a private, correspondence-dependent **musical or
-tonal** shorthand more strongly than any conventional text cipher or published
-musical language identified so far. The final-`1` grammar and the failure of a
-fixed cue-word code are material advances, but they are a classification and
-partial structural reading, not the exact system. A full solution must decide
-notes versus chords versus relational symbols, explain repetition and phrase
-punctuation,
-and assign a reproducible semantic reading across independent ads—ideally
-anchored by the correspondents' missing letters or musical key.
+The evidence supports a private, correspondence-dependent **tonal gesture or
+symmetric relational shorthand** more strongly than any conventional text
+cipher or published musical language identified so far. Intentional closure on
+`1`, frequent `1-5-1` and `1-5-9-5-1` arches, and the direct address to a
+musician are now secure. What remains unknown is whether the numbers are notes,
+chords, intensity levels, or references to items in the missing letters, and
+whether repetition means pulse, duration, or emphasis.
+
+The highest-value next evidence is therefore external: one of the parallel
+letters, a named tune or shared musical motto, or another source explicitly
+printing the convention. Internally, a successful proposal must assign the
+same reproducible meaning across independent ads and account for the rare
+`3/4/7` symbols as well as the dominant `1/5/9`. Until then this is a strong
+structural classification, not a decipherment, and none of the 147 ads counts
+as solved.

@@ -1,7 +1,7 @@
 {
   "unsolved_total": 1441,
-  "already_transcribed": 587,
-  "targets": 854,
+  "already_transcribed": 615,
+  "targets": 826,
   "batches": [
     {
       "group": "13",
@@ -1076,34 +1076,12 @@
           "image_path": "1886/18860406-A.jpg",
           "image_sha256": "f0234bd669ef2e98874fb18248b65426865bed4f2fae69e248cc0dfdc5934c8b",
           "size": "1302x78"
-        },
-        {
-          "record_id": "18961015-A",
-          "date": "1896-10-15",
-          "identifier": "A",
-          "image_path": "1896/18961015-A.jpg",
-          "image_sha256": "008733dede37b09cf2c945e474b25935c39ad7920d3f5600fb9ed3f116555751",
-          "size": "1294x130"
-        }
-      ]
-    },
-    {
-      "group": "A",
-      "batch_id": "b015",
-      "records": [
-        {
-          "record_id": "18961016-A",
-          "date": "1896-10-16",
-          "identifier": "A",
-          "image_path": "1896/18961016-A.jpg",
-          "image_sha256": "33f0fb1b3b2b39f73a386ff5c34779a2fc8c9016c1ddda2dc9dccd777d17c491",
-          "size": "1292x139"
         }
       ]
     },
     {
       "group": "B",
-      "batch_id": "b016",
+      "batch_id": "b015",
       "records": [
         {
           "record_id": "18820604-B",
@@ -1197,7 +1175,7 @@
     },
     {
       "group": "B4",
-      "batch_id": "b017",
+      "batch_id": "b016",
       "records": [
         {
           "record_id": "18880502-B4",
@@ -1315,7 +1293,7 @@
     },
     {
       "group": "B4",
-      "batch_id": "b018",
+      "batch_id": "b017",
       "records": [
         {
           "record_id": "18880624-B4",
@@ -1433,7 +1411,7 @@
     },
     {
       "group": "B4",
-      "batch_id": "b019",
+      "batch_id": "b018",
       "records": [
         {
           "record_id": "18881021-B4",
@@ -1551,7 +1529,7 @@
     },
     {
       "group": "B4",
-      "batch_id": "b020",
+      "batch_id": "b019",
       "records": [
         {
           "record_id": "18901003-B4",
@@ -1637,7 +1615,7 @@
     },
     {
       "group": "D",
-      "batch_id": "b021",
+      "batch_id": "b020",
       "records": [
         {
           "record_id": "18831130-D",
@@ -1755,7 +1733,7 @@
     },
     {
       "group": "D",
-      "batch_id": "b022",
+      "batch_id": "b021",
       "records": [
         {
           "record_id": "18860118-D",
@@ -1769,7 +1747,7 @@
     },
     {
       "group": "H",
-      "batch_id": "b023",
+      "batch_id": "b022",
       "records": [
         {
           "record_id": "18840219-H",
@@ -1823,7 +1801,7 @@
     },
     {
       "group": "I",
-      "batch_id": "b024",
+      "batch_id": "b023",
       "records": [
         {
           "record_id": "18831201-I",
@@ -1909,7 +1887,7 @@
     },
     {
       "group": "J",
-      "batch_id": "b025",
+      "batch_id": "b024",
       "records": [
         {
           "record_id": "18750103-J",
@@ -1979,7 +1957,7 @@
     },
     {
       "group": "JN22",
-      "batch_id": "b026",
+      "batch_id": "b025",
       "records": [
         {
           "record_id": "18810927-JN22",
@@ -2097,7 +2075,7 @@
     },
     {
       "group": "JN22",
-      "batch_id": "b027",
+      "batch_id": "b026",
       "records": [
         {
           "record_id": "18840708-JN22",
@@ -2191,7 +2169,7 @@
     },
     {
       "group": "L",
-      "batch_id": "b028",
+      "batch_id": "b027",
       "records": [
         {
           "record_id": "18840121-L",
@@ -2277,7 +2255,7 @@
     },
     {
       "group": "LC15",
-      "batch_id": "b029",
+      "batch_id": "b028",
       "records": [
         {
           "record_id": "18790809-LC15",
@@ -2363,7 +2341,7 @@
     },
     {
       "group": "M",
-      "batch_id": "b030",
+      "batch_id": "b029",
       "records": [
         {
           "record_id": "18790403-M",
@@ -2457,7 +2435,7 @@
     },
     {
       "group": "MI",
-      "batch_id": "b031",
+      "batch_id": "b030",
       "records": [
         {
           "record_id": "18930711-MI",
@@ -2527,7 +2505,7 @@
     },
     {
       "group": "MIG",
-      "batch_id": "b032",
+      "batch_id": "b031",
       "records": [
         {
           "record_id": "18870529-MIG",
@@ -2645,7 +2623,7 @@
     },
     {
       "group": "MIG",
-      "batch_id": "b033",
+      "batch_id": "b032",
       "records": [
         {
           "record_id": "18870705-MIG",
@@ -2699,7 +2677,7 @@
     },
     {
       "group": "Marie",
-      "batch_id": "b034",
+      "batch_id": "b033",
       "records": [
         {
           "record_id": "18870116-Marie",
@@ -2761,7 +2739,7 @@
     },
     {
       "group": "N",
-      "batch_id": "b035",
+      "batch_id": "b034",
       "records": [
         {
           "record_id": "18831203-N",
@@ -2831,7 +2809,7 @@
     },
     {
       "group": "Nic",
-      "batch_id": "b036",
+      "batch_id": "b035",
       "records": [
         {
           "record_id": "18930510-Nic",
@@ -2877,7 +2855,7 @@
     },
     {
       "group": "O",
-      "batch_id": "b037",
+      "batch_id": "b036",
       "records": [
         {
           "record_id": "18840306-O",
@@ -2947,7 +2925,7 @@
     },
     {
       "group": "P",
-      "batch_id": "b038",
+      "batch_id": "b037",
       "records": [
         {
           "record_id": "18761015-P",
@@ -3065,7 +3043,7 @@
     },
     {
       "group": "P",
-      "batch_id": "b039",
+      "batch_id": "b038",
       "records": [
         {
           "record_id": "18960728-P",
@@ -3095,7 +3073,7 @@
     },
     {
       "group": "Psee",
-      "batch_id": "b040",
+      "batch_id": "b039",
       "records": [
         {
           "record_id": "18881220-Psee",
@@ -3197,7 +3175,7 @@
     },
     {
       "group": "R",
-      "batch_id": "b041",
+      "batch_id": "b040",
       "records": [
         {
           "record_id": "18760810-R",
@@ -3315,7 +3293,7 @@
     },
     {
       "group": "R",
-      "batch_id": "b042",
+      "batch_id": "b041",
       "records": [
         {
           "record_id": "18860103-R",
@@ -3361,7 +3339,7 @@
     },
     {
       "group": "S",
-      "batch_id": "b043",
+      "batch_id": "b042",
       "records": [
         {
           "record_id": "18840115-S",
@@ -3431,7 +3409,7 @@
     },
     {
       "group": "T",
-      "batch_id": "b044",
+      "batch_id": "b043",
       "records": [
         {
           "record_id": "18840116-T",
@@ -3549,7 +3527,7 @@
     },
     {
       "group": "T",
-      "batch_id": "b045",
+      "batch_id": "b044",
       "records": [
         {
           "record_id": "18861219-T",
@@ -3563,7 +3541,7 @@
     },
     {
       "group": "U",
-      "batch_id": "b046",
+      "batch_id": "b045",
       "records": [
         {
           "record_id": "18840119-U",
@@ -3608,78 +3586,8 @@
       ]
     },
     {
-      "group": "VE",
-      "batch_id": "b047",
-      "records": [
-        {
-          "record_id": "18870912-VE",
-          "date": "1887-09-12",
-          "identifier": "VE",
-          "image_path": "1887/18870912-VE.jpg",
-          "image_sha256": "97ab7e4daf116940840b5e8d5da21196e926a8d79ec6a3c11747a5fa1fafda34",
-          "size": "1288x89"
-        },
-        {
-          "record_id": "18871101-VE",
-          "date": "1887-11-01",
-          "identifier": "VE",
-          "image_path": "1887/18871101-VE.jpg",
-          "image_sha256": "7905cf3659b82ab6c3470f499366187cb3080f773b6d71fd05921c2a78c85e0c",
-          "size": "1286x85"
-        },
-        {
-          "record_id": "18880709-VE",
-          "date": "1888-07-09",
-          "identifier": "VE",
-          "image_path": "1888/18880709-VE.jpg",
-          "image_sha256": "6ffe0aa4aa8605224788b821ec10d2c48d69d8498fd8a279ee978052b231b210",
-          "size": "1285x84"
-        },
-        {
-          "record_id": "18880727-VE",
-          "date": "1888-07-27",
-          "identifier": "VE",
-          "image_path": "1888/18880727-VE.jpg",
-          "image_sha256": "de5b95d43992faa234f144e6c47426c96a32c13fc51d28f4d4da320d0146f98d",
-          "size": "1289x141"
-        },
-        {
-          "record_id": "18880923-VE",
-          "date": "1888-09-23",
-          "identifier": "VE",
-          "image_path": "1888/18880923-VE.jpg",
-          "image_sha256": "27941bd6efa68572f12c67b55cab95b2fa39bc2792eac303581dd5871fc72864",
-          "size": "1302x136"
-        },
-        {
-          "record_id": "18890720-VE",
-          "date": "1889-07-20",
-          "identifier": "VE",
-          "image_path": "1889/18890720-VE.jpg",
-          "image_sha256": "225131a2a3561b045f47c1d77ecabd0e064c947a32b0ae569bf6b243e536c144",
-          "size": "1280x88"
-        },
-        {
-          "record_id": "18890808-VE",
-          "date": "1889-08-08",
-          "identifier": "VE",
-          "image_path": "1889/18890808-VE.jpg",
-          "image_sha256": "4c46d02a7cc2a98b32b367da0cfcab371537f4695d317464c656e51c85873508",
-          "size": "1289x91"
-        },
-        {
-          "record_id": "18900105-VE",
-          "date": "1890-01-05",
-          "identifier": "VE",
-          "image_path": "1890/18900105-VE.jpg",
-          "image_sha256": "2078d36fed5a06ed62cecfd33eb39a5136a5d11d8038aa6d6845651e172ad405",
-          "size": "861x60"
-        }
-      ]
-    },
-    {
       "group": "VE3",
-      "batch_id": "b048",
+      "batch_id": "b046",
       "records": [
         {
           "record_id": "18891101-VE3",
@@ -3733,7 +3641,7 @@
     },
     {
       "group": "W2",
-      "batch_id": "b049",
+      "batch_id": "b047",
       "records": [
         {
           "record_id": "18930707-W2",
@@ -3787,7 +3695,7 @@
     },
     {
       "group": "YVES",
-      "batch_id": "b050",
+      "batch_id": "b048",
       "records": [
         {
           "record_id": "18881008-YVES",
@@ -3905,7 +3813,7 @@
     },
     {
       "group": "_blank_1879",
-      "batch_id": "b051",
+      "batch_id": "b049",
       "records": [
         {
           "record_id": "18790115",
@@ -4023,7 +3931,7 @@
     },
     {
       "group": "_blank_1879",
-      "batch_id": "b052",
+      "batch_id": "b050",
       "records": [
         {
           "record_id": "18790320",
@@ -4133,7 +4041,7 @@
     },
     {
       "group": "_blank_1881",
-      "batch_id": "b053",
+      "batch_id": "b051",
       "records": [
         {
           "record_id": "18810414",
@@ -4195,7 +4103,7 @@
     },
     {
       "group": "_blank_1882",
-      "batch_id": "b054",
+      "batch_id": "b052",
       "records": [
         {
           "record_id": "18820107",
@@ -4228,22 +4136,6 @@
           "image_path": "1882/18820405.jpg",
           "image_sha256": "af658936c7b228f27a0b6b5abe377524093ac3ba3758809ba5ee24cb3b8e21c9",
           "size": "1297x81"
-        },
-        {
-          "record_id": "18820406",
-          "date": "1882-04-06",
-          "identifier": "",
-          "image_path": "1882/18820406.jpg",
-          "image_sha256": "6e8f1d4637f1f45c62856f3de634393eb0ab4c3fce59d4f7aa34fa5838d04964",
-          "size": "1291x82"
-        },
-        {
-          "record_id": "18820413",
-          "date": "1882-04-13",
-          "identifier": "",
-          "image_path": "1882/18820413.jpg",
-          "image_sha256": "de10159f0b9df1263fd7ca9f110620dfe36a155e5f8ecfa21e7e58cad2ca23d8",
-          "size": "1291x75"
         },
         {
           "record_id": "18820415",
@@ -4308,13 +4200,7 @@
           "image_path": "1882/18821026.jpg",
           "image_sha256": "3d81cf0f10688999213bb6ec124bda8f332ace750209c53fa4d8eb4d04cfc365",
           "size": "1297x95"
-        }
-      ]
-    },
-    {
-      "group": "_blank_1882",
-      "batch_id": "b055",
-      "records": [
+        },
         {
           "record_id": "18821030",
           "date": "1882-10-30",
@@ -4327,7 +4213,7 @@
     },
     {
       "group": "_blank_1883",
-      "batch_id": "b056",
+      "batch_id": "b053",
       "records": [
         {
           "record_id": "18830226",
@@ -4362,14 +4248,6 @@
           "size": "1294x135"
         },
         {
-          "record_id": "18830725",
-          "date": "1883-07-25",
-          "identifier": "",
-          "image_path": "1883/18830725.jpg",
-          "image_sha256": "74f6a89c10022e8702dc9a968c6afdb72d9776e6df068c7a478ae9517103063b",
-          "size": "1301x84"
-        },
-        {
           "record_id": "18831115",
           "date": "1883-11-15",
           "identifier": "",
@@ -4389,7 +4267,7 @@
     },
     {
       "group": "_blank_1884",
-      "batch_id": "b057",
+      "batch_id": "b054",
       "records": [
         {
           "record_id": "18840417",
@@ -4451,7 +4329,7 @@
     },
     {
       "group": "_blank_1886",
-      "batch_id": "b058",
+      "batch_id": "b055",
       "records": [
         {
           "record_id": "18860109",
@@ -4505,7 +4383,7 @@
     },
     {
       "group": "_blank_1887",
-      "batch_id": "b059",
+      "batch_id": "b056",
       "records": [
         {
           "record_id": "18870202",
@@ -4607,7 +4485,7 @@
     },
     {
       "group": "_blank_1888",
-      "batch_id": "b060",
+      "batch_id": "b057",
       "records": [
         {
           "record_id": "18880304",
@@ -4701,7 +4579,7 @@
     },
     {
       "group": "_blank_1892",
-      "batch_id": "b061",
+      "batch_id": "b058",
       "records": [
         {
           "record_id": "18921127",
@@ -4803,7 +4681,7 @@
     },
     {
       "group": "_blank_1893",
-      "batch_id": "b062",
+      "batch_id": "b059",
       "records": [
         {
           "record_id": "18930106",
@@ -4921,7 +4799,7 @@
     },
     {
       "group": "_blank_1893",
-      "batch_id": "b063",
+      "batch_id": "b060",
       "records": [
         {
           "record_id": "18930320",
@@ -5039,7 +4917,7 @@
     },
     {
       "group": "_blank_1893",
-      "batch_id": "b064",
+      "batch_id": "b061",
       "records": [
         {
           "record_id": "18930622",
@@ -5117,7 +4995,7 @@
     },
     {
       "group": "_misc_1875",
-      "batch_id": "b065",
+      "batch_id": "b062",
       "records": [
         {
           "record_id": "18750328",
@@ -5235,7 +5113,7 @@
     },
     {
       "group": "_misc_1876",
-      "batch_id": "b066",
+      "batch_id": "b063",
       "records": [
         {
           "record_id": "18760114",
@@ -5302,14 +5180,6 @@
           "size": "1290x163"
         },
         {
-          "record_id": "18760305-V",
-          "date": "1876-03-05",
-          "identifier": "V",
-          "image_path": "1876/18760305-V.jpg",
-          "image_sha256": "776ef5d9644433b7f5fdd02ef596d564253af0f12911268197d13790eec52631",
-          "size": "870x77"
-        },
-        {
           "record_id": "18760216-WW",
           "date": "1876-02-16",
           "identifier": "WW",
@@ -5353,7 +5223,7 @@
     },
     {
       "group": "_misc_1877",
-      "batch_id": "b067",
+      "batch_id": "b064",
       "records": [
         {
           "record_id": "18770105-24J",
@@ -5423,7 +5293,7 @@
     },
     {
       "group": "_misc_1878",
-      "batch_id": "b068",
+      "batch_id": "b065",
       "records": [
         {
           "record_id": "18781126",
@@ -5541,7 +5411,7 @@
     },
     {
       "group": "_misc_1878",
-      "batch_id": "b069",
+      "batch_id": "b066",
       "records": [
         {
           "record_id": "18780201-VESPER",
@@ -5571,7 +5441,7 @@
     },
     {
       "group": "_misc_1879",
-      "batch_id": "b070",
+      "batch_id": "b067",
       "records": [
         {
           "record_id": "18790123-11",
@@ -5670,28 +5540,6 @@
           "size": "1309x142"
         },
         {
-          "record_id": "18790603-NDJ",
-          "date": "1879-06-03",
-          "identifier": "NDJ",
-          "image_path": "1879/18790603-NDJ.jpg",
-          "image_sha256": "4913d7c45197f0409b36692ceaef6c2bb767366987735616eda79ca95daa05a3",
-          "size": "1297x139"
-        },
-        {
-          "record_id": "18790606-NDJ",
-          "date": "1879-06-06",
-          "identifier": "NDJ",
-          "image_path": "1879/18790606-NDJ.jpg",
-          "image_sha256": "e3c05e1097e88c2097c68577b315329ee2f81cdf27395d56477079fc64d45966",
-          "size": "1293x88"
-        }
-      ]
-    },
-    {
-      "group": "_misc_1879",
-      "batch_id": "b071",
-      "records": [
-        {
           "record_id": "18790915-OR",
           "date": "1879-09-15",
           "identifier": "OR",
@@ -5706,7 +5554,13 @@
           "image_path": "1879/18791214-PA.jpg",
           "image_sha256": "290bf011bab53897e1a644132684f2dff2a295f0d84b06b88c71e6f2ae9678e0",
           "size": "1294x92"
-        },
+        }
+      ]
+    },
+    {
+      "group": "_misc_1879",
+      "batch_id": "b068",
+      "records": [
         {
           "record_id": "18790408-PARIS",
           "date": "1879-04-08",
@@ -5802,13 +5656,7 @@
           "image_path": "1879/18790413b.jpg",
           "image_sha256": "de6afd1fb30a2cc6ed0ec046bc1b5140a5adca5b7969c0ea1afcd1d70149e776",
           "size": "1277x91"
-        }
-      ]
-    },
-    {
-      "group": "_misc_1879",
-      "batch_id": "b072",
-      "records": [
+        },
         {
           "record_id": "18790413c",
           "date": "1879-04-13",
@@ -5821,7 +5669,7 @@
     },
     {
       "group": "_misc_1880",
-      "batch_id": "b073",
+      "batch_id": "b069",
       "records": [
         {
           "record_id": "18800229",
@@ -5883,7 +5731,7 @@
     },
     {
       "group": "_misc_1881",
-      "batch_id": "b074",
+      "batch_id": "b070",
       "records": [
         {
           "record_id": "18810618-83",
@@ -5929,7 +5777,7 @@
     },
     {
       "group": "_misc_1882",
-      "batch_id": "b075",
+      "batch_id": "b071",
       "records": [
         {
           "record_id": "18820304-ABM",
@@ -5959,7 +5807,7 @@
     },
     {
       "group": "_misc_1883",
-      "batch_id": "b076",
+      "batch_id": "b072",
       "records": [
         {
           "record_id": "18831030-AA2",
@@ -6045,7 +5893,7 @@
     },
     {
       "group": "_misc_1884",
-      "batch_id": "b077",
+      "batch_id": "b073",
       "records": [
         {
           "record_id": "18840224-0",
@@ -6107,7 +5955,7 @@
     },
     {
       "group": "_misc_1885",
-      "batch_id": "b078",
+      "batch_id": "b074",
       "records": [
         {
           "record_id": "18850207",
@@ -6169,7 +6017,7 @@
     },
     {
       "group": "_misc_1886",
-      "batch_id": "b079",
+      "batch_id": "b075",
       "records": [
         {
           "record_id": "18861223-1",
@@ -6223,7 +6071,7 @@
     },
     {
       "group": "_misc_1887",
-      "batch_id": "b080",
+      "batch_id": "b076",
       "records": [
         {
           "record_id": "18870123-1",
@@ -6277,7 +6125,7 @@
     },
     {
       "group": "_misc_1888",
-      "batch_id": "b081",
+      "batch_id": "b077",
       "records": [
         {
           "record_id": "18881210-117",
@@ -6331,7 +6179,7 @@
     },
     {
       "group": "_misc_1889",
-      "batch_id": "b082",
+      "batch_id": "b078",
       "records": [
         {
           "record_id": "18890808",
@@ -6417,7 +6265,7 @@
     },
     {
       "group": "_misc_1890",
-      "batch_id": "b083",
+      "batch_id": "b079",
       "records": [
         {
           "record_id": "18900209",
@@ -6535,7 +6383,7 @@
     },
     {
       "group": "_misc_1890",
-      "batch_id": "b084",
+      "batch_id": "b080",
       "records": [
         {
           "record_id": "18900724-Z",
@@ -6557,7 +6405,7 @@
     },
     {
       "group": "_misc_1891",
-      "batch_id": "b085",
+      "batch_id": "b081",
       "records": [
         {
           "record_id": "18911222",
@@ -6667,7 +6515,7 @@
     },
     {
       "group": "_misc_1892",
-      "batch_id": "b086",
+      "batch_id": "b082",
       "records": [
         {
           "record_id": "18920908-43",
@@ -6713,32 +6561,8 @@
     },
     {
       "group": "_misc_1893",
-      "batch_id": "b087",
+      "batch_id": "b083",
       "records": [
-        {
-          "record_id": "18931012-54",
-          "date": "1893-10-12",
-          "identifier": "54",
-          "image_path": "1893/18931012-54.jpg",
-          "image_sha256": "63afa67d933bcc898e9b8676bc0c0fded0b8aef7e8b8577aa43fa453962ce812",
-          "size": "1304x138"
-        },
-        {
-          "record_id": "18931015-54",
-          "date": "1893-10-15",
-          "identifier": "54",
-          "image_path": "1893/18931015-54.jpg",
-          "image_sha256": "219e0d8753c78dbaee9abdbd0d2382dd406d6b63a9a1db861117df9a3719e676",
-          "size": "1293x99"
-        },
-        {
-          "record_id": "18931019-54",
-          "date": "1893-10-19",
-          "identifier": "54",
-          "image_path": "1893/18931019-54.jpg",
-          "image_sha256": "8eebbad74a23a8ba5b4468e8c40e4a704e457060aee76c2083d5c325fda477a5",
-          "size": "1298x88"
-        },
         {
           "record_id": "18931008-Bob24",
           "date": "1893-10-08",
@@ -6804,14 +6628,6 @@
           "size": "1300x75"
         },
         {
-          "record_id": "18931013-JT",
-          "date": "1893-10-13",
-          "identifier": "JT",
-          "image_path": "1893/18931013-JT.jpg",
-          "image_sha256": "9542ff114d7d9e58b6b310c2208a82a8d7f5cf355db584daa53a58e0deca964f",
-          "size": "1284x135"
-        },
-        {
           "record_id": "18931209-Lou",
           "date": "1893-12-09",
           "identifier": "Lou",
@@ -6826,13 +6642,7 @@
           "image_path": "1893/18931219-Lou.jpg",
           "image_sha256": "1e37352f7ff15aa75716945bbfab3bf7c6d044028b6fce78fd54e88653198b76",
           "size": "1298x85"
-        }
-      ]
-    },
-    {
-      "group": "_misc_1893",
-      "batch_id": "b088",
-      "records": [
+        },
         {
           "record_id": "18931227-Lou",
           "date": "1893-12-27",
@@ -6864,7 +6674,13 @@
           "image_path": "1893/18930908-Mm.jpg",
           "image_sha256": "19b21d63c78857b30bf1dcee599ee12a5cb29d66b41c35521523ff47bc7b8184",
           "size": "1301x86"
-        },
+        }
+      ]
+    },
+    {
+      "group": "_misc_1893",
+      "batch_id": "b084",
+      "records": [
         {
           "record_id": "18930918-Mm",
           "date": "1893-09-18",
@@ -6901,7 +6717,7 @@
     },
     {
       "group": "_misc_1894",
-      "batch_id": "b089",
+      "batch_id": "b085",
       "records": [
         {
           "record_id": "18940111",
@@ -6928,22 +6744,6 @@
           "size": "1288x205"
         },
         {
-          "record_id": "18940802-GO",
-          "date": "1894-08-02",
-          "identifier": "GO",
-          "image_path": "1894/18940802-GO.jpg",
-          "image_sha256": "31327becb8842049893614aac2e24d13922e071f03312b1f06f164191a49ec9d",
-          "size": "1291x81"
-        },
-        {
-          "record_id": "18940903-GO",
-          "date": "1894-09-03",
-          "identifier": "GO",
-          "image_path": "1894/18940903-GO.jpg",
-          "image_sha256": "1dbe6a0a0aae40e382f8f5fe143e884f813d582d509cca959ed83630cafda694",
-          "size": "1305x158"
-        },
-        {
           "record_id": "18940706-NE",
           "date": "1894-07-06",
           "identifier": "NE",
@@ -6955,7 +6755,7 @@
     },
     {
       "group": "_misc_1895",
-      "batch_id": "b090",
+      "batch_id": "b086",
       "records": [
         {
           "record_id": "18951014",
@@ -7017,7 +6817,7 @@
     },
     {
       "group": "_misc_1896",
-      "batch_id": "b091",
+      "batch_id": "b087",
       "records": [
         {
           "record_id": "18960128",
@@ -7026,30 +6826,6 @@
           "image_path": "1896/18960128.jpg",
           "image_sha256": "ed0a35e2203a5a326fedf2a2b7893eeba3cc0fc19e8e852221ead2a67e925213",
           "size": "1276x91"
-        },
-        {
-          "record_id": "18960715",
-          "date": "1896-07-15",
-          "identifier": "",
-          "image_path": "1896/18960715.jpg",
-          "image_sha256": "940c58fd9758f765dad0141a234a9d04288945d85ec1d86c08e88c3fad54414f",
-          "size": "1313x187"
-        },
-        {
-          "record_id": "18960817",
-          "date": "1896-08-17",
-          "identifier": "",
-          "image_path": "1896/18960817.jpg",
-          "image_sha256": "58345f8fb9dc0e9d8cfc35aba80354f4b3d049d2ac8a1fe7aadf5e02d477175d",
-          "size": "1297x141"
-        },
-        {
-          "record_id": "18960823",
-          "date": "1896-08-23",
-          "identifier": "",
-          "image_path": "1896/18960823.jpg",
-          "image_sha256": "f6a9f88fd5917cad448e1ee3d4579d1e2736d0b2be7a30d16e96be4fbe68997f",
-          "size": "1297x197"
         },
         {
           "record_id": "18960602-13m",
@@ -7130,13 +6906,7 @@
           "image_path": "1896/18960622-Iy.jpg",
           "image_sha256": "0fc7b61e7bc90d1e77fae8e138fa24abe8dcdae1c78478856172024dabfe1eec",
           "size": "1299x105"
-        }
-      ]
-    },
-    {
-      "group": "_misc_1896",
-      "batch_id": "b092",
-      "records": [
+        },
         {
           "record_id": "18960707-J29",
           "date": "1896-07-07",
@@ -7160,7 +6930,13 @@
           "image_path": "1896/18960715-Jaj.jpg",
           "image_sha256": "b70af75c495d473a6eedffc5cb453f9e1f62cfbe87ef1d48e13b81fd80d43c0e",
           "size": "1296x98"
-        },
+        }
+      ]
+    },
+    {
+      "group": "_misc_1896",
+      "batch_id": "b088",
+      "records": [
         {
           "record_id": "18960723-Jaj",
           "date": "1896-07-23",
@@ -7184,14 +6960,6 @@
           "image_path": "1896/18960707-Jean.jpg",
           "image_sha256": "113dc20fd16fb8c503b2e9573cd633badcfba12f66e6a39ef0dd523e43c2a693",
           "size": "1290x267"
-        },
-        {
-          "record_id": "18961106-KP",
-          "date": "1896-11-06",
-          "identifier": "KP",
-          "image_path": "1896/18961106-KP.jpg",
-          "image_sha256": "35bd7125fdbb9473e7c3b8457f4cb2548f4f127346f4c641ada0b8627305e120",
-          "size": "1293x293"
         },
         {
           "record_id": "18960305-R74",
@@ -7237,24 +7005,8 @@
     },
     {
       "group": "_misc_1897",
-      "batch_id": "b093",
+      "batch_id": "b089",
       "records": [
-        {
-          "record_id": "18970507-70-71",
-          "date": "1897-05-07",
-          "identifier": "70-71",
-          "image_path": "1897/18970507-70-71.jpg",
-          "image_sha256": "f0ab4f0bd217bc68e4d4191cae7ee8da7b2c4cf1eb6a4e93eca88a53eee1cab1",
-          "size": "1292x82"
-        },
-        {
-          "record_id": "18970527-70-71",
-          "date": "1897-05-27",
-          "identifier": "70-71",
-          "image_path": "1897/18970527-70-71.jpg",
-          "image_sha256": "b06bb267ee01059136070e911a7ac19d1ad25e8cc69ff94ff85de7eb3f3ccbb7",
-          "size": "1289x140"
-        },
         {
           "record_id": "18970709-Kork",
           "date": "1897-07-09",
@@ -7283,7 +7035,7 @@
     },
     {
       "group": "_misc_1898",
-      "batch_id": "b094",
+      "batch_id": "b090",
       "records": [
         {
           "record_id": "18980511",
@@ -7329,7 +7081,7 @@
     },
     {
       "group": "_misc_1899",
-      "batch_id": "b095",
+      "batch_id": "b091",
       "records": [
         {
           "record_id": "18990223",
@@ -7391,7 +7143,7 @@
     },
     {
       "group": "_misc_1900",
-      "batch_id": "b096",
+      "batch_id": "b092",
       "records": [
         {
           "record_id": "19000715",

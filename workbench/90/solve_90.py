@@ -13,6 +13,9 @@ from collections import Counter
 import re
 
 
+# Only source-unsolved records belong in the working corpus.  The 23 December
+# clipping is already solved in the source catalogue and is recorded below as
+# an exclusion rather than silently mixed into the family statistics.
 TRANSCRIPTIONS = {
     "1886-07-13": (
         "90. Merci d. t. 65415 d. t. 5522 d. t. 63622 je 1026, "
@@ -67,11 +70,15 @@ TRANSCRIPTIONS = {
         "90. qu'arr't il? j ne sai. q. cro. j. cra. t. sui. b. tr. "
         "b. inq."
     ),
-    "1886-12-23": "90. j. tr. temps b. long; j. voud. conn. exact. v. proj.",
     "1886-12-31": (
         "90. Com. an. der. entr. s. cr. main d. mi; pl. q. ja. "
         "v. don. t."
     ),
+}
+
+
+SOURCE_SOLVED_EXCLUSIONS = {
+    "1886-12-23": "90. j. tr. temps b. long; j. voud. conn. exact. v. proj.",
 }
 
 

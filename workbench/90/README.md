@@ -1,68 +1,64 @@
-# “90” series (1886): exact codebook edition pending
+# “90” series (1886): shared page-coordinate system, exact source pending
 
-Status: **unsolved**. The numeric groups are
-coordinates in the same alphabetically ordered French dictionary/codebook
-used by the contemporaneous “77” ads, but the exact printed edition has not
-yet been identified and checked. No ad in the numeric portion can be
-considered solved until that identification succeeds.
+Status: **unsolved; not counted**. The numeric portion uses the
+same vocabulary as “77”, but the exact printed edition and cell-counting rule
+remain unidentified.
 
-## Corpus
+## Eligible corpus
 
-Fifteen advertisements headed `90` survive between 13 July and 31 December
-1886. The first eleven contain numeric coordinates; the 1 November ad still
-contains two (`43301 5522`) despite its catalogue annotation; the final three
-use abbreviations only.
+There are 14 source-unsolved advertisements:
 
-The image-checked transcriptions are stored in `solve_90.py`. It normalizes
-four-digit groups by left-padding with zero and displays a five-digit group
-tentatively as:
+- twelve numeric records from 13 July through 1 November 1886;
+- two abbreviation-only records, 4 November and 31 December;
+- the source-solved 23 December record is explicitly excluded from the
+  working corpus and all counts.
 
-```text
-PPP:LL = printed page : line or entry on that page
-```
+The numeric records contain 132 tokens and 106 distinct groups. Normalizing a
+four-digit token by left-padding zero gives a tentative `PPP:LL` address; all
+observed `LL` values lie between `01` and `42`.
 
-This parsing is deliberately descriptive, not a claim that the plaintext has
-been recovered. The exact meaning and counting convention of `LL` must be
-read from the source edition's instructions or established against its
-printed pages.
+## Exact link to “77”
 
-## Link to “77”
-
-The two identifiers use the same codebook. Exact groups shared by the two
-families include:
+The eleven shared full groups are:
 
 ```text
-02133 02518 05522 1224? 13720 23029 27523 43802 50622 64835
+01026 02133 02518 03019 13720 23029 26722 27523 43802 49126 70119
 ```
 
-`01224` is also shared after padding. This is much stronger evidence than
-similar prose alone and lets the two corpora be screened together.
+This exact intersection establishes a common numerical vocabulary. It also
+corrects the earlier provisional overlap list, which mixed in non-shared and
+uncertain readings.
 
-The “77” contextual word guesses must not be treated as dictionary
-lookups. In particular, `03010 = baiser`, `13720 = esprit`, and
-`33811 = heureux` are not established. They remain cribs to test against an
-identified edition.
+The canonical 1879 transcriptions under `5225` and `444` add an earlier corpus.
+Seventeen of their groups recur in 77 or 90:
+
+```text
+01026 02133 05521 07602 13720 14923 22805 38101 38206
+41005 42802 49126 50506 63421 67229 69536 70119
+```
+
+The repeated `70119` in contexts such as `ma 70119` and `la 70119` makes
+`vie` a strong crib; it is still not a verified source lookup.
+
+## What the coordinates mean
+
+The surviving model is an alphabetically arranged French dictionary or
+vocabulary in which `PPP` is the printed page and `LL` is a line or entry on
+that page. A fifty-wide alphabetical ordinal was tested and rejected, as
+were numerous ordinary dictionary and purpose-built codebook editions. The
+last pair's exact zero/one-based convention remains unknown.
 
 ## Reproduction
 
 ```sh
 python3 workbench/90/solve_90.py
+python3 workbench/90/analyze_shared_codebook.py
 ```
 
-The script reports token counts, repeated groups, and coordinate-only
-renderings. It performs no OCR.
+`solve_90.py` exposes addresses without inserting guessed plaintext.
+`analyze_shared_codebook.py` recomputes statistics and intersections and
+asserts both the suffix bound and the source-solved exclusion.
 
-## Source images
-
-All fifteen clippings are retained under `archive/1886/`:
-
-```text
-18860713-90.jpg  18860717-90.jpg  18860718-90.jpg
-18860719-90.jpg  18860721-90.jpg  18860727-90.jpg
-18860731-90.jpg  18860804-90.jpg  18860808-90.jpg
-18861019-90.jpg  18861024-90.jpg  18861101-90.jpg
-18861104-90.jpg  18861223-90.jpg  18861231-90.jpg
-```
-
-The newspaper readings were checked manually against those images; OCR is
-used only as a search aid when screening source books.
+The full negative source screen and a bounded continuation plan are in
+[`SOURCE-SCREEN.md`](SOURCE-SCREEN.md). Source hashes are retained in
+[`source-sha256.txt`](source-sha256.txt).

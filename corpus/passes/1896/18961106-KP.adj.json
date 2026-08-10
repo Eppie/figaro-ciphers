@@ -1,0 +1,10 @@
+{
+  "record_id": "18961106-KP",
+  "pass": "adj",
+  "image_sha256": "35bd7125fdbb9473e7c3b8457f4cb2548f4f127346f4c641ada0b8627305e120",
+  "ciphertext": "Dvpsh svunbltx ql uhp zljc kl tvb tl xzvcdhub¶ycl bc t hptl lb xlual bvcqvcz h tvp xvczbhub¶ql bhptl hdlj bhub klmvzjla lb kl blukzlaa¶bc la tvu avcjp th qvpl ql dhpa lumpu' bl¶xzlualz iplu mvzb acz tvu jvlcz ycp bpkvsh.",
+  "grade": "B",
+  "charset": "latin",
+  "notes": "Direct image adjudication of a definite pass-A error discovered during cryptanalysis: line 2 prints ycl, not yel. No pass B exists; the remaining dense i/l-style glyphs retain grade B.",
+  "agreement": "resolved"
+}

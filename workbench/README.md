@@ -22,10 +22,12 @@ cryptanalysis dossier.
 
 ## Results
 
-The dossiers below establish exact, reproducible systems for **382
-advertisements** that the source database lists as unsolved. The eight `77`
-and fifteen `90` clippings are not among them because their exact dictionary
-edition has not yet been identified.
+The dossiers below establish exact, reproducible systems for **389
+advertisements** that the source database listed as unsolved when this work
+began. The eight `77` and fifteen `90` clippings are not among them because
+their exact dictionary edition has not yet been identified, and the long 1876
+`R.` advertisement is not among them because the source database has since
+published its own solution.
 
 `apdm/` contains reproducible first-pass decipherments of all four APDM
 clippings that the archived database labels unsolved:
@@ -112,6 +114,20 @@ with VTA:
 - `ll_18961004/` establishes Caesar -2 on the ordinary 26-letter alphabet.
   The observed `x→v` cell distinguishes it from the period 25-letter French
   convention, and the printed error in `Enfreind` is retained explicitly;
+- `atbash_1882/` establishes Atbash on the traditional 25-letter French
+  alphabet without `w` for two unlabelled April 1882 advertisements. The
+  `q→i` cell distinguishes the system from ordinary 26-letter Atbash;
+- `alberti_18830725/` establishes Caesar -4 on that 25-letter alphabet for
+  the clear-prefixed Alberti one-off. Ordinary 26-letter Caesar produces a
+  distinct wrong reading at the omitted-`w` boundary;
+- `jt_18931013/` establishes ordinary 26-letter Atbash for the JT one-off,
+  recovering the exact encrypted noun `moucherons` and round-tripping it;
+- `rysck/` establishes Caesar -1 on the ordinary 26-letter alphabet across
+  three unlabelled source-unsolved advertisements. Two source-solved Rysck
+  controls independently confirm the correspondent and system;
+- `kp_18961106/` establishes Caesar +18 on the traditional 25-letter French
+  alphabet without `w` for the KP one-off. Direct image review corrects one
+  corpus cell (`yel` to printed `ycl`) without normalizing the source;
 - `dix_18760907/` recovers a secure homophonic substitution layer for the DIX
   one-off, including exact `soldat` and near-exact `letre` runs. It remains
   provisional: the isolated `5` cannot yet be classified as
@@ -144,7 +160,10 @@ with VTA:
 - `y7/` contains 93 advertisements; the three source-unsolved openers are
   solved. The other 90 were already solved at the source and are excluded
   from further cryptanalysis;
-- `r_18760810/` records the long R. solution and its vowel-digit/Atbash key;
+- `r_18760810/` records the long R. solution and its vowel-digit/Atbash key.
+  The source database has since published its own solution of this
+  advertisement, so it is retained as completed work and excluded from the
+  count;
 - `etoile_1889/` records both ETOILE messages and their half-Atbash key;
 - `numbered_1886_1887/` records the partial homophonic solution of messages
   1–9.
@@ -163,11 +182,20 @@ with VTA:
 - `90/` contains the related fifteen-ad family, its image-checked numerical
   transcriptions, and retained scans of the dictionary editions screened so
   far. It remains unsolved under the same exact-edition requirement.
+- `v/` preserves the 56-ad V/Loret-system run of August–October 1896,
+  including two A-labelled continuations found by a whole-corpus codeword
+  sweep. Its weekday and calendar alphabets are established, and its 85-entry
+  stem geometry closely matches G. Loret's advertised twelve-table,
+  4,000-entry chart (Marseille, 1895). The chart itself is not publicly
+  digitized, so the exact edition and plaintext rows remain unverified and the
+  family remains unsolved.
 - `mig/` preserves the complete 147-ad MIG/BMA continuation, including all
-  source checksums and OCR locating aids. Morse, fixed-radix, and a period
-  musical-score hypothesis were tested without producing a reproducible key.
-  The evidence favors private correspondence-dependent shorthand,
-  so none of these ads is solved.
+  source checksums, 141 image-verified numerical strings, and OCR locating
+  aids. Its final-`1` and palindromic grammar is now composition-controlled and
+  statistically secure. Direct Morse, fixed five-bit, standard seven-degree
+  notation, and a period musical-score hypothesis fail; 1877 chromatic
+  numbering survives as a strong but unverified comparator. The semantics
+  remain unkeyed, so none is solved.
 - `yves/` establishes the rotated 25-letter numerical alphabet used in all 14
   YVES advertisements. All 14 were source-unsolved and require no external
   material; source-image hashes, OCR locating

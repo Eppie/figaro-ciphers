@@ -1,7 +1,10 @@
 # R. — 10 August 1876
 
 Status: user-supplied solution, with the key, source identity, and two disputed
-passages checked manually against the clipping.
+passages checked manually against the clipping. This advertisement was unsolved
+in the archived snapshot but the source database has since published its own
+solution of it, so it is retained as completed work and is not counted among
+this workbench's results.
 
 Source: `../../archive/1876/18760810-R.jpg`
 

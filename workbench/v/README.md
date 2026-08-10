@@ -1,27 +1,36 @@
-# V family (1896)
+# V / Loret-system family (1896)
 
 ## Status
 
 **Not yet solved.**
 
-The exact external-system candidate is identified, but its printed tables have
-not yet been inspected. None of the 54 ads can be considered solved until at
-least one printed table row directly reproduces the ciphertext construction.
+The exact external-system candidate is identified, and its catalogue
+description now has two independent structural matches in the ads. Its printed
+tables have not yet been inspected, however. None of the 56 ads can be
+considered solved until at least one printed table row directly maps a
+diagnostic codeword to plaintext.
 
 ## Immutable eligibility boundary
 
 - Source: `archive/records.jsonl`
 - Required source status: `unsolved`
-- Included: 54 ads dated 1896-08-04 through 1896-10-14
-- Identifiers: 52 records labelled `V`, plus two records erroneously labelled
+- Included: 56 ads dated 1896-08-04 through 1896-10-16
+- Primary run: 52 records labelled `V`, plus two records erroneously labelled
   `b-V` (`18960808b-V` and `18960811b-V`)
+- System continuations: `18961015-A` and `18961016-A`. These immediately follow
+  the last `V` ad and reuse five and six diagnostic V codewords, respectively.
+  A sweep of every built corpus transcription found no other non-family record
+  sharing even two diagnostic V codewords.
 - Quarantined: unrelated `18760305-V`
-- All 54 source images are present under `archive/1896/`.
-- Check on 2026-07-30: 54/54 images present and 0 SHA-256 mismatches against
+- All 56 source images are present under `archive/1896/` and pinned in
+  `source-sha256.txt`.
+- Check on 2026-08-04: 56/56 images present and 0 SHA-256 mismatches against
   `archive/records.jsonl`.
 
 The image-checked working text is in `transcription.tsv`. OCR is only ancillary;
-the source images control whenever the readings differ.
+the source images control whenever the readings differ. Run
+`python3 workbench/v/analyze_v.py` from the repository root to reproduce the
+boundary, hash, weekday, corpus-sweep, and morphology checks.
 
 ## What the ads establish independently
 
@@ -30,7 +39,7 @@ letter substitution.
 
 ### Weekday alphabet
 
-The initial A-groups reproduce the publication weekday:
+The initial A-groups name weekdays:
 
 | Code | Weekday |
 |---|---|
@@ -42,8 +51,13 @@ The initial A-groups reproduce the publication weekday:
 | `Ago` | Saturday |
 | `Ajo` | Sunday |
 
-The only apparent exception is not an exception: the second ad printed on
-Tuesday 1896-08-11 begins `Ako` and refers back to Monday.
+Forty of the 45 legible initial A-groups equal the ad's publication weekday.
+Five ads instead point to an earlier weekday, consistent with an encoded
+reference or transmission day: `18960811b-V`, `18960915-V`, `18960930-V`,
+`18961003-V`, and `18961004-V`. The six directly observed weekday values plus
+the completing `Ako` value establish the seven-entry alphabet; equality with
+publication date is not required in every message. The uncertain first token
+in `18960920-V` appears to be a damaged `Ajo` and is not used in the count.
 
 ### Calendar alphabet
 
@@ -87,10 +101,30 @@ among them:
 - `mico mido mifo migo mijo milo mipo miro miso mito mivo mixo mizo`
 - `nuba nuda nufa nuka nula`
 
+The verified transcription contains 507 tokens in eight especially clear stem
+families (`lar`, `dri`, `fra`, `mi`, `er`, `gal`, `fle`, and `nu`), comprising
+82 distinct codewords. Each ends in a consonant from the calendar's 17-member
+alphabet and one of five vowels. That gives 17 × 5 = 85 possible entries per
+stem block.
+
+This produces a new, testable layout prediction from Loret's title. A chart of
+roughly 4,000 entries needs about 47 such blocks; twelve equal tables with four
+blocks apiece would contain 12 × 4 × 85 = **4,080** entries. The advertised
+“12 tableaux” and “4000 mots” therefore fit the observed codeword geometry to
+within the natural round-number description. The chart should show four
+85-entry blocks per table if this reconstruction is correct. Only eight blocks
+are represented heavily enough in the surviving traffic to test now, so 4,080
+is structural corroboration and a falsifiable prediction, not a direct reading
+of the unavailable chart.
+
 Clear French words and abbreviations are interspersed where the correspondents
 did not use a table entry. A smaller set of irregular strings may be literal
 spelling, names, or a secondary spelling cipher; this remains open and does not
 affect identification of the principal table/calendar system.
+
+Context supports one high-confidence working crib, `larpo` ≈ a first-person
+“je” entry, plus weaker hypotheses for `larvo` and `nufa`. They are documented
+with their limits in `working-cribs.md`; none is treated as a solved chart row.
 
 ## Exact candidate edition
 
@@ -120,10 +154,13 @@ Why it is a strong match:
 5. The BnF reproduction interface identifies the holding as a one-page item,
    consistent with a large in-folio chart of tables rather than a dictionary
    volume.
+6. The observed 85-entry stem geometry predicts 4,080 entries when arranged as
+   four blocks in each of the advertised twelve tables.
 
 Why the family is **not yet definitive**:
 
-- The BnF item has no Gallica digitisation or IIIF manifest.
+- The BnF item has no Gallica digitisation or IIIF manifest, and the current
+  catalogue record has no digital-resource (`856`) link.
 - No other holding was found in Sudoc, Open Library, Internet Archive, Google
   Books, HathiTrust, or general catalogue searches.
 - The BnF chart itself has therefore not been compared with `dribo`, `larpo`,
@@ -141,8 +178,8 @@ The BnF reproduction service offers:
 No order was placed and no money was spent.
 
 One scan should settle the attribution immediately. A matching diagnostic row
-would establish the exact system and exact edition for all 54 source-unsolved V
-ads. A non-match would rule Loret out.
+would establish the exact system and exact edition for all 56 source-unsolved
+family ads. A non-match would rule Loret out.
 
 ## Candidates checked and ruled out as direct systems
 
@@ -162,4 +199,3 @@ ads. A non-match would rule Loret out.
 
 These differ in their printed codegroups, numerical architecture, or vocabulary.
 Their local evidence is retained under `reference/` and `candidates/`.
-
